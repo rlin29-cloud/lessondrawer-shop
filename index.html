@@ -1725,6 +1725,13 @@
   </div>
 
   <script>
+    const CONFIG = {
+      PRICE_USD: 37,
+      CHECKOUT_URL: 'https://lessondrawer.thrivecart.com/preschool-curriculum/',
+      META_PIXEL_ID: '1140002712161412',
+      PRODUCT_ID: 'product-1'
+    };
+
     // Track the landing page. ThriveCart owns checkout and purchase events.
     (function (w, d) {
       if (w.fbq) return;
@@ -1743,35 +1750,36 @@
       script.src = 'https://connect.facebook.net/en_US/fbevents.js';
       d.head.appendChild(script);
     })(window, document);
-    window.fbq('init', '1140002712161412');
+    window.fbq('init', CONFIG.META_PIXEL_ID);
     window.fbq('track', 'PageView');
     window.fbq('track', 'ViewContent', {
-      content_ids: ['product-1'],
+      content_ids: [CONFIG.PRODUCT_ID],
       content_type: 'product',
       content_name: 'Lesson Drawer Full-Year Preschool Curriculum (15 PDFs)',
-      value: 37,
+      value: CONFIG.PRICE_USD,
       currency: 'USD'
     });
-  </script>
-  <script>
-    /**
-     * =========================================================================
-     * LESSON DRAWER LIVE CONFIG — Pre-wired to your ThriveCart subdomain!
-     * =========================================================================
-     */
-    const CONFIG = {
-      PRICE_USD: 37,
-      CHECKOUT_URL: 'https://lessondrawer.thrivecart.com/preschool-curriculum/'
-    };
-
     document.querySelectorAll('.js-price').forEach(el => { el.textContent = CONFIG.PRICE_USD; });
 
     // Forward Meta Ads UTM query parameters (?utm_source=meta&utm_content=...) into ThriveCart checkout
     const qs = window.location.search;
+    let addToCartTracked = false;
     document.querySelectorAll('.js-checkout-link').forEach(link => {
       link.href = qs ? CONFIG.CHECKOUT_URL + (CONFIG.CHECKOUT_URL.includes('?') ? '&' : '?') + qs.slice(1) : CONFIG.CHECKOUT_URL;
       link.setAttribute('rel', 'noopener noreferrer');
       link.setAttribute('referrerpolicy', 'no-referrer');
+      // This funnel goes straight to checkout, so the buy click is the cart-add step.
+      link.addEventListener('click', () => {
+        if (addToCartTracked || typeof window.fbq !== 'function') return;
+        addToCartTracked = true;
+        window.fbq('trackSingle', CONFIG.META_PIXEL_ID, 'AddToCart', {
+          content_ids: [CONFIG.PRODUCT_ID],
+          content_type: 'product',
+          contents: [{ id: CONFIG.PRODUCT_ID, quantity: 1, item_price: CONFIG.PRICE_USD }],
+          value: CONFIG.PRICE_USD,
+          currency: 'USD'
+        });
+      });
     });
 
     // Interactive 4-Tab Sample Flipper
