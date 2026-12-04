@@ -10,10 +10,38 @@
   <meta property="og:image" content="assets/hero_mom_child.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214969'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23F9DC8C'%3ELD%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+    imagesrcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
+    imagesizes="(min-width: 1120px) 468px, (min-width: 900px) calc(48vw - 69px), calc(100vw - 68px)" />
+  <link rel="preload" href="assets/fonts/fredoka-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/nunito-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <style>
+    @font-face {
+      font-family: 'Fredoka';
+      src: url('assets/fonts/fredoka-normal-latin.woff2') format('woff2');
+      font-weight: 500 700;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      src: url('assets/fonts/nunito-normal-latin.woff2') format('woff2');
+      font-weight: 400 800;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      src: url('assets/fonts/nunito-italic-latin.woff2') format('woff2');
+      font-style: italic;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Lesson Drawer Serif';
+      src: url('assets/fonts/lesson-drawer-serif-italic-latin.woff2') format('woff2');
+      font-style: italic;
+      font-weight: 600;
+      font-display: swap;
+    }
     :root {
       --cream: #FAF5EC;
       --oatmeal: #EFE9DC;
@@ -59,7 +87,7 @@
       text-wrap: balance;
     }
     .serif-accent {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Lesson Drawer Serif', Georgia, serif;
       font-style: italic;
       font-weight: 600;
     }
@@ -279,7 +307,7 @@
     .hero-copy { text-align: center; }
     .hero-eyebrow {
       color: var(--coral);
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Lesson Drawer Serif', Georgia, serif;
       font-style: italic;
       font-weight: 600;
       font-size: 17.5px;
@@ -532,7 +560,7 @@
       text-align: center;
     }
     .imagine-band p {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Lesson Drawer Serif', Georgia, serif;
       font-style: italic;
       font-weight: 600;
       font-size: clamp(20px, 2.4vw, 25px);
@@ -940,7 +968,7 @@
       .note-box { grid-template-columns: 0.85fr 1.15fr; gap: 38px; padding: 38px; }
     }
     .note-sign {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Lesson Drawer Serif', Georgia, serif;
       font-style: italic;
       font-weight: 600;
       font-size: 19px;
@@ -1216,14 +1244,18 @@
         <div style="text-align:center;">
           <div class="hero-album">
             <div class="hero-album-main">
-              <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" alt="Smiling mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at a sunny oak kitchen table" />
+              <picture>
+                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
+                  sizes="(min-width: 1120px) 468px, (min-width: 900px) calc(48vw - 69px), calc(100vw - 68px)" />
+                <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" alt="Smiling mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at a sunny oak kitchen table" />
+              </picture>
             </div>
             <div class="hero-album-row">
               <div class="sub-tile">
-                <img src="assets/photo_kitchen_table.jpg" width="896" height="1200" decoding="async" class="zoomable" alt="Printed Count and Spot to 5 worksheet half-completed with orange dot marker beside September binder" />
+                <img src="assets/responsive/photo_kitchen_table-480.webp" srcset="assets/responsive/photo_kitchen_table-240.webp 240w, assets/responsive/photo_kitchen_table-480.webp 480w, assets/responsive/photo_kitchen_table-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Count and Spot to 5 worksheet half-completed with orange dot marker beside September binder" />
               </div>
               <div class="sub-tile">
-                <img src="assets/photo_open_binder.jpg" width="896" height="1200" decoding="async" class="zoomable" alt="Open white 3-ring binder with rainbow divider tabs showing Month 2 Week 1 and matching Number 4 worksheet" />
+                <img src="assets/responsive/photo_open_binder-480.webp" srcset="assets/responsive/photo_open_binder-240.webp 240w, assets/responsive/photo_open_binder-480.webp 480w, assets/responsive/photo_open_binder-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_open_binder.jpg" alt="Open white 3-ring binder with rainbow divider tabs showing Month 2 Week 1 and matching Number 4 worksheet" />
               </div>
             </div>
             <p class="photo-cap">Actual print-at-home worksheets &bull; Tap any worksheet to zoom in</p>
@@ -1263,8 +1295,8 @@
               <circle cx="446" cy="392" r="9" fill="#6F9A8A" opacity="0.32"/>
             </svg>
             <picture>
-              <source srcset="assets/binder_3d_transparent.webp" type="image/webp" />
-              <img src="assets/binder_3d_transparent.png" width="680" height="711" loading="lazy" decoding="async" class="zoomable" alt="Studio 3D white 3-ring binder with September Preschool Workbook cover and peeking Ways to Show 8 worksheet" />
+              <source srcset="assets/responsive/binder_3d_transparent-400.webp 400w, assets/responsive/binder_3d_transparent-560.webp 560w, assets/binder_3d_transparent.webp 680w" sizes="min(392px, calc(100vw - 64px))" type="image/webp" />
+              <img src="assets/binder_3d_transparent.png" width="680" height="711" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/binder_3d_transparent.webp" alt="Studio 3D white 3-ring binder with September Preschool Workbook cover and peeking Ways to Show 8 worksheet" />
             </picture>
           </div>
           <span class="subtle-label">Slip into any 3-ring binder &bull; 1,567 Total Printable Pages</span>
@@ -1280,8 +1312,8 @@
               <circle cx="114" cy="354" r="6" fill="#6F9A8A" opacity="0.3"/>
             </svg>
             <picture>
-              <source srcset="assets/sample_5sheet_fan_transparent.webp" type="image/webp" />
-              <img src="assets/sample_5sheet_fan_transparent.png" width="1192" height="627" loading="lazy" decoding="async" class="zoomable" alt="Five real inside pages fanned out: Forest Patterns, Ways to Show 8, Alphabet Introduction Aa, CVC Words, and Sight Words is" />
+              <source srcset="assets/responsive/sample_5sheet_fan_transparent-520.webp 520w, assets/responsive/sample_5sheet_fan_transparent-760.webp 760w, assets/sample_5sheet_fan_transparent.webp 1192w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, (min-width: 610px) 550px, calc(100vw - 56px)" type="image/webp" />
+              <img src="assets/sample_5sheet_fan_transparent.png" width="1192" height="627" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/sample_5sheet_fan_transparent.webp" alt="Five real inside pages fanned out: Forest Patterns, Ways to Show 8, Alphabet Introduction Aa, CVC Words, and Sight Words is" />
             </picture>
           </div>
           <span class="zoom-cue">
@@ -1314,11 +1346,11 @@
       <div class="story-row">
         <div class="duo-collage">
           <div class="photo-mat">
-            <img src="assets/photo_siblings_homework.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
+            <img src="assets/responsive/photo_siblings_homework-800.webp" srcset="assets/responsive/photo_siblings_homework-480.webp 480w, assets/responsive/photo_siblings_homework-800.webp 800w, assets/responsive/photo_siblings_homework-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
             <p class="photo-cap">Real kitchen-table focus, right alongside older siblings’ homework</p>
           </div>
           <div class="photo-mat">
-            <img src="assets/photo_child_scissors.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Four-year-old's hands cutting along dashed lines of a printed palm tree Scissor Practice worksheet with blue kid-safe scissors" />
+            <img src="assets/responsive/photo_child_scissors-800.webp" srcset="assets/responsive/photo_child_scissors-480.webp 480w, assets/responsive/photo_child_scissors-800.webp 800w, assets/responsive/photo_child_scissors-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Four-year-old's hands cutting along dashed lines of a printed palm tree Scissor Practice worksheet with blue kid-safe scissors" />
             <p class="photo-cap">Hands-on fine motor &amp; scissor practice with zero messy craft prep</p>
           </div>
         </div>
@@ -1344,7 +1376,7 @@
           </div>
         </div>
         <div class="photo-mat">
-          <img src="assets/photo_crayon_ava.jpg" width="896" height="1036" loading="lazy" decoding="async" class="zoomable" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
+          <img src="assets/responsive/photo_crayon_ava-800.webp" srcset="assets/responsive/photo_crayon_ava-480.webp 480w, assets/responsive/photo_crayon_ava-800.webp 800w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="896" height="1036" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_crayon_ava.jpg" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
           <p class="photo-cap">Real Lesson Drawer worksheets (Month 3 &amp; Month 4) &bull; Just print &amp; add crayons</p>
         </div>
       </div>
@@ -1402,7 +1434,7 @@
 
       <div class="drive-preview">
         <div class="photo-mat">
-          <img src="assets/gdrive_instant_access.png" width="1480" height="820" loading="lazy" decoding="async" class="zoomable" alt="Preview of the organized Lesson Drawer Google Drive folder showing all 15 printable PDF files and exact page counts" />
+          <img src="assets/responsive/gdrive_instant_access-900.webp" srcset="assets/responsive/gdrive_instant_access-480.webp 480w, assets/responsive/gdrive_instant_access-900.webp 900w, assets/responsive/gdrive_instant_access-1320.webp 1320w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1480" height="820" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/gdrive_instant_access.png" alt="Preview of the organized Lesson Drawer Google Drive folder showing all 15 printable PDF files and exact page counts" />
         </div>
         <p class="photo-cap">Exactly how your files arrive seconds after checkout &bull; All 15 PDFs cleanly named by month &amp; skill (tap to zoom)</p>
       </div>
@@ -1415,12 +1447,12 @@
       <p class="peek-lead">Take a peek inside before you buy. Here’s what a single week looks like:</p>
 
       <div class="peek-board">
-        <img src="assets/peek_week_1.jpg" width="1840" height="1140" loading="lazy" decoding="async" class="zoomable" alt="Peek into one week of Lesson Drawer showing Month 2 Week 1 table alongside 12 of the 30 exact matching worksheets including Monster Haircut scissors" />
+        <img src="assets/responsive/peek_week_1-1040.webp" srcset="assets/responsive/peek_week_1-560.webp 560w, assets/responsive/peek_week_1-1040.webp 1040w, assets/responsive/peek_week_1-1480.webp 1480w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1840" height="1140" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/peek_week_1.jpg" alt="Peek into one week of Lesson Drawer showing Month 2 Week 1 table alongside 12 of the 30 exact matching worksheets including Monster Haircut scissors" />
         <div class="peek-board-bar">Tap to zoom &bull; Month 2, Week 1 plan paired with 12 of its 30 matching worksheets (35 weeks included!)</div>
       </div>
 
       <div class="peek-board">
-        <img src="assets/peek_12_pages_year.jpg" width="1400" height="960" loading="lazy" decoding="async" class="zoomable" alt="12 actual Lesson Drawer worksheets sampled across September through May plus Summer" />
+        <img src="assets/responsive/peek_12_pages_year-1040.webp" srcset="assets/responsive/peek_12_pages_year-560.webp 560w, assets/responsive/peek_12_pages_year-1040.webp 1040w, assets/responsive/peek_12_pages_year-1400.webp 1400w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1400" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/peek_12_pages_year.jpg" alt="12 actual Lesson Drawer worksheets sampled across September through May plus Summer" />
         <div class="peek-board-bar">Tap to zoom &bull; 12 real pages sampled across Months 1–9 &amp; the Summer Review Packet</div>
       </div>
 
@@ -1435,14 +1467,14 @@
           <button type="button" class="tab-btn" data-tab="tab_plans.png" role="tab" aria-selected="false">Weekly Plans</button>
         </div>
         <div class="tab-panel">
-          <img id="tabImage" src="assets/tab_reading.png" width="1260" height="565" loading="lazy" decoding="async" class="zoomable" alt="Sample Lesson Drawer reading pages: Alphabet Intro Aa, Sight Words the, and CVC Words" />
+          <img id="tabImage" src="assets/responsive/tab_reading-760.webp" data-full-image="assets/tab_reading.png" width="1260" height="565" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" alt="Sample Lesson Drawer reading pages: Alphabet Intro Aa, Sight Words the, and CVC Words" />
         </div>
       </div>
 
       <div class="skills-split">
         <div style="text-align:center;">
           <div class="photo-mat">
-            <img src="assets/curriculum_map_full.jpg" width="1360" height="1760" loading="lazy" decoding="async" class="zoomable" alt="Full-Year Color-Coded Preschool Curriculum Map for 4-5 Years" />
+            <img src="assets/responsive/curriculum_map_full-800.webp" srcset="assets/responsive/curriculum_map_full-480.webp 480w, assets/responsive/curriculum_map_full-800.webp 800w, assets/responsive/curriculum_map_full-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1360" height="1760" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/curriculum_map_full.jpg" alt="Full-Year Color-Coded Preschool Curriculum Map for 4-5 Years" />
           </div>
           <span class="zoom-cue">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
@@ -1468,7 +1500,7 @@
       </div>
 
       <div class="covers-box">
-        <img src="assets/all_10_color_covers.jpg" width="1400" height="740" loading="lazy" decoding="async" class="zoomable" alt="All 10 full-color printable monthly preschool workbook covers from September through May plus Summer" />
+        <img src="assets/responsive/all_10_color_covers-1040.webp" srcset="assets/responsive/all_10_color_covers-560.webp 560w, assets/responsive/all_10_color_covers-1040.webp 1040w, assets/responsive/all_10_color_covers-1400.webp 1400w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1400" height="740" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/all_10_color_covers.jpg" alt="All 10 full-color printable monthly preschool workbook covers from September through May plus Summer" />
         <p class="photo-cap">Includes all 10 full-color binder covers PLUS 10 black-and-white color-your-own covers (20 total)</p>
       </div>
     </div>
@@ -1481,7 +1513,7 @@
       <p style="text-align:center; color:var(--ink-muted); font-weight:700; margin:0 auto;">Exact verified page counts across all 15 printable PDFs (zero add-ons required, all included today):</p>
 
       <div class="photo-mat" style="margin-top:24px;">
-        <img src="assets/flatlay_bonus_books.jpg" width="1520" height="960" loading="lazy" decoding="async" class="zoomable" alt="Four thick printed stacks showing the Summer Review Packet (141p) and 3 skill-sorted Alphabet (182p), Numbers (167p), and Sight Words (77p) practice books on sunlit linen" />
+        <img src="assets/responsive/flatlay_bonus_books-1040.webp" srcset="assets/responsive/flatlay_bonus_books-560.webp 560w, assets/responsive/flatlay_bonus_books-1040.webp 1040w, assets/responsive/flatlay_bonus_books-1480.webp 1480w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1520" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_bonus_books.jpg" alt="Four thick printed stacks showing the Summer Review Packet (141p) and 3 skill-sorted Alphabet (182p), Numbers (167p), and Sight Words (77p) practice books on sunlit linen" />
         <p class="photo-cap">All 4 extra books included in your bundle &bull; 567 ready-to-print review &amp; skill-sorted pages</p>
       </div>
 
@@ -1565,7 +1597,7 @@
     <div class="container">
       <div class="split-2">
         <div class="photo-mat">
-          <img src="assets/flatlay_skill_guide_plans.jpg" width="1200" height="893" loading="lazy" decoding="async" class="zoomable" alt="Mother's hands opening a white 3-ring binder to the Lesson Drawer Included Skills guide and Month 1 Week 1 weekly plan at a sunlit oak kitchen table" />
+          <img src="assets/responsive/flatlay_skill_guide_plans-800.webp" srcset="assets/responsive/flatlay_skill_guide_plans-480.webp 480w, assets/responsive/flatlay_skill_guide_plans-800.webp 800w, assets/responsive/flatlay_skill_guide_plans-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_skill_guide_plans.jpg" alt="Mother's hands opening a white 3-ring binder to the Lesson Drawer Included Skills guide and Month 1 Week 1 weekly plan at a sunlit oak kitchen table" />
           <p class="photo-cap">Real parent-friendly “Why Are We Learning This?” guide + 1-page weekly plans</p>
         </div>
         <div class="story-copy">
@@ -1624,7 +1656,7 @@
     <div class="container-narrow">
       <div class="note-box">
         <div class="photo-mat" style="margin:0;">
-          <img src="assets/photo_founder_binders.jpg" width="1200" height="893" loading="lazy" decoding="async" class="zoomable" alt="Sunlit oak kitchen counter with a white 3-ring September Preschool Workbook binder with rainbow divider tabs beside a compact white home printer and morning coffee" />
+          <img src="assets/responsive/photo_founder_binders-800.webp" srcset="assets/responsive/photo_founder_binders-480.webp 480w, assets/responsive/photo_founder_binders-800.webp 800w, assets/responsive/photo_founder_binders-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_founder_binders.jpg" alt="Sunlit oak kitchen counter with a white 3-ring September Preschool Workbook binder with rainbow divider tabs beside a compact white home printer and morning coffee" />
         </div>
         <div>
           <h2 style="font-size:clamp(22px,2.7vw,28px); margin-bottom:10px;">Why We Put All 1,567 Pages Into One Simple Bundle</h2>
@@ -1799,7 +1831,8 @@
         btn.classList.add('active');
         btn.setAttribute('aria-selected', 'true');
         const file = btn.getAttribute('data-tab');
-        tabImg.src = 'assets/' + file;
+        tabImg.dataset.fullImage = 'assets/' + file;
+        tabImg.src = 'assets/responsive/' + file.replace('.png', '-760.webp');
         tabImg.alt = tabAlts[file] || 'Sample Lesson Drawer worksheets';
       });
     });
@@ -1829,7 +1862,7 @@
         modalBox.classList.add('img-mode');
         modalBox.innerHTML = '';
         const big = document.createElement('img');
-        big.src = img.currentSrc || img.src;
+        big.src = img.dataset.fullImage || img.currentSrc || img.src;
         big.alt = img.alt;
         modalBox.appendChild(big);
         backdrop.classList.add('open');
