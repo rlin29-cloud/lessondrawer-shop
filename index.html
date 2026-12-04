@@ -11,7 +11,7 @@
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214969'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23F9DC8C'%3ELD%3C/text%3E%3C/svg%3E" />
   <link rel="preload" as="image" type="image/avif" fetchpriority="high"
-    imagesrcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
+    imagesrcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-768.avif 768w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
     imagesizes="(min-width: 1120px) 468px, (min-width: 900px) calc(48vw - 69px), calc(100vw - 68px)" />
   <link rel="preload" href="assets/fonts/fredoka-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/nunito-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -65,7 +65,6 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -1145,6 +1144,29 @@
       box-shadow: 0 4px 14px rgba(0,0,0,0.3);
       z-index: 210;
     }
+
+    /* Skip layout and paint for the longest off-screen sections. The browser
+       remembers each section's real height after it has been rendered. */
+    @media screen {
+      .story-sec { --section-height: 2600px; }
+      .steps-band { --section-height: 1770px; }
+      .peek-sec { --section-height: 3210px; }
+      .bundle-sec { --section-height: 1700px; }
+      .navy-sec { --section-height: 990px; }
+      .faq-band { --section-height: 1150px; }
+      :where(.story-sec, .steps-band, .peek-sec, .bundle-sec, .navy-sec, .faq-band):not(:target) {
+        content-visibility: auto;
+        contain-intrinsic-block-size: auto var(--section-height);
+      }
+    }
+    @media screen and (min-width: 900px) {
+      .story-sec { --section-height: 1490px; }
+      .steps-band { --section-height: 1320px; }
+      .peek-sec { --section-height: 3650px; }
+      .bundle-sec { --section-height: 1400px; }
+      .navy-sec { --section-height: 435px; }
+      .faq-band { --section-height: 790px; }
+    }
   </style>
 </head>
 <body>
@@ -1191,7 +1213,7 @@
           </div>
 
           <div class="cta-block">
-            <a href="#checkout" class="btn-cta js-checkout-link"><span>BUY TODAY AND SAVE 60% &rarr;</span></a>
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>BUY TODAY AND SAVE 60% &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
             <p class="trust-sub">Less than $4/month for a full year + summer &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
@@ -1245,17 +1267,25 @@
           <div class="hero-album">
             <div class="hero-album-main">
               <picture>
-                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
+                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-768.avif 768w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1200.avif 1200w"
                   sizes="(min-width: 1120px) 468px, (min-width: 900px) calc(48vw - 69px), calc(100vw - 68px)" />
                 <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" alt="Smiling mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at a sunny oak kitchen table" />
               </picture>
             </div>
             <div class="hero-album-row">
               <div class="sub-tile">
-                <img src="assets/responsive/photo_kitchen_table-480.webp" srcset="assets/responsive/photo_kitchen_table-240.webp 240w, assets/responsive/photo_kitchen_table-480.webp 480w, assets/responsive/photo_kitchen_table-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Count and Spot to 5 worksheet half-completed with orange dot marker beside September binder" />
+                <picture>
+                  <source type="image/avif" srcset="assets/responsive/photo_kitchen_table-240.avif 240w, assets/responsive/photo_kitchen_table-320.avif 320w, assets/responsive/photo_kitchen_table-480.avif 480w, assets/responsive/photo_kitchen_table-720.avif 720w"
+                    sizes="auto, (min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" />
+                  <img src="assets/responsive/photo_kitchen_table-480.webp" srcset="assets/responsive/photo_kitchen_table-240.webp 240w, assets/responsive/photo_kitchen_table-480.webp 480w, assets/responsive/photo_kitchen_table-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Count and Spot to 5 worksheet half-completed with orange dot marker beside September binder" />
+                </picture>
               </div>
               <div class="sub-tile">
-                <img src="assets/responsive/photo_open_binder-480.webp" srcset="assets/responsive/photo_open_binder-240.webp 240w, assets/responsive/photo_open_binder-480.webp 480w, assets/responsive/photo_open_binder-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_open_binder.jpg" alt="Open white 3-ring binder with rainbow divider tabs showing Month 2 Week 1 and matching Number 4 worksheet" />
+                <picture>
+                  <source type="image/avif" srcset="assets/responsive/photo_open_binder-240.avif 240w, assets/responsive/photo_open_binder-320.avif 320w, assets/responsive/photo_open_binder-480.avif 480w, assets/responsive/photo_open_binder-720.avif 720w"
+                    sizes="auto, (min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" />
+                  <img src="assets/responsive/photo_open_binder-480.webp" srcset="assets/responsive/photo_open_binder-240.webp 240w, assets/responsive/photo_open_binder-480.webp 480w, assets/responsive/photo_open_binder-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_open_binder.jpg" alt="Open white 3-ring binder with rainbow divider tabs showing Month 2 Week 1 and matching Number 4 worksheet" />
+                </picture>
               </div>
             </div>
             <p class="photo-cap">Actual print-at-home worksheets &bull; Tap any worksheet to zoom in</p>
@@ -1295,6 +1325,8 @@
               <circle cx="446" cy="392" r="9" fill="#6F9A8A" opacity="0.32"/>
             </svg>
             <picture>
+              <source type="image/avif" srcset="assets/responsive/binder_3d_transparent-400.avif 400w, assets/responsive/binder_3d_transparent-640.avif 640w, assets/responsive/binder_3d_transparent-680.avif 680w"
+                sizes="auto, min(392px, calc(100vw - 64px))" />
               <source srcset="assets/responsive/binder_3d_transparent-400.webp 400w, assets/responsive/binder_3d_transparent-560.webp 560w, assets/binder_3d_transparent.webp 680w" sizes="min(392px, calc(100vw - 64px))" type="image/webp" />
               <img src="assets/binder_3d_transparent.png" width="680" height="711" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/binder_3d_transparent.webp" alt="Studio 3D white 3-ring binder with September Preschool Workbook cover and peeking Ways to Show 8 worksheet" />
             </picture>
@@ -1312,6 +1344,8 @@
               <circle cx="114" cy="354" r="6" fill="#6F9A8A" opacity="0.3"/>
             </svg>
             <picture>
+              <source type="image/avif" srcset="assets/responsive/sample_5sheet_fan_transparent-520.avif 520w, assets/responsive/sample_5sheet_fan_transparent-640.avif 640w, assets/responsive/sample_5sheet_fan_transparent-800.avif 800w, assets/responsive/sample_5sheet_fan_transparent-1192.avif 1192w"
+                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, (min-width: 610px) 550px, calc(100vw - 56px)" />
               <source srcset="assets/responsive/sample_5sheet_fan_transparent-520.webp 520w, assets/responsive/sample_5sheet_fan_transparent-760.webp 760w, assets/sample_5sheet_fan_transparent.webp 1192w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, (min-width: 610px) 550px, calc(100vw - 56px)" type="image/webp" />
               <img src="assets/sample_5sheet_fan_transparent.png" width="1192" height="627" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/sample_5sheet_fan_transparent.webp" alt="Five real inside pages fanned out: Forest Patterns, Ways to Show 8, Alphabet Introduction Aa, CVC Words, and Sight Words is" />
             </picture>
@@ -1332,7 +1366,7 @@
         <h2>Lesson Drawer Is Your Easy Button for Calm, Hands-On Preschool Learning at the Kitchen Table.</h2>
         <p class="lead">Just download, print 1&nbsp;page on regular US Letter paper, and go. It’s a complete 9-month curriculum + summer review you can start any day of the year.</p>
         <div class="cta-block">
-          <a href="#checkout" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
           <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
           <p class="digital-disclaimer">Please note: this is a digital PDF product for instant download; no physical product will be mailed to you.</p>
         </div>
@@ -1346,11 +1380,19 @@
       <div class="story-row">
         <div class="duo-collage">
           <div class="photo-mat">
-            <img src="assets/responsive/photo_siblings_homework-800.webp" srcset="assets/responsive/photo_siblings_homework-480.webp 480w, assets/responsive/photo_siblings_homework-800.webp 800w, assets/responsive/photo_siblings_homework-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
+            <picture>
+              <source type="image/avif" srcset="assets/responsive/photo_siblings_homework-512.avif 512w, assets/responsive/photo_siblings_homework-640.avif 640w, assets/responsive/photo_siblings_homework-960.avif 960w, assets/responsive/photo_siblings_homework-1200.avif 1200w"
+                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
+              <img src="assets/responsive/photo_siblings_homework-800.webp" srcset="assets/responsive/photo_siblings_homework-480.webp 480w, assets/responsive/photo_siblings_homework-800.webp 800w, assets/responsive/photo_siblings_homework-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
+            </picture>
             <p class="photo-cap">Real kitchen-table focus, right alongside older siblings’ homework</p>
           </div>
           <div class="photo-mat">
-            <img src="assets/responsive/photo_child_scissors-800.webp" srcset="assets/responsive/photo_child_scissors-480.webp 480w, assets/responsive/photo_child_scissors-800.webp 800w, assets/responsive/photo_child_scissors-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Four-year-old's hands cutting along dashed lines of a printed palm tree Scissor Practice worksheet with blue kid-safe scissors" />
+            <picture>
+              <source type="image/avif" srcset="assets/responsive/photo_child_scissors-512.avif 512w, assets/responsive/photo_child_scissors-640.avif 640w, assets/responsive/photo_child_scissors-960.avif 960w, assets/responsive/photo_child_scissors-1200.avif 1200w"
+                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
+              <img src="assets/responsive/photo_child_scissors-800.webp" srcset="assets/responsive/photo_child_scissors-480.webp 480w, assets/responsive/photo_child_scissors-800.webp 800w, assets/responsive/photo_child_scissors-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Four-year-old's hands cutting along dashed lines of a printed palm tree Scissor Practice worksheet with blue kid-safe scissors" />
+            </picture>
             <p class="photo-cap">Hands-on fine motor &amp; scissor practice with zero messy craft prep</p>
           </div>
         </div>
@@ -1370,13 +1412,17 @@
           <p>Every week mixes engaging, ink-saving black-and-white activities: <strong>dot-marker hunts, color-by-number, cut-and-paste patterns, scissor practice, tracing, phonics &amp; draw-and-write prompts</strong> that kids genuinely ask to do.</p>
           <p>And when your child asks, <em>“Can I do that one again?”</em> you can print a fresh copy in 5 seconds.</p>
           <div class="cta-block left-align">
-            <a href="#checkout" class="btn-cta js-checkout-link"><span>YES! I WANT THE PRESCHOOL CURRICULUM</span></a>
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE PRESCHOOL CURRICULUM</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
             <p class="digital-disclaimer">Digital PDF download &bull; Start printing in 2 minutes &bull; No physical binder ships.</p>
           </div>
         </div>
         <div class="photo-mat">
-          <img src="assets/responsive/photo_crayon_ava-800.webp" srcset="assets/responsive/photo_crayon_ava-480.webp 480w, assets/responsive/photo_crayon_ava-800.webp 800w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="896" height="1036" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_crayon_ava.jpg" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
+          <picture>
+            <source type="image/avif" srcset="assets/responsive/photo_crayon_ava-512.avif 512w, assets/responsive/photo_crayon_ava-640.avif 640w, assets/responsive/photo_crayon_ava-896.avif 896w"
+              sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
+            <img src="assets/responsive/photo_crayon_ava-800.webp" srcset="assets/responsive/photo_crayon_ava-480.webp 480w, assets/responsive/photo_crayon_ava-800.webp 800w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="896" height="1036" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_crayon_ava.jpg" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
+          </picture>
           <p class="photo-cap">Real Lesson Drawer worksheets (Month 3 &amp; Month 4) &bull; Just print &amp; add crayons</p>
         </div>
       </div>
@@ -1556,7 +1602,7 @@
       </div>
 
       <div class="cta-block">
-        <a href="#checkout" class="btn-cta js-checkout-link"><span>YES! GET ALL 1,567 PAGES FOR 60% OFF</span></a>
+        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! GET ALL 1,567 PAGES FOR 60% OFF</span></a>
         <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
         <p class="trust-sub">One-time payment &bull; No subscription &bull; 30-Day Happiness Guarantee</p>
         <p class="digital-disclaimer">Instant digital PDF download after checkout — no physical binder ships.</p>
@@ -1644,7 +1690,7 @@
         <h2>Backed by Our 30-Day Happiness Guarantee</h2>
         <p>Download all 15 PDFs, flip through the 35 weekly plans, and print a few pages to try with your child at the kitchen table. If you feel Lesson Drawer isn’t the right fit for your 4- or 5-year-old, simply email <strong>pawsofjoy0@gmail.com</strong> within 30 days for a full, friendly refund. Zero risk.</p>
         <div class="cta-block">
-          <a href="#checkout" class="btn-cta js-checkout-link"><span>GET INSTANT ACCESS — JUST $<span class="js-price">37</span></span></a>
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET INSTANT ACCESS — JUST $<span class="js-price">37</span></span></a>
           <p class="digital-disclaimer">Instant digital PDF download &bull; No subscription &bull; 30-Day Money-Back Guarantee</p>
         </div>
       </div>
@@ -1674,7 +1720,7 @@
       <h2>Ready to Skip Sunday Planning for the Next 35 Weeks?</h2>
       <p style="color:var(--ink-muted); font-size:18px; font-weight:600; margin:0 auto;">Download all 15 organized PDFs and print your child’s first page in 2 minutes.</p>
       <div class="cta-block">
-        <a href="#checkout" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
+        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
         <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
         <p class="trust-sub">1,567 Printable Pages &bull; 15 PDFs &bull; One-Time Payment &bull; 30-Day Guarantee</p>
         <p class="digital-disclaimer">Please note: this is a digital PDF download delivered immediately after checkout; no physical product will be shipped.</p>
@@ -1747,7 +1793,7 @@
       $<span class="js-price">37</span> <s style="color:#8B909B;font-weight:600;font-size:13px;">$97</s>
       <small>1,567 Pages &bull; 15 Instant PDFs</small>
     </div>
-    <a href="#checkout" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
+    <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
   </aside>
 
   <!-- Image Lightbox & Legal Policy Modal -->
@@ -1840,10 +1886,19 @@
     // Mobile sticky CTA visibility
     const sticky = document.getElementById('mobileSticky');
     const hero = document.getElementById('top');
-    window.addEventListener('scroll', () => {
-      if (!hero || !sticky) return;
-      sticky.classList.toggle('visible', hero.getBoundingClientRect().bottom < 80);
-    }, { passive: true });
+    if (hero && sticky) {
+      const setSticky = bottom => sticky.classList.toggle('visible', bottom <= 80);
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(([entry]) => setSticky(entry.boundingClientRect.bottom), {
+          rootMargin: '-80px 0px 0px 0px'
+        });
+        observer.observe(hero);
+      } else {
+        const updateSticky = () => setSticky(hero.getBoundingClientRect().bottom);
+        updateSticky();
+        window.addEventListener('scroll', updateSticky, { passive: true });
+      }
+    }
 
     // Lightbox & Policy Modal
     const backdrop = document.getElementById('modalBackdrop');
