@@ -1725,6 +1725,35 @@
   </div>
 
   <script>
+    // Track the landing page. ThriveCart owns checkout and purchase events.
+    (function (w, d) {
+      if (w.fbq) return;
+      const pixel = w.fbq = function () {
+        if (pixel.callMethod) pixel.callMethod.apply(pixel, arguments);
+        else pixel.queue.push(arguments);
+      };
+      if (!w._fbq) w._fbq = pixel;
+      pixel.push = pixel;
+      pixel.loaded = true;
+      pixel.version = '2.0';
+      pixel.queue = [];
+
+      const script = d.createElement('script');
+      script.async = true;
+      script.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      d.head.appendChild(script);
+    })(window, document);
+    window.fbq('init', '1140002712161412');
+    window.fbq('track', 'PageView');
+    window.fbq('track', 'ViewContent', {
+      content_ids: ['product-1'],
+      content_type: 'product',
+      content_name: 'Lesson Drawer Full-Year Preschool Curriculum (15 PDFs)',
+      value: 37,
+      currency: 'USD'
+    });
+  </script>
+  <script>
     /**
      * =========================================================================
      * LESSON DRAWER LIVE CONFIG — Pre-wired to your ThriveCart subdomain!
@@ -1743,15 +1772,6 @@
       link.href = qs ? CONFIG.CHECKOUT_URL + (CONFIG.CHECKOUT_URL.includes('?') ? '&' : '?') + qs.slice(1) : CONFIG.CHECKOUT_URL;
       link.setAttribute('rel', 'noopener noreferrer');
       link.setAttribute('referrerpolicy', 'no-referrer');
-      link.addEventListener('click', () => {
-        if (typeof window.fbq === 'function') {
-          window.fbq('track', 'InitiateCheckout', {
-            value: CONFIG.PRICE_USD,
-            currency: 'USD',
-            content_name: 'Lesson Drawer Full-Year Preschool Curriculum (15 PDFs)'
-          });
-        }
-      });
     });
 
     // Interactive 4-Tab Sample Flipper
