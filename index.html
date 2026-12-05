@@ -761,12 +761,6 @@
       .price-line { font-size: 16px; margin: 7px 0 2px; }
       .trust-sub { font-size: 12px; }
       .peek-jump { font-size: 12.5px; padding: 6px 13px; margin-top: 8px; }
-      .wk1-kicker { font-size: 10.2px; padding: 4px 10px; letter-spacing: 0.03em; white-space: nowrap; }
-      .reviews-badge { font-size: 9.8px; letter-spacing: 0.015em; padding: 5px 10px; gap: 5px; white-space: nowrap; }
-      .reviews-badge .stars-row { gap: 1.5px; }
-      .reviews-badge .stars-row svg { width: 11.5px; height: 11.5px; }
-      .tab-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-      .tab-btn { font-size: 13px; padding: 9px 8px; width: 100%; }
       .pay-row { gap: 5px; margin-top: 8px; flex-wrap: nowrap; }
       .pay-icon { width: 50px; height: 26px; padding: 0; gap: 2.5px; border-radius: 5px; }
       .pay-icon svg { width: 38px; height: 16px; }
@@ -1545,6 +1539,37 @@
       .bundle-sec { --section-height: 1400px; }
       .navy-sec { --section-height: 435px; }
       .faq-band { --section-height: 790px; }
+    }
+
+    /* Late mobile overrides (placed after all base section rules so they win cascade) */
+    @media (max-width: 560px) {
+      .wk1-kicker {
+        font-size: 9.8px;
+        padding: 4px 10px;
+        letter-spacing: 0.025em;
+        white-space: nowrap;
+        max-width: 100%;
+      }
+      .reviews-badge {
+        font-size: 9.8px;
+        letter-spacing: 0.015em;
+        padding: 5px 11px;
+        gap: 5px;
+        white-space: nowrap;
+        max-width: 100%;
+      }
+      .reviews-badge .stars-row { gap: 1.5px; }
+      .reviews-badge .stars-row svg { width: 11.5px; height: 11.5px; }
+      .tab-buttons {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+      }
+      .tab-btn {
+        font-size: 13px;
+        padding: 9px 8px;
+        width: 100%;
+      }
     }
   </style>
 </head>
