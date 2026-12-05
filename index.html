@@ -1579,8 +1579,271 @@
       .faq-band { --section-height: 790px; }
     }
 
+    /* =========================================================================
+       10-SECTION HIGH-VELOCITY VISUAL PROOF STYLES
+    ========================================================================= */
+    /* Section 2: Quick 4-Icon Proof & Objection-Killer Strip */
+    .proof-strip {
+      background: var(--sage);
+      color: #FFFFFF;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(25, 58, 28, 0.18);
+    }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 14px;
+    }
+    @media (min-width: 820px) {
+      .proof-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+    }
+    .proof-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+    .proof-ico {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #FFF3C4;
+      color: #214969;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .proof-txt strong {
+      display: block;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 13.8px;
+      font-weight: 600;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+    .proof-txt span {
+      display: block;
+      font-size: 11.6px;
+      font-weight: 700;
+      color: #EAF5E6;
+      line-height: 1.25;
+    }
+
+    /* Compact pain/solution bullet list inside Section 5 */
+    .pain-checks {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+      display: grid;
+      gap: 9px;
+    }
+    .pain-checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 15.8px;
+      line-height: 1.48;
+      color: var(--ink-body);
+    }
+    .pain-checks svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .fit-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--sage);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      font-size: 14.8px;
+      color: var(--ink);
+    }
+    .fit-box strong { color: var(--navy-deep); }
+
+    /* Embedded 3-Stage Dark Navy Progression Card inside Section 6 */
+    .skills-sec {
+      background: var(--cream);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 54px;
+    }
+    .navy-panel {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 34px 20px 30px;
+      margin-top: 36px;
+      text-align: center;
+      box-shadow: 0 16px 38px rgba(23, 52, 76, 0.2);
+    }
+    @media (min-width: 820px) {
+      .navy-panel { padding: 40px 30px 36px; }
+    }
+    .navy-panel h3.np-title {
+      color: #FFFFFF;
+      font-size: clamp(21px, 2.7vw, 30px);
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      max-width: 720px;
+      margin: 0 auto 22px;
+    }
+
+    /* Compact Parent Guide strip inside Section 7 */
+    .guide-strip {
+      margin-top: 34px;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (min-width: 820px) {
+      .guide-strip { grid-template-columns: 0.85fr 1.15fr; gap: 30px; padding: 26px 30px; }
+    }
+    .guide-strip h3 {
+      font-size: clamp(20px, 2.4vw, 25px);
+      color: var(--coral);
+      margin-bottom: 8px;
+      text-align: left;
+    }
+    .guide-strip p {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink-body);
+      text-align: left;
+      line-height: 1.56;
+    }
+
+    /* Itemized Value-Stack Column in Section 8 */
+    .b-right {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+    .b-val {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #7D828E;
+      text-decoration: line-through;
+      white-space: nowrap;
+    }
+    .b-row.total .b-val {
+      font-size: 15.5px;
+      color: #7D828E;
+    }
+    .b-save-pill {
+      display: inline-block;
+      background: #E6F0E4;
+      color: #214B29;
+      font-size: 11.8px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .cmp-win-tag {
+      display: inline-block;
+      background: var(--coral);
+      color: #FFFFFF;
+      font-size: 10.8px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    /* Section 9: Guarantee + Maker Note */
+    .trust-close-sec {
+      background: var(--white);
+      padding: 46px 0 50px;
+    }
+    .trust-close-sec .note-box {
+      margin-top: 28px;
+    }
+
+    /* Section 10: Post-FAQ Final Closer Card */
+    .post-faq-closer {
+      margin-top: 34px;
+      background: #FFFBF3;
+      border: 2px solid rgba(36, 31, 23, 0.16);
+      border-radius: 18px;
+      padding: 32px 22px;
+      text-align: center;
+      box-shadow: 0 14px 34px rgba(38, 28, 12, 0.12);
+    }
+    .post-faq-closer h3 {
+      font-size: clamp(22px, 3vw, 31px);
+      color: var(--navy-deep);
+      margin-bottom: 8px;
+    }
+    .post-faq-closer .closer-sub {
+      color: var(--ink-muted);
+      font-size: 16px;
+      font-weight: 600;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Section rhythm tightening */
+    .peek-sec { padding: 38px 0 46px; content-visibility: visible; }
+    .peek-lead { margin-bottom: 18px; }
+    .reviews-sec { padding: 44px 0 48px; border-bottom: 1px solid var(--border); }
+    .story-sec { padding: 44px 0 48px; }
+    .story-row + .story-row { margin-top: 38px; }
+    .steps-band { background: var(--white); padding: 44px 0 48px; border-top: none; }
+    .bundle-sec { padding: 46px 0 50px; }
+    .faq-band { padding: 48px 0 36px; }
+
+    /* Content-visibility updates for streamlined 10 sections */
+    @media screen {
+      .skills-sec { --section-height: 2200px; }
+      .story-sec { --section-height: 1550px; }
+      .steps-band { --section-height: 1200px; }
+      .peek-sec { --section-height: 820px; }
+      .reviews-sec { --section-height: 1450px; }
+      .bundle-sec { --section-height: 1850px; }
+      .trust-close-sec { --section-height: 980px; }
+      .faq-band { --section-height: 1250px; }
+      :where(.story-sec, .skills-sec, .steps-band, .reviews-sec, .bundle-sec, .trust-close-sec, .faq-band):not(:target) {
+        content-visibility: auto;
+        contain-intrinsic-block-size: auto var(--section-height);
+      }
+    }
+    @media screen and (min-width: 900px) {
+      .skills-sec { --section-height: 1750px; }
+      .story-sec { --section-height: 980px; }
+      .steps-band { --section-height: 980px; }
+      .reviews-sec { --section-height: 960px; }
+      .bundle-sec { --section-height: 1380px; }
+      .trust-close-sec { --section-height: 760px; }
+      .faq-band { --section-height: 980px; }
+    }
+
     /* Late mobile overrides (placed after all base section rules so they win cascade) */
     @media (max-width: 560px) {
+      .proof-strip { padding: 12px 0; }
+      .proof-grid { gap: 7px; }
+      .proof-item { padding: 7px 8px; gap: 7px; justify-content: flex-start; }
+      .proof-ico { width: 24px; height: 24px; }
+      .proof-txt strong { font-size: 12.2px; }
+      .proof-txt span { font-size: 10.6px; }
       .wk1-kicker {
         font-size: 9.8px;
         padding: 4px 10px;
@@ -1589,15 +1852,15 @@
         max-width: 100%;
       }
       .reviews-badge {
-        font-size: 9.8px;
-        letter-spacing: 0.015em;
-        padding: 5px 11px;
-        gap: 5px;
+        font-size: 9.6px;
+        letter-spacing: 0.012em;
+        padding: 5px 9px;
+        gap: 4px;
         white-space: nowrap;
         max-width: 100%;
       }
       .reviews-badge .stars-row { gap: 1.5px; }
-      .reviews-badge .stars-row svg { width: 11.5px; height: 11.5px; }
+      .reviews-badge .stars-row svg { width: 11px; height: 11px; }
       .tab-buttons {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -1608,6 +1871,19 @@
         padding: 9px 8px;
         width: 100%;
       }
+      .b-right { width: 100%; justify-content: flex-start; }
+      .post-faq-closer { padding: 24px 14px; }
+      .navy-panel { padding: 26px 14px 22px; }
+      .guide-strip { padding: 16px; }
+      .peek-sec { padding: 28px 0 36px; }
+      .reviews-sec { padding: 34px 0 38px; }
+      .story-sec { padding: 32px 0 36px; }
+      .skills-sec { padding: 34px 0 38px; }
+      .steps-band { padding: 32px 0 36px; }
+      .bundle-sec { padding: 34px 0 38px; }
+      .trust-close-sec { padding: 32px 0 36px; }
+      .faq-band { padding: 36px 0 30px; }
+      .btn-cta { font-size: 13.4px; padding: 14px 10px; min-height: 46px; letter-spacing: 0.012em; }
     }
   </style>
 </head>
@@ -1619,7 +1895,7 @@
   </div>
 
   <!-- =========================================================================
-       SECTION 1: ABOVE-THE-FOLD HERO
+       SECTION 1: ABOVE-THE-FOLD HERO (Visual Hook + Value Prop + CTA #1)
   ========================================================================= -->
   <section class="hero" id="top">
     <div class="container">
@@ -1638,12 +1914,11 @@
           <p class="hero-eyebrow">Ink-saving B&amp;W printables &bull; Zero messy crafts &bull; No prep required</p>
           <h1>35-Week Printable Preschool Curriculum for <span style="white-space:nowrap;">Ages 4–5:</span> Kindergarten-Ready in 15&nbsp;Min a Day</h1>
 
-          <!-- Hand-drawn coral watercolor underline matching Ad 4 & Moments At Home warmth -->
           <svg class="brush-divider" viewBox="0 0 320 14" fill="none" aria-hidden="true">
             <path d="M6 8.5C78 4.2 214 3.4 314 7.8C242 10.6 106 11.4 6 8.5Z" fill="#F09892" opacity="0.88"/>
           </svg>
 
-          <!-- Mobile Above-the-Fold Real Printed Worksheets Showcase (Visible immediately on 390x844!) -->
+          <!-- Mobile Above-the-Fold Real Printed Worksheets Showcase -->
           <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
             <div class="mob-tile">
               <picture>
@@ -1663,7 +1938,7 @@
             </div>
           </div>
 
-          <p class="hero-sub">All <strong>1,567 ready-to-print pages across 15 organized PDFs</strong>: 9 monthly workbooks (979p), 141-page summer review, 3 skill-sorted quick-pull books (426p), plus year map &amp; 20 covers.</p>
+          <p class="hero-sub"><strong>1,567 ready-to-print pages across 15 organized PDFs</strong> &mdash; 9 monthly books, summer review &amp; 3 skill-sorted folders.</p>
 
           <div class="hero-facts">
             <span>
@@ -1685,19 +1960,17 @@
           </div>
 
           <div class="cta-block">
-            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; SAVE 60% &rarr;</span></a>
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; SAVE 60% &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-            <p class="trust-sub">Less than $4/month (skip $200+ boxes &amp; monthly apps) &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
-            <a href="#inside" class="peek-jump">Peek inside real Week 1 pages before you buy &darr;</a>
+            <p class="trust-sub">Less than $4/month (no subscription) &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
+            <a href="#inside" class="peek-jump">Peek inside real Week 1 pages below &darr;</a>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
-              <!-- Apple Pay (exact flexbox centered mark + word) -->
               <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
                 <svg class="brand-mark apple-mark" viewBox="0 0 14 17" aria-hidden="true">
                   <path d="M11.6 9c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.5-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2C.1 8.8 1.2 12.4 2.5 14.3c.6.9 1.4 2 2.4 1.9 1 0 1.4-.6 2.5-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.7-.9 2.4-1.9.7-1.1 1-2.1 1-2.2 0 0-1.8-.7-1.8-3.1zM9.6 3c.5-.6.9-1.5.8-2.4-.8 0-1.7.5-2.2 1.1-.5.5-.9 1.4-.8 2.3.9.1 1.7-.4 2.2-1z" fill="#111111"/>
                 </svg>
                 <span class="pay-word">Pay</span>
               </span>
-              <!-- Google Pay (exact flexbox centered mark + word) -->
               <span class="pay-icon" title="Google Pay" aria-label="Google Pay">
                 <svg class="brand-mark" viewBox="0 0 18 18" aria-hidden="true">
                   <path d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92a8.78 8.78 0 0 0 2.68-6.62z" fill="#4285F4"/>
@@ -1707,13 +1980,11 @@
                 </svg>
                 <span class="pay-word gpay-word">Pay</span>
               </span>
-              <!-- Visa -->
               <span class="pay-icon" title="Visa">
                 <svg viewBox="0 0 54 24" role="img" aria-label="Visa">
                   <text x="26.5" y="12.4" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="900" font-style="italic" letter-spacing="0.4" fill="#1A1F71">VISA</text>
                 </svg>
               </span>
-              <!-- Mastercard -->
               <span class="pay-icon" title="Mastercard">
                 <svg viewBox="0 0 54 24" role="img" aria-label="Mastercard">
                   <circle cx="22" cy="12" r="8.2" fill="#EB001B"/>
@@ -1721,7 +1992,6 @@
                   <path d="M27 5.6a8.2 8.2 0 0 1 0 12.8 8.2 8.2 0 0 1 0-12.8z" fill="#FF5F00"/>
                 </svg>
               </span>
-              <!-- American Express -->
               <span class="pay-icon amex-pill" title="American Express">
                 <svg viewBox="0 0 54 24" role="img" aria-label="American Express">
                   <text x="27" y="12.3" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="900" letter-spacing="0.5" fill="#FFFFFF">AMEX</text>
@@ -1768,198 +2038,56 @@
     </div>
   </section>
 
-  <!-- SECTION 2A: FULL-WIDTH SAGE PROOF RIBBON -->
-  <section class="sage-ribbon">
+  <!-- =========================================================================
+       SECTION 2: QUICK 4-ICON OBJECTION-KILLER PROOF STRIP
+  ========================================================================= -->
+  <section class="proof-strip" aria-label="Key curriculum benefits">
     <div class="container">
-      <p>
-        <strong>EVERYTHING MAPPED OUT FROM SEPTEMBER TO MAY (+ SUMMER):</strong>
-        <strong>35 Weekly Lesson Plans</strong> &bull; 9 Monthly Workbooks (<strong>979 pages</strong>) &bull;
-        Full Summer Review Packet (<strong>141 pages</strong>) &bull; 3 Skill-Sorted Practice Books for Alphabet, Numbers &amp; Sight Words (<strong>426 pages</strong>) &bull; 20 Printable Covers.
-      </p>
-    </div>
-  </section>
-
-  <!-- SECTION 2B: 3D BINDER + 5-SHEET INSIDE FAN (With Warm Editorial Watercolor Splashes!) -->
-  <section class="sec-white">
-    <div class="container">
-      <div class="split-2">
-        <div class="binder-stage">
-          <div class="splash-art">
-            <svg class="splash-svg" viewBox="0 0 520 440" fill="none" aria-hidden="true">
-              <path d="M108 98C48 118 14 180 36 236C54 282 102 272 100 314C98 352 142 380 202 366C262 352 312 308 300 226C288 144 182 74 108 98Z" fill="#C45043" opacity="0.28"/>
-              <path d="M272 52C344 30 434 72 456 142C474 198 504 228 476 284C448 338 372 332 324 360C276 388 212 350 210 270C208 190 206 72 272 52Z" fill="#E4B86B" opacity="0.44"/>
-              <path d="M162 288C96 314 74 378 128 412C182 446 276 406 356 414C428 422 468 366 428 320C388 274 238 258 162 288Z" fill="#6F9A8A" opacity="0.28"/>
-              <circle cx="64" cy="96" r="10" fill="#C45043" opacity="0.34"/>
-              <circle cx="38" cy="136" r="6" fill="#C45043" opacity="0.28"/>
-              <circle cx="468" cy="102" r="11" fill="#E4B86B" opacity="0.48"/>
-              <circle cx="492" cy="142" r="6" fill="#E4B86B" opacity="0.4"/>
-              <circle cx="88" cy="378" r="8" fill="#6F9A8A" opacity="0.34"/>
-              <circle cx="446" cy="392" r="9" fill="#6F9A8A" opacity="0.32"/>
-            </svg>
-            <picture>
-              <source type="image/avif" srcset="assets/responsive/binder_3d_transparent-400.avif 400w, assets/responsive/binder_3d_transparent-640.avif 640w, assets/responsive/binder_3d_transparent-680.avif 680w"
-                sizes="auto, min(392px, calc(100vw - 64px))" />
-              <source srcset="assets/responsive/binder_3d_transparent-400.webp 400w, assets/responsive/binder_3d_transparent-560.webp 560w, assets/binder_3d_transparent.webp 680w" sizes="min(392px, calc(100vw - 64px))" type="image/webp" />
-              <img src="assets/binder_3d_transparent.png" width="680" height="711" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/binder_3d_transparent.webp" alt="Studio 3D white 3-ring binder with September Preschool Workbook cover and peeking Ways to Show 8 worksheet" />
-            </picture>
-          </div>
-          <span class="subtle-label">Print 1 Sheet or Fill a 3-Ring Binder &bull; 1,567 Total Printable Pages</span>
-        </div>
-        <div class="fan-stage">
-          <div class="splash-art">
-            <svg class="splash-svg" viewBox="0 0 560 400" fill="none" aria-hidden="true">
-              <path d="M126 84C202 34 350 28 426 84C490 132 518 214 468 286C418 356 298 384 192 352C88 320 46 232 68 158C80 118 98 104 126 84Z" fill="#E4B86B" opacity="0.28"/>
-              <path d="M308 42C374 18 450 56 466 116C482 176 428 220 364 202C300 184 248 66 308 42Z" fill="#C45043" opacity="0.25"/>
-              <circle cx="458" cy="54" r="9" fill="#C45043" opacity="0.32"/>
-              <circle cx="486" cy="84" r="6" fill="#C45043" opacity="0.26"/>
-              <circle cx="82" cy="322" r="10" fill="#E4B86B" opacity="0.38"/>
-              <circle cx="114" cy="354" r="6" fill="#6F9A8A" opacity="0.3"/>
-            </svg>
-            <picture>
-              <source type="image/avif" srcset="assets/responsive/sample_5sheet_fan_transparent-520.avif 520w, assets/responsive/sample_5sheet_fan_transparent-640.avif 640w, assets/responsive/sample_5sheet_fan_transparent-800.avif 800w, assets/responsive/sample_5sheet_fan_transparent-1192.avif 1192w"
-                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, (min-width: 610px) 550px, calc(100vw - 56px)" />
-              <source srcset="assets/responsive/sample_5sheet_fan_transparent-520.webp 520w, assets/responsive/sample_5sheet_fan_transparent-760.webp 760w, assets/sample_5sheet_fan_transparent.webp 1192w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, (min-width: 610px) 550px, calc(100vw - 56px)" type="image/webp" />
-              <img src="assets/sample_5sheet_fan_transparent.png" width="1192" height="627" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/sample_5sheet_fan_transparent.webp" alt="Five real inside pages fanned out: Forest Patterns, Ways to Show 8, Alphabet Introduction Aa, CVC Words, and Sight Words is" />
-            </picture>
-          </div>
-          <span class="zoom-cue">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
-            Tap any page preview to zoom in
+      <div class="proof-grid">
+        <div class="proof-item">
+          <span class="proof-ico" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           </span>
+          <div class="proof-txt">
+            <strong>Ink-Saving B&amp;W</strong>
+            <span>Home or library printer</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-ico" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <div class="proof-txt">
+            <strong>15 Min / Day</strong>
+            <span>Zero messy crafts</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-ico" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </span>
+          <div class="proof-txt">
+            <strong>Instant Drive PDFs</strong>
+            <span>15 cleanly labeled files</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-ico" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <div class="proof-txt">
+            <strong>30-Day Guarantee</strong>
+            <span>Full refund, zero risk</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 2C: CREAM "EASY BUTTON" BOX + CTA #2 -->
-  <section class="easy-wrap">
-    <div class="container-narrow">
-      <div class="easy-box">
-        <h2>Lesson Drawer Is Your Easy Button for Calm, Hands-On Preschool Learning—With Every Core Skill Mapped Out.</h2>
-        <p class="lead">Just download, print a page on regular US Letter paper, and go. It’s a complete 9-month preschool curriculum + summer review you can start any time of year.</p>
-        <div class="cta-block">
-          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET THE CURRICULUM &mdash; 60% OFF &rarr;</span></a>
-          <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-          <p class="digital-disclaimer">Please note: this is a digital PDF product for instant download; no physical product will be mailed to you.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 2D: STAGGERED 2x2 PAIN & SOLUTION (ALL BRAND-NEW DOCUMENTARY PHOTOS!) -->
-  <section class="story-sec">
-    <div class="container">
-      <div class="story-row">
-        <div class="duo-collage">
-          <div class="photo-mat">
-            <picture>
-              <source type="image/avif" srcset="assets/responsive/photo_siblings_homework-512.avif 512w, assets/responsive/photo_siblings_homework-640.avif 640w, assets/responsive/photo_siblings_homework-960.avif 960w, assets/responsive/photo_siblings_homework-1200.avif 1200w"
-                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
-              <img src="assets/responsive/photo_siblings_homework-800.webp" srcset="assets/responsive/photo_siblings_homework-480.webp 480w, assets/responsive/photo_siblings_homework-800.webp 800w, assets/responsive/photo_siblings_homework-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
-            </picture>
-            <p class="photo-cap">Calm, focused learning time—whether solo or right alongside siblings</p>
-          </div>
-          <div class="photo-mat">
-            <picture>
-              <source type="image/avif" srcset="assets/responsive/photo_child_scissors-512.avif 512w, assets/responsive/photo_child_scissors-640.avif 640w, assets/responsive/photo_child_scissors-960.avif 960w, assets/responsive/photo_child_scissors-1200.avif 1200w"
-                sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
-              <img src="assets/responsive/photo_child_scissors-800.webp" srcset="assets/responsive/photo_child_scissors-480.webp 480w, assets/responsive/photo_child_scissors-800.webp 800w, assets/responsive/photo_child_scissors-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Four-year-old's hands cutting along dashed lines of a printed palm tree Scissor Practice worksheet with blue kid-safe scissors" />
-            </picture>
-            <p class="photo-cap">Hands-on fine motor &amp; scissor practice with zero messy craft prep</p>
-          </div>
-        </div>
-        <div class="story-copy">
-          <h2 class="coral-heading">Finally, a Simple Way to Build Kindergarten Readiness—Without Hours of Prep, Messy Crafts, or Guesswork</h2>
-          <p>The typical approach to preschool prep puts families through hours of searching, prepping, and piecing together mismatched activities—only to end up with scattered pages and inconsistent results.</p>
-          <p>The truth is, craft-heavy plans and rigid, repetitive drills rarely hold a preschooler’s attention for long. When learning feels like a chore or requires complicated setup, it’s hard to stay consistent—and harder to tell whether key foundational skills are actually being covered in the right order.</p>
-          <p>Meanwhile, boxed physical curriculums often cost <strong>$200–$300 per child</strong> (and can only be written in once), while monthly printable subscriptions keep charging month after month.</p>
-          <p>Preschool prep works best when it’s simple: <strong>one organized, step-by-step curriculum</strong> that’s ready to print in seconds whenever learning time fits the day.</p>
-        </div>
-      </div>
-
-      <div class="story-row rev">
-        <div class="story-copy">
-          <h2 class="coral-heading">Print 1 Page. Grab Crayons &amp; a Pencil. Enjoy 15 Calm, Screen-Free Minutes.</h2>
-          <p><strong>Lesson Drawer</strong> maps out all <strong>35 weekly plans</strong> in clear Kindergarten-readiness order—starting gently with Letters A–D &amp; Numbers 0–3 in Month 1, and building step-by-step to Teen Numbers, Ten Frames, Early Addition, Short Vowels &amp; <strong>CVC reading words</strong> by Month 9.</p>
-          <p>Instead of repetitive busywork, each week blends hands-on, ink-saving black-and-white activities: <strong>dot-marker hunts, color-by-number, cut-and-paste patterns, scissor practice, tracing, phonics &amp; draw-and-write prompts</strong> designed to keep young learners engaged while building real skills.</p>
-          <p>And whenever a child wants to repeat a favorite activity—or needs extra practice on a specific letter or number—a fresh copy prints in seconds.</p>
-          <div class="cta-block left-align">
-            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET THE PRESCHOOL CURRICULUM &rarr;</span></a>
-            <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-            <p class="digital-disclaimer">Digital PDF download &bull; Start printing in 2 minutes &bull; No physical binder ships.</p>
-          </div>
-        </div>
-        <div class="photo-mat">
-          <picture>
-            <source type="image/avif" srcset="assets/responsive/photo_crayon_ava-512.avif 512w, assets/responsive/photo_crayon_ava-640.avif 640w, assets/responsive/photo_crayon_ava-896.avif 896w"
-              sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
-            <img src="assets/responsive/photo_crayon_ava-800.webp" srcset="assets/responsive/photo_crayon_ava-480.webp 480w, assets/responsive/photo_crayon_ava-800.webp 800w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="896" height="1036" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_crayon_ava.jpg" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
-          </picture>
-          <p class="photo-cap">Real Lesson Drawer worksheets (Month 3 &amp; Month 4) &bull; Just print &amp; add crayons</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 3: "IMAGINE..." FUTURE-PACING BAND -->
-  <section class="imagine-band">
-    <div class="container">
-      <p>Imagine a simple print-and-go routine that never requires hours of prep, complicated craft supplies, or guessing which skill to teach next.</p>
-      <p>Imagine your child heading into Kindergarten with real confidence—knowing their letters, sounds, sight words, and numbers—built through just 15 calm, screen-free minutes a day.</p>
-    </div>
-  </section>
-
-  <!-- SECTION 4: FLEXIBLE ROUTINE + 3 SIMPLE STEPS + REAL GOOGLE DRIVE FOLDER PREVIEW -->
-  <section class="steps-band">
-    <div class="container">
-      <div class="moments-wrap">
-        <h2>Flexible Enough to Fit Any Daily Routine (No Rigid Schedule Required)</h2>
-        <div class="moments-grid">
-          <div class="moment-item">
-            <h3>Short, 15-minute daily sessions</h3>
-            <p>Start any day of the year and move at your child’s pace—whether it’s a quiet morning block, after-preschool review, or a calm afternoon activity.</p>
-          </div>
-          <div class="moment-item sage-top">
-            <h3>Hands-on variety without messy prep</h3>
-            <p>Mix Color-by-Number, Monster Haircut scissor pages, Dot-the-Letter hunts, and cut-and-paste patterns—a calm, screen-free routine that stays fresh.</p>
-          </div>
-          <div class="moment-item gold-top">
-            <h3>Print only what fits today</h3>
-            <p>Unlike single-use store workbooks, reprint any favorite or extra-practice sheet whenever needed—and reuse the entire collection across your household.</p>
-          </div>
-        </div>
-      </div>
-
-      <h2>From Checkout to Your First Page in 2 Minutes</h2>
-      <p style="color:var(--ink-muted); max-width:620px; margin:0 auto; font-weight:600;">No apps to install. No messy zip of 1,500 loose images. Just 15 clean, labeled PDFs.</p>
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-circle">1</div>
-          <h3>Instant Digital Access</h3>
-          <p>Right after checkout, you receive instant access on your confirmation page and via email receipt to your quick-start download guide and organized Google Drive folder.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-circle">2</div>
-          <h3>Glance at the Weekly Plan</h3>
-          <p>Each week opens with a simple 1-page chart showing the exact letter, sight words, number, shape &amp; review pages to print.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-circle">3</div>
-          <h3>Print 1 Page &amp; Go</h3>
-          <p>Print on regular US Letter paper (8.5 &times; 11&Prime;) at home, a local library, or an office supply store—then grab basic supplies like crayons and a pencil.</p>
-        </div>
-      </div>
-
-      <div class="drive-preview">
-        <div class="photo-mat">
-          <img src="assets/responsive/gdrive_instant_access-900.webp" srcset="assets/responsive/gdrive_instant_access-480.webp 480w, assets/responsive/gdrive_instant_access-900.webp 900w, assets/responsive/gdrive_instant_access-1320.webp 1320w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1480" height="820" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/gdrive_instant_access.png" alt="Preview of the organized Lesson Drawer Google Drive folder showing all 15 printable PDF files and exact page counts" />
-        </div>
-        <p class="photo-cap">Inside your organized Google Drive folder &bull; All 15 PDFs cleanly named by month &amp; skill (tap to zoom)</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 5: "A PEEK INTO WEEK 1" SWIPEABLE CAROUSEL + 12 PAGES + 4-TAB FLIPPER + SKILLS -->
+  <!-- =========================================================================
+       SECTION 3: IMMEDIATE REAL PROOF — SWIPEABLE WEEK 1 CAROUSEL + CTA #2
+       (Moved from #8 to #3 so cold mobile visitors inspect real pages immediately!)
+  ========================================================================= -->
   <section class="peek-sec" id="inside">
     <div class="container">
       <p class="peek-lead">Flip through real Month 1, Week 1 pages before you buy:</p>
@@ -2004,7 +2132,7 @@
             </div>
             <div class="wk1-meta">
               <strong>3. Line Tracing (Pre-Writing Control)</strong>
-              <span>Builds steady pencil grip &amp; hand-eye control with fun waves, loops, and zigzags — zero prep required.</span>
+              <span>Builds steady pencil grip &amp; hand-eye control with fun waves, loops, and zigzags &mdash; zero prep required.</span>
             </div>
           </article>
 
@@ -2014,7 +2142,7 @@
             </div>
             <div class="wk1-meta">
               <strong>4. Sight Words: &ldquo;the&rdquo; (4-Box Routine)</strong>
-              <span>Read it, Color it, Dot it &amp; Trace it — all 68 Kindergarten sight words follow this kid-friendly routine.</span>
+              <span>Read it, Color it, Dot it &amp; Trace it &mdash; all 68 Kindergarten sight words follow this kid-friendly routine.</span>
             </div>
           </article>
 
@@ -2024,7 +2152,7 @@
             </div>
             <div class="wk1-meta">
               <strong>5. Ways to Show 0 (Multi-Sensory Math)</strong>
-              <span>Builds real number sense from Week 1 using ten frames, fingers, number words &amp; numeral tracing (0–20 included).</span>
+              <span>Builds real number sense from Week 1 using ten frames, fingers, number words &amp; numeral tracing (0&ndash;20 included).</span>
             </div>
           </article>
 
@@ -2050,15 +2178,200 @@
         <p class="wk1-swipe-hint">Swipe left/right or tap arrows &bull; Tap any page to zoom full-screen &bull; 35 full weeks included!</p>
       </div>
 
-      <div class="peek-board">
-        <img src="assets/responsive/peek_12_pages_year-1040.webp" srcset="assets/responsive/peek_12_pages_year-560.webp 560w, assets/responsive/peek_12_pages_year-1040.webp 1040w, assets/responsive/peek_12_pages_year-1400.webp 1400w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1400" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/peek_12_pages_year.jpg" alt="12 actual Lesson Drawer worksheets sampled across September through May plus Summer" />
-        <div class="peek-board-bar">Tap to zoom &bull; Plus 12 more real pages sampled across Months 1–9 &amp; the Summer Review Packet</div>
+      <!-- Peak-Desire CTA #2 directly after inspecting Week 1 pages -->
+      <div class="cta-block" style="margin-top:16px;">
+        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>UNLOCK ALL 35 WEEKS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
+        <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% Today!</span></p>
+        <p class="trust-sub">All 1,567 Printable Pages (15 PDFs) &bull; Instant Google Drive Download</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 4: PARENT REVIEWS & 5-STAR SOCIAL PROOF + CTA #3
+       (Moved from #9 to #4 so social validation hits right after sample inspection!)
+  ========================================================================= -->
+  <section class="reviews-sec" id="reviews">
+    <div class="container">
+      <div class="reviews-head">
+        <div class="reviews-badge">
+          <span class="stars-row" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          </span>
+          Trusted by More Than 500+ Families
+        </div>
+        <h2>What Parents Are Saying About Lesson Drawer</h2>
+        <p class="reviews-sub">Real families using our 15-minute daily printables to make preschool prep calm, screen-free, and fun.</p>
       </div>
 
-      <!-- Interactive 4-Tab Flipper so families can inspect exact skill areas -->
-      <div class="tab-showcase">
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">Finally a curriculum I actually stick with!</p>
+              <p>&ldquo;I used to spend Sunday nights scrolling Pinterest trying to piece together worksheets, and half the time I gave up.</p>
+              <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Sarah M., Mom of 2</div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">So organized and doesn&rsquo;t kill my printer ink!</p>
+              <p>&ldquo;I hesitated because I&rsquo;ve bought giant digital bundles before that were just a chaotic folder of random PDFs.</p>
+              <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Jessica T., Pre-K Homeschool Mom</div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">Better than the $250 boxed set we bought last year.</p>
+              <p>&ldquo;We spent over $200 on a big physical curriculum box and my daughter got bored by week three.</p>
+              <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Amanda R., Mom of a 4- and 2-year-old</div>
+        </article>
+
+        <article class="review-card wide">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!</p>
+              <p>&ldquo;The variety keeps her hooked—one day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten-frame counting.</p>
+              <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Lauren K., Mom of a 4-year-old</div>
+        </article>
+
+        <article class="review-card wide">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">The skill-sorted books alone are worth the $37.</p>
+              <p>&ldquo;My son breezed through shapes and colors, so we skipped ahead, while using the extra Alphabet and Numbers books to practice writing the number 8 and letter B a few extra times.</p>
+              <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Megan D., Kindergarten Prep Mom</div>
+        </article>
+      </div>
+
+      <!-- Peak-Trust CTA #3 directly after social proof -->
+      <div class="cta-block" style="margin-top:28px;">
+        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>JOIN 500+ FAMILIES &mdash; SAVE 60% &rarr;</span></a>
+        <p class="trust-sub" style="margin-top:8px;">One-time $<span class="js-price">37</span> (regularly $97) &bull; Unlimited Household Reprints &bull; 30-Day Guarantee</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 5: COMPACT PAIN -> 15-MIN SOLUTION STORY (Zero Bloat)
+  ========================================================================= -->
+  <section class="story-sec">
+    <div class="container">
+      <div class="story-row">
+        <div class="photo-mat">
+          <picture>
+            <source type="image/avif" srcset="assets/responsive/photo_siblings_homework-512.avif 512w, assets/responsive/photo_siblings_homework-640.avif 640w, assets/responsive/photo_siblings_homework-960.avif 960w, assets/responsive/photo_siblings_homework-1200.avif 1200w"
+              sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
+            <img src="assets/responsive/photo_siblings_homework-800.webp" srcset="assets/responsive/photo_siblings_homework-480.webp 480w, assets/responsive/photo_siblings_homework-800.webp 800w, assets/responsive/photo_siblings_homework-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low" alt="Older brother doing homework beside his beaming 4-year-old sister coloring a printed preschool worksheet at the kitchen table" />
+          </picture>
+          <p class="photo-cap">Calm, screen-free learning time &mdash; solo or right alongside siblings</p>
+        </div>
+        <div class="story-copy">
+          <h2 class="coral-heading">Kindergarten Readiness Without Sunday Prep, Messy Crafts, or Guesswork</h2>
+          <p>Most preschool prep falls apart for one reason: it asks busy parents to spend hours hunting down random printables or buying supplies for crafts their child finishes in 4 minutes.</p>
+          <ul class="pain-checks">
+            <li><svg width="17" height="17" viewBox="0 0 20 20" fill="#C45043"><circle cx="10" cy="10" r="10"/><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>No more scattered Pinterest downloads</strong> or wondering which skill comes next</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 20 20" fill="#C45043"><circle cx="10" cy="10" r="10"/><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>No glitter, glue explosions, or prep</strong> &mdash; just regular paper, crayons, scissors &amp; a pencil</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 20 20" fill="#C45043"><circle cx="10" cy="10" r="10"/><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>No $250 single-use boxed sets</strong> or $15&ndash;$35/month recurring subscriptions</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="story-row rev">
+        <div class="story-copy">
+          <h2 class="coral-heading">Print 1 Page. Grab Crayons. Enjoy 15 Calm Minutes a Day.</h2>
+          <p><strong>Lesson Drawer</strong> maps out all <strong>35 weekly plans</strong> in exact Kindergarten-readiness order &mdash; from gentle Letters A&ndash;D &amp; Numbers 0&ndash;3 up to Teen Numbers, Ten Frames, Addition &amp; real <strong>CVC reading words</strong>.</p>
+          <p>Every week mixes hands-on, ink-saving activities kids actually look forward to: <strong>dot-marker hunts, color-by-number, Monster Haircut scissor sheets, cut-and-paste patterns, tracing &amp; phonics</strong>.</p>
+          <div class="fit-box">
+            <strong>Perfect for:</strong> Ages 4&ndash;5 Pre-K at home, after-preschool reinforcement, homeschoolers &amp; siblings (unlimited household reprints &mdash; print a fresh sheet anytime!).
+          </div>
+        </div>
+        <div class="photo-mat">
+          <picture>
+            <source type="image/avif" srcset="assets/responsive/photo_crayon_ava-512.avif 512w, assets/responsive/photo_crayon_ava-640.avif 640w, assets/responsive/photo_crayon_ava-896.avif 896w"
+              sizes="auto, (min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" />
+            <img src="assets/responsive/photo_crayon_ava-800.webp" srcset="assets/responsive/photo_crayon_ava-480.webp 480w, assets/responsive/photo_crayon_ava-800.webp 800w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="896" height="1036" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_crayon_ava.jpg" alt="Printed Alphabet Introduction Oo and Color by Number Turkey worksheets colored in waxy crayon with real Crayola crayons" />
+          </picture>
+          <p class="photo-cap">Real Lesson Drawer worksheets (Month 3 &amp; Month 4) &bull; Just print &amp; add crayons</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 6: CURRICULUM DEPTH — 4-TAB FLIPPER + SKILLS + MAP + PROGRESSION
+  ========================================================================= -->
+  <section class="skills-sec">
+    <div class="container">
+      <div class="tab-showcase" style="background:#FFFFFF; margin-top:0; margin-bottom:36px;">
         <h3>Flip Through More Real Pages by Skill</h3>
-        <p style="color:var(--ink-muted); margin:0; font-size:15.5px; font-weight:600;">Choose a category below, then tap any spread to inspect at full resolution</p>
+        <p style="color:var(--ink-muted); margin:0; font-size:15px; font-weight:600;">Choose a category below, then tap any spread to zoom full-screen</p>
         <div class="tab-buttons" role="tablist">
           <button type="button" class="tab-btn active" data-tab="tab_reading.png" role="tab" aria-selected="true">Letters &amp; Reading</button>
           <button type="button" class="tab-btn" data-tab="tab_math.png" role="tab" aria-selected="false">Numbers &amp; Math</button>
@@ -2077,284 +2390,242 @@
           </div>
           <span class="zoom-cue">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
-            Tap to zoom the full Sept–May Curriculum Map (Ages 4–5)
+            Tap to zoom the full Sept&ndash;May Curriculum Map
           </span>
         </div>
         <div>
-          <h2 style="font-size:clamp(24px,3vw,33px); margin-bottom:6px;">Your Child Will Learn:</h2>
-          <p style="color:var(--ink-muted); margin-top:0; font-weight:600;">Goes far beyond basic tracing and A-B-C — a structured Kindergarten-readiness progression from gentle foundations to early reading:</p>
+          <h2 style="font-size:clamp(24px,3vw,33px); margin-bottom:6px;">Every Kindergarten Skill Covered:</h2>
+          <p style="color:var(--ink-muted); margin-top:0; font-weight:600;">Way beyond basic tracing &mdash; a real step-by-step progression from first letters to early reading:</p>
           <ul class="star-list">
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Letters A–Z &amp; Phonics Rules:</strong> Uppercase, lowercase, both vowel sounds (<em>astronaut &amp; acorn</em>), consonant rules &amp; numbered stroke arrows.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Beginning Sounds:</strong> Spot, dot, match, and trace activities reinforcing every letter sound.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>68 Core Sight Words:</strong> Interactive 4-box routine (<em>Read it &bull; Color it &bull; Dot it &bull; Trace it</em>) + Match-Up review sheets.</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Letters A&ndash;Z &amp; Phonics Rules:</strong> Uppercase, lowercase, both vowel sounds (<em>astronaut &amp; acorn</em>) &amp; numbered stroke arrows.</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>68 Core Sight Words:</strong> Interactive 4-box routine (<em>Read it &bull; Color it &bull; Dot it &bull; Trace it</em>) + review sheets.</span></li>
             <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Rhyming, Short Vowels &amp; CVC Words:</strong> Decoding real words like <em>dog, cap, hat, pin, jam</em> by Month 9.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Numbers 0–20 &amp; Teen Ten-Frames:</strong> Multi-sensory math using ten frames, dice, tallies &amp; finger counts.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Early Addition &amp; Subtraction:</strong> Picture math, domino addition, dice addition, adding to 5, 10, 15 &amp; 20.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>12 Shapes &amp; All Core Colors:</strong> Circle, square, triangle, rectangle, oval, heart, star, pentagon, trapezoid, hexagon, rhombus &amp; diamond.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Cut-and-Paste Patterns &amp; Logic:</strong> AB, ABB, AAB &amp; ABC patterns, more/less, biggest/smallest &amp; visual discrimination.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Scissor Skills, Line Tracing &amp; Writing Prompts:</strong> Fine-motor practice plus seasonal draw-and-write prompts.</span></li>
-            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Over 1,560 Pages — Instant Access:</strong> Laid out simply, one month at a time, with 35 weekly plans!</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Numbers 0&ndash;20 &amp; Teen Ten-Frames:</strong> Multi-sensory math with ten frames, dice, tallies &amp; finger counts.</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Early Addition &amp; Subtraction:</strong> Picture math, domino &amp; dice addition to 5, 10, 15 &amp; 20.</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>12 Shapes, Colors &amp; Cut-and-Paste Patterns:</strong> AB, ABB, AAB &amp; ABC patterns, logic &amp; more/less.</span></li>
+            <li><svg class="star-icon" viewBox="0 0 24 24" fill="#F2BE32" stroke="#D19C1B" stroke-width="1.2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg><span><strong>Scissor Skills, Line Tracing &amp; Writing Prompts:</strong> Fine-motor confidence with zero craft-store runs.</span></li>
           </ul>
         </div>
       </div>
 
-      <div class="covers-box">
+      <div class="covers-box" style="margin-top:30px;">
         <img src="assets/responsive/all_10_color_covers-1040.webp" srcset="assets/responsive/all_10_color_covers-560.webp 560w, assets/responsive/all_10_color_covers-1040.webp 1040w, assets/responsive/all_10_color_covers-1400.webp 1400w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1400" height="740" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/all_10_color_covers.jpg" alt="All 10 full-color printable monthly preschool workbook covers from September through May plus Summer" />
-        <p class="photo-cap">Includes all 10 full-color binder covers PLUS 10 black-and-white color-your-own covers (20 total)</p>
+        <p class="photo-cap">Includes all 10 full-color binder covers PLUS 10 B&amp;W color-your-own covers (20 total)</p>
       </div>
-    </div>
-  </section>
 
-  <!-- SECTION 5B: PARENT REVIEWS & 5-STAR SOCIAL PROOF -->
-  <section class="reviews-sec" id="reviews">
-    <div class="container">
-      <div class="reviews-head">
-        <div class="reviews-badge">
-          <span class="stars-row" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-          </span>
-          Trusted by More Than 500+ Families
+      <!-- Dark Navy 3-Stage Progression Panel -->
+      <div class="navy-panel">
+        <span class="navy-kicker">Step-by-Step Kindergarten Readiness</span>
+        <h3 class="np-title">How Your Child Progresses From Month 1 to Kindergarten-Ready</h3>
+        <div class="prog-grid">
+          <div class="prog-card">
+            <span class="prog-tag">Months 1&ndash;3 &bull; Sept&ndash;Nov</span>
+            <h3>Gentle Foundations</h3>
+            <p>Letters A&ndash;L, Numbers 0&ndash;10, basic shapes &amp; colors, line tracing, scissor skills, AB/ABB patterns, and the first 22 sight words.</p>
+            <div class="prog-pages">366 Printable Pages &bull; 12 Weekly Plans</div>
+          </div>
+          <div class="prog-card">
+            <span class="prog-tag">Months 4&ndash;6 &bull; Dec&ndash;Feb</span>
+            <h3>Real Confidence</h3>
+            <p>Letters M&ndash;W, Teen Numbers (11&ndash;18) on Ten Frames, Adding to 15, rhyming pairs, short vowels &amp; seasonal writing prompts.</p>
+            <div class="prog-pages">316 Printable Pages &bull; 11 Weekly Plans</div>
+          </div>
+          <div class="prog-card">
+            <span class="prog-tag">Months 7&ndash;9 + Summer</span>
+            <h3>Ready for Kindergarten</h3>
+            <p>Letters X&ndash;Z + full A&ndash;Z review, Numbers 19&ndash;20, Adding to 20, real <strong>CVC word reading</strong>, 141p Summer Review &amp; 3 skill books.</p>
+            <div class="prog-pages">438 Monthly/Summer + 426 Skill Book Pages</div>
+          </div>
         </div>
-        <h2>What Parents Are Saying About Lesson Drawer</h2>
-        <p class="reviews-sub">Real families using our 15-minute daily printables to make preschool prep calm, screen-free, and fun.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <article class="review-card">
-          <div>
-            <div class="review-top">
-              <div class="review-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-              </div>
-            </div>
-            <div class="review-quote">
-              <p class="q-lead">Finally a curriculum I actually stick with!</p>
-              <p>&ldquo;I used to spend Sunday nights scrolling Pinterest trying to piece together worksheets, and half the time I gave up.</p>
-              <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
-            </div>
-          </div>
-          <div class="review-author">&ndash; Sarah M., Mom of 2</div>
-        </article>
-
-        <article class="review-card">
-          <div>
-            <div class="review-top">
-              <div class="review-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-              </div>
-            </div>
-            <div class="review-quote">
-              <p class="q-lead">So organized and doesn&rsquo;t kill my printer ink!</p>
-              <p>&ldquo;I hesitated because I&rsquo;ve bought giant digital bundles before that were just a chaotic folder of random PDFs.</p>
-              <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
-            </div>
-          </div>
-          <div class="review-author">&ndash; Jessica T., Pre-K Homeschool Mom</div>
-        </article>
-
-        <article class="review-card">
-          <div>
-            <div class="review-top">
-              <div class="review-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-              </div>
-            </div>
-            <div class="review-quote">
-              <p class="q-lead">Better than the $250 boxed set we bought last year.</p>
-              <p>&ldquo;We spent over $200 on a big physical curriculum box and my daughter got bored by week three.</p>
-              <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
-            </div>
-          </div>
-          <div class="review-author">&ndash; Amanda R., Mom of a 4- and 2-year-old</div>
-        </article>
-
-        <article class="review-card wide">
-          <div>
-            <div class="review-top">
-              <div class="review-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-              </div>
-            </div>
-            <div class="review-quote">
-              <p class="q-lead">My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!</p>
-              <p>&ldquo;The variety keeps her hooked—one day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten-frame counting.</p>
-              <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
-            </div>
-          </div>
-          <div class="review-author">&ndash; Lauren K., Mom of a 4-year-old</div>
-        </article>
-
-        <article class="review-card wide">
-          <div>
-            <div class="review-top">
-              <div class="review-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-              </div>
-            </div>
-            <div class="review-quote">
-              <p class="q-lead">The skill-sorted books alone are worth the $37.</p>
-              <p>&ldquo;My son breezed through shapes and colors, so we skipped ahead, while using the extra Alphabet and Numbers books to practice writing the number 8 and letter B a few extra times.</p>
-              <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
-            </div>
-          </div>
-          <div class="review-author">&ndash; Megan D., Kindergarten Prep Mom</div>
-        </article>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 6: EXACT 15-PDF BUNDLE INVENTORY + BONUS FLAT-LAY + CTA #4 -->
-  <section class="bundle-sec">
+  <!-- =========================================================================
+       SECTION 7: HOW IT WORKS (3 STEPS + GOOGLE DRIVE PREVIEW + PARENT GUIDE)
+  ========================================================================= -->
+  <section class="steps-band">
+    <div class="container">
+      <h2>From Checkout to Your First Page in 2 Minutes</h2>
+      <p style="color:var(--ink-muted); max-width:620px; margin:0 auto; font-weight:600;">No apps to install. No messy zip of 1,500 loose images. Just 15 clean, labeled PDFs you keep forever.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-circle">1</div>
+          <h3>Instant Digital Access</h3>
+          <p>Right after checkout, open your confirmation page (or email receipt) for immediate lifetime access to the organized Google Drive folder.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-circle">2</div>
+          <h3>Glance at the Weekly Plan</h3>
+          <p>Each week starts with a 1-page chart listing the exact letter, sight words, number, shape &amp; review pages to print.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-circle">3</div>
+          <h3>Print 1 Page &amp; Go</h3>
+          <p>Print on regular US Letter paper (8.5 &times; 11&Prime;) at home or your local library &mdash; grab crayons and enjoy 15 calm minutes.</p>
+        </div>
+      </div>
+
+      <div class="drive-preview">
+        <div class="photo-mat">
+          <img src="assets/responsive/gdrive_instant_access-900.webp" srcset="assets/responsive/gdrive_instant_access-480.webp 480w, assets/responsive/gdrive_instant_access-900.webp 900w, assets/responsive/gdrive_instant_access-1320.webp 1320w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1480" height="820" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/gdrive_instant_access.png" alt="Preview of the organized Lesson Drawer Google Drive folder showing all 15 printable PDF files and exact page counts" />
+        </div>
+        <p class="photo-cap">Inside your organized Google Drive folder &bull; All 15 PDFs cleanly named by month &amp; skill (tap to zoom)</p>
+      </div>
+
+      <div class="guide-strip">
+        <div class="photo-mat" style="margin:0;">
+          <img src="assets/responsive/flatlay_skill_guide_plans-800.webp" srcset="assets/responsive/flatlay_skill_guide_plans-480.webp 480w, assets/responsive/flatlay_skill_guide_plans-800.webp 800w, assets/responsive/flatlay_skill_guide_plans-1200.webp 1200w" sizes="(min-width: 1120px) 420px, (min-width: 820px) 38vw, calc(100vw - 72px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_skill_guide_plans.jpg" alt="Mother's hands opening a white 3-ring binder to the Lesson Drawer Included Skills guide and Month 1 Week 1 weekly plan at a sunlit oak kitchen table" />
+        </div>
+        <div>
+          <h3>No Teaching Degree Needed &mdash; Move at Your Child&rsquo;s Pace</h3>
+          <p>Every monthly workbook includes a plain-English <strong>&ldquo;Included Skills: Why Are We Learning This?&rdquo;</strong> guide alongside the 1-page Weekly Plan. Breezing through letters? Skip ahead. Need extra practice on the number 8 or letter B? Pull a fresh sheet straight from the matching <strong>Skill-Sorted Practice Book</strong> in 10 seconds.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 8: ITEMIZED $97 -> $37 VALUE STACK + COST COMPARISON + CTA #4
+  ========================================================================= -->
+  <section class="bundle-sec" id="offer">
     <div class="container-narrow">
       <h2>Everything Included in Your $<span class="js-price">37</span> Bundle</h2>
-      <p style="text-align:center; color:var(--ink-muted); font-weight:700; margin:0 auto;">Exact verified page counts across all 15 printable PDFs (zero add-ons required, all included today):</p>
+      <p style="text-align:center; color:var(--ink-muted); font-weight:700; margin:0 auto;">Exact verified page counts &amp; itemized value across all 15 printable PDFs (zero add-ons needed):</p>
 
-      <div class="photo-mat" style="margin-top:24px;">
-        <img src="assets/responsive/flatlay_bonus_books-1040.webp" srcset="assets/responsive/flatlay_bonus_books-560.webp 560w, assets/responsive/flatlay_bonus_books-1040.webp 1040w, assets/responsive/flatlay_bonus_books-1480.webp 1480w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1520" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_bonus_books.jpg" alt="Four thick printed stacks showing the Summer Review Packet (141p) and 3 skill-sorted Alphabet (182p), Numbers (167p), and Sight Words (77p) practice books on sunlit linen" />
-        <p class="photo-cap">All 4 extra books included in your bundle &bull; 567 ready-to-print review &amp; skill-sorted pages</p>
+      <div class="photo-mat" style="margin-top:22px;">
+        <img src="assets/responsive/flatlay_bonus_books-1040.webp" srcset="assets/responsive/flatlay_bonus_books-560.webp 560w, assets/responsive/flatlay_bonus_books-1040.webp 1040w, assets/responsive/flatlay_bonus_books-1480.webp 1480w" sizes="(min-width: 1120px) 800px, calc(100vw - 56px)" width="1520" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_bonus_books.jpg" alt="Four thick printed stacks showing the Summer Review Packet (141p) and 3 skill-sorted Alphabet (182p), Numbers (167p), and Sight Words (77p) practice books on sunlit linen" />
+        <p class="photo-cap">All 4 bonus review &amp; skill-sorted books included &bull; 567 ready-to-print extra pages</p>
       </div>
 
       <div class="bundle-table">
         <div class="b-row">
           <div>
-            <div class="b-title">9 Monthly Preschool Workbooks (September – May &bull; Start Any Time)</div>
-            <div class="b-desc">35 structured weekly plans (December includes a 3-week break-friendly schedule) + plain-English skill guides.</div>
+            <div class="b-title">9 Monthly Preschool Workbooks (Sept&ndash;May &bull; Start Any Time)</div>
+            <div class="b-desc">35 structured weekly plans (break-friendly Dec schedule) + plain-English parent skill guides.</div>
           </div>
-          <span class="b-count">979 Pages</span>
+          <div class="b-right">
+            <span class="b-val">$45 value</span>
+            <span class="b-count">979 Pages</span>
+          </div>
         </div>
         <div class="b-row">
           <div>
             <div class="b-title">Full Summer Review Packet</div>
-            <div class="b-desc">Keep skills fresh over summer with A–Z sounds &amp; handwriting, numbers 1–20, ten frames, math &amp; scissor practice.</div>
+            <div class="b-desc">Keep skills fresh over summer: A&ndash;Z sounds, handwriting, numbers 1&ndash;20, ten frames &amp; scissors.</div>
           </div>
-          <span class="b-count">141 Pages</span>
+          <div class="b-right">
+            <span class="b-val">$12 value</span>
+            <span class="b-count">141 Pages</span>
+          </div>
         </div>
         <div class="b-row">
           <div>
             <div class="b-title">3 Skill-Sorted Extra Practice Books</div>
-            <div class="b-desc">Alphabet A–Z (182p), Numbers 0–20 (167p) &amp; Sight Words (77p) — sorted by skill so you can pull any letter, number, or word on demand without searching monthly folders.</div>
+            <div class="b-desc">Alphabet A&ndash;Z (182p), Numbers 0&ndash;20 (167p) &amp; Sight Words (77p) &mdash; pull any skill in 10 seconds.</div>
           </div>
-          <span class="b-count">426 Pages</span>
+          <div class="b-right">
+            <span class="b-val">$30 value</span>
+            <span class="b-count">426 Pages</span>
+          </div>
         </div>
         <div class="b-row">
           <div>
-            <div class="b-title">Year-at-a-Glance Curriculum Map + 20 Monthly Covers</div>
-            <div class="b-desc">Color-coded 1-page roadmap (Ages 4–5) plus 10 full-color &amp; 10 color-your-own B&amp;W binder covers.</div>
+            <div class="b-title">Year-at-a-Glance Map + 20 Printable Covers</div>
+            <div class="b-desc">Color-coded 1-page roadmap (Ages 4&ndash;5) plus 10 full-color &amp; 10 color-your-own B&amp;W binder covers.</div>
           </div>
-          <span class="b-count">21 Pages</span>
+          <div class="b-right">
+            <span class="b-val">$10 value</span>
+            <span class="b-count">21 Pages</span>
+          </div>
         </div>
         <div class="b-row total">
           <div>
-            <div class="b-title">COMPLETE LESSON DRAWER BUNDLE (All 15 Printable PDFs)</div>
-            <div class="b-desc">Everything included for one payment — no upsells needed to get the full year + summer!</div>
+            <div class="b-title">COMPLETE BUNDLE (All 15 PDFs &bull; 1,567 Pages) <span class="b-save-pill">SAVE $60</span></div>
+            <div class="b-desc">One-time payment &bull; Unlimited household reprints &bull; No subscription ever.</div>
           </div>
-          <span class="b-count">1,567 Pages</span>
+          <div class="b-right">
+            <span class="b-val">$97</span>
+            <span class="b-count">$<span class="js-price">37</span> Today</span>
+          </div>
         </div>
       </div>
 
-      <div class="cta-block">
-        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! GET ALL 1,567 PAGES FOR 60% OFF</span></a>
-        <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-        <p class="trust-sub">One-time payment &bull; No subscription &bull; 30-Day Happiness Guarantee</p>
-        <p class="digital-disclaimer">Instant digital PDF download after checkout — no physical binder ships.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 7: DARK NAVY 3-CARD PROGRESSION RESET -->
-  <section class="navy-sec">
-    <div class="container">
-      <span class="navy-kicker">Step-by-Step Kindergarten Readiness</span>
-      <h2>How Your Child Progresses From Month 1 to Kindergarten-Ready</h2>
-      <div class="prog-grid">
-        <div class="prog-card">
-          <span class="prog-tag">Months 1–3 &bull; Sept–Nov</span>
-          <h3>Gentle Foundations</h3>
-          <p>Letters A–L, Numbers 0–10, basic shapes &amp; colors, line tracing, scissor practice, AB/ABB cut-and-paste patterns, and the first 22 core sight words.</p>
-          <div class="prog-pages">366 Printable Pages &bull; 12 Weekly Plans</div>
-        </div>
-        <div class="prog-card">
-          <span class="prog-tag">Months 4–6 &bull; Dec–Feb</span>
-          <h3>Real Confidence</h3>
-          <p>Letters M–W, Teen Numbers (11–18) on Ten Frames, Adding to 15, rhyming pairs, short vowels, rhombus &amp; diamond shapes, and seasonal writing prompts.</p>
-          <div class="prog-pages">316 Printable Pages &bull; 11 Weekly Plans</div>
-        </div>
-        <div class="prog-card">
-          <span class="prog-tag">Months 7–9 + Summer</span>
-          <h3>Ready for Kindergarten</h3>
-          <p>Letters X–Z + full A–Z review, Numbers 19–20, Adding to 20, real <strong>CVC word reading</strong>, 141-page Summer Review, plus all 3 skill-sorted mastery books.</p>
-          <div class="prog-pages">438 Monthly/Summer + 426 Skill Book Pages</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 8: NO TEACHING DEGREE NEEDED (Featuring Real Included Skills Guide Flat-Lay!) -->
-  <section class="sec-white">
-    <div class="container">
-      <div class="split-2">
-        <div class="photo-mat">
-          <img src="assets/responsive/flatlay_skill_guide_plans-800.webp" srcset="assets/responsive/flatlay_skill_guide_plans-480.webp 480w, assets/responsive/flatlay_skill_guide_plans-800.webp 800w, assets/responsive/flatlay_skill_guide_plans-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_skill_guide_plans.jpg" alt="Mother's hands opening a white 3-ring binder to the Lesson Drawer Included Skills guide and Month 1 Week 1 weekly plan at a sunlit oak kitchen table" />
-          <p class="photo-cap">Real parent-friendly “Why Are We Learning This?” guide + 1-page weekly plans</p>
-        </div>
-        <div class="story-copy">
-          <h2 class="coral-heading">You Don’t Need a Teaching Degree—or Hours of Planning—to Build Strong Preschool Skills.</h2>
-          <p>Every monthly workbook includes a plain-English <strong>“Included Skills: Why Are We Learning This?”</strong> guide alongside a clean <strong>1-page Weekly Plan</strong> listing the exact letter, sight words, number, and review activities for the week.</p>
-          <p>Moving quickly through letters? Skip ahead to the next week. Want extra practice on the number 8 or letter M? Pull a fresh sheet straight from the matching <strong>Skill-Sorted Practice Book</strong> in seconds. <strong>You stay 100% in control of your child’s pace.</strong></p>
-        </div>
-      </div>
-
-      <!-- Honest Cost Comparison -->
-      <div style="margin-top:58px;">
-        <h2 style="text-align:center; font-size:clamp(24px,3vw,32px); margin-bottom:6px;">How Lesson Drawer Compares to Other Preschool Options</h2>
-        <div class="cmp-grid">
+      <!-- Cost Comparison placed directly beside the Value Stack! -->
+      <div style="margin-top:34px;">
+        <h3 style="text-align:center; font-size:clamp(20px,2.5vw,26px); margin-bottom:4px; color:var(--navy-deep);">How Lesson Drawer Compares</h3>
+        <div class="cmp-grid" style="margin-top:16px;">
           <div class="cmp-card">
             <h3>Boxed Curriculums</h3>
-            <div class="cmp-cost">$200 – $300 / child</div>
-            <p>Physical workbooks that can only be written in once per child—requiring another full set for extra practice or another child.</p>
+            <div class="cmp-cost">$200 &ndash; $300 / child</div>
+            <p>Single-use physical books &mdash; buy another full set for extra practice or younger siblings.</p>
           </div>
           <div class="cmp-card">
-            <h3>Monthly Subscriptions</h3>
-            <div class="cmp-cost">$15 – $35 / every month</div>
-            <p>Recurring monthly charges that add up all year—and access ends the moment you cancel.</p>
+            <h3>Monthly Apps / Clubs</h3>
+            <div class="cmp-cost">$15 &ndash; $35 / month</div>
+            <p>Recurring charges that add up all year &mdash; access disappears the moment you cancel.</p>
           </div>
           <div class="cmp-card win">
+            <span class="cmp-win-tag">Best Value &bull; 60% Off</span>
             <h3>Lesson Drawer</h3>
             <div class="cmp-cost">$<span class="js-price">37</span> Once &bull; Keep Forever</div>
-            <p>Pay once, download all <strong>1,567 pages (15 PDFs)</strong>, and reprint copies whenever you need them for your household.</p>
+            <p>Pay once, download all <strong>1,567 pages (15 PDFs)</strong> &amp; reprint forever for your whole household.</p>
           </div>
         </div>
+      </div>
+
+      <div class="cta-block" style="margin-top:26px;">
+        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 1,567 PAGES &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
+        <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today (Save $60!)</span></p>
+        <p class="trust-sub">One-time payment &bull; No subscription &bull; 30-Day Happiness Guarantee</p>
+            <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
+              <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
+                <svg class="brand-mark apple-mark" viewBox="0 0 14 17" aria-hidden="true">
+                  <path d="M11.6 9c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.5-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2C.1 8.8 1.2 12.4 2.5 14.3c.6.9 1.4 2 2.4 1.9 1 0 1.4-.6 2.5-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.7-.9 2.4-1.9.7-1.1 1-2.1 1-2.2 0 0-1.8-.7-1.8-3.1zM9.6 3c.5-.6.9-1.5.8-2.4-.8 0-1.7.5-2.2 1.1-.5.5-.9 1.4-.8 2.3.9.1 1.7-.4 2.2-1z" fill="#111111"/>
+                </svg>
+                <span class="pay-word">Pay</span>
+              </span>
+              <span class="pay-icon" title="Google Pay" aria-label="Google Pay">
+                <svg class="brand-mark" viewBox="0 0 18 18" aria-hidden="true">
+                  <path d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92a8.78 8.78 0 0 0 2.68-6.62z" fill="#4285F4"/>
+                  <path d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.33-1.58-5.04-3.71H.96v2.33A9 9 0 0 0 9 18z" fill="#34A853"/>
+                  <path d="M3.96 10.71a5.41 5.41 0 0 1 0-3.42V4.96H.96a9 9 0 0 0 0 8.08l3-2.33z" fill="#FBBC05"/>
+                  <path d="M9 3.58c1.32 0 2.51.45 3.44 1.35l2.58-2.59C13.46.89 11.43 0 9 0A9 9 0 0 0 .96 4.96l3 2.33C4.67 5.16 6.66 3.58 9 3.58z" fill="#EA4335"/>
+                </svg>
+                <span class="pay-word gpay-word">Pay</span>
+              </span>
+              <span class="pay-icon" title="Visa">
+                <svg viewBox="0 0 54 24" role="img" aria-label="Visa">
+                  <text x="26.5" y="12.4" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="900" font-style="italic" letter-spacing="0.4" fill="#1A1F71">VISA</text>
+                </svg>
+              </span>
+              <span class="pay-icon" title="Mastercard">
+                <svg viewBox="0 0 54 24" role="img" aria-label="Mastercard">
+                  <circle cx="22" cy="12" r="8.2" fill="#EB001B"/>
+                  <circle cx="32" cy="12" r="8.2" fill="#F79E1B"/>
+                  <path d="M27 5.6a8.2 8.2 0 0 1 0 12.8 8.2 8.2 0 0 1 0-12.8z" fill="#FF5F00"/>
+                </svg>
+              </span>
+              <span class="pay-icon amex-pill" title="American Express">
+                <svg viewBox="0 0 54 24" role="img" aria-label="American Express">
+                  <text x="27" y="12.3" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="900" letter-spacing="0.5" fill="#FFFFFF">AMEX</text>
+                </svg>
+              </span>
+            </div>
+            <div class="pay-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Secure Stripe Checkout &bull; Instant Google Drive Access
+            </div>
+        <p class="digital-disclaimer">Instant digital PDF download after checkout &mdash; no physical binder ships.</p>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 9: 30-DAY HAPPINESS GUARANTEE + CTA #5 -->
-  <section class="sec-white" style="padding-top:6px; padding-bottom:44px;">
-    <div class="container">
+  <!-- =========================================================================
+       SECTION 9: 30-DAY HAPPINESS GUARANTEE + COMPACT MAKER NOTE + CTA #5
+  ========================================================================= -->
+  <section class="trust-close-sec">
+    <div class="container-narrow">
       <div class="guarantee-card">
         <div class="seal-badge" aria-hidden="true">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -2363,57 +2634,30 @@
           </svg>
         </div>
         <h2>Backed by Our 30-Day Happiness Guarantee</h2>
-        <p>Download all 15 PDFs, look through the 35 weekly plans, and print a few pages to try with your child. If Lesson Drawer isn’t the right fit for your family, simply email <strong>pawsofjoy0@gmail.com</strong> within 30 days for a full, friendly refund. Zero risk.</p>
+        <p>Download all 15 PDFs, look through the 35 weekly plans, and print a few pages to try with your child. If Lesson Drawer isn&rsquo;t the right fit for your family, simply email <strong>pawsofjoy0@gmail.com</strong> within 30 days for a full, friendly refund. Zero risk.</p>
         <div class="cta-block">
-          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET INSTANT ACCESS — JUST $<span class="js-price">37</span></span></a>
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET INSTANT ACCESS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
           <p class="digital-disclaimer">Instant digital PDF download &bull; No subscription &bull; 30-Day Money-Back Guarantee</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- SECTION 10: HONEST HUMAN NOTE (Why We Built Lesson Drawer) -->
-  <section class="sec-white" style="padding-top:6px;">
-    <div class="container-narrow">
       <div class="note-box">
         <div class="photo-mat" style="margin:0;">
-          <img src="assets/responsive/photo_founder_binders-800.webp" srcset="assets/responsive/photo_founder_binders-480.webp 480w, assets/responsive/photo_founder_binders-800.webp 800w, assets/responsive/photo_founder_binders-1200.webp 1200w" sizes="(min-width: 1120px) 510px, (min-width: 900px) 46vw, calc(100vw - 56px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_founder_binders.jpg" alt="Sunlit oak kitchen counter with a white 3-ring September Preschool Workbook binder with rainbow divider tabs beside a compact white home printer and morning coffee" />
+          <img src="assets/responsive/photo_founder_binders-800.webp" srcset="assets/responsive/photo_founder_binders-480.webp 480w, assets/responsive/photo_founder_binders-800.webp 800w, assets/responsive/photo_founder_binders-1200.webp 1200w" sizes="(min-width: 1120px) 380px, (min-width: 820px) 36vw, calc(100vw - 72px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_founder_binders.jpg" alt="Sunlit oak kitchen counter with a white 3-ring September Preschool Workbook binder with rainbow divider tabs beside a compact white home printer and morning coffee" />
         </div>
         <div>
-          <h2 style="font-size:clamp(22px,2.7vw,28px); margin-bottom:10px;">Why We Put All 1,567 Pages Into One Simple Bundle</h2>
-          <p style="margin:0 0 12px; font-size:16px;">Preparing a preschooler for Kindergarten shouldn’t require a $250 curriculum box, a recurring monthly subscription, or hours of hunting for activities and craft supplies.</p>
-          <p style="margin:0 0 12px; font-size:16px;">Early learning works best when it’s calm, consistent, and straightforward—so your time goes toward actually sitting with your child, not figuring out what to teach next. We built Lesson Drawer to keep everything in one ink-friendly, organized bundle: clear weekly plans, optional full-color or color-your-own covers, progressive skills from A–Z to CVC reading, and unlimited household reprints.</p>
-          <div class="note-sign">— The Lesson Drawer Team</div>
+          <h2 style="font-size:clamp(21px,2.5vw,26px); margin-bottom:8px;">Why We Put All 1,567 Pages Into One Simple Bundle</h2>
+          <p style="margin:0 0 10px; font-size:15.5px;">Preparing a preschooler for Kindergarten shouldn&rsquo;t require a $250 box, a monthly subscription, or Sunday nights searching for random activities.</p>
+          <p style="margin:0; font-size:15.5px;">We built Lesson Drawer so your time goes toward actually sitting with your child &mdash; clear weekly plans, progressive skills from A&ndash;Z to CVC reading, and unlimited household reprints.</p>
+          <div class="note-sign">&mdash; The Lesson Drawer Team</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 11: BLUSH FINAL PRE-FAQ CTA #6 -->
-  <section class="blush-band">
-    <div class="container-narrow">
-      <div class="reviews-badge" style="margin-bottom:14px;">
-        <span class="stars-row" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-        </span>
-        Trusted by More Than 500+ Families
-      </div>
-      <h2>Everything You Need for a Full Year of Preschool Learning—Ready in Minutes</h2>
-      <p style="color:var(--ink-muted); font-size:18px; font-weight:600; margin:0 auto;">Download all 15 organized PDFs, open Week 1, and start whenever you’re ready—with zero prep and zero subscriptions.</p>
-      <div class="cta-block">
-        <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
-        <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-        <p class="trust-sub">1,567 Printable Pages &bull; 15 PDFs &bull; One-Time Payment &bull; 30-Day Guarantee</p>
-        <p class="digital-disclaimer">Please note: this is a digital PDF download delivered immediately after checkout; no physical product will be shipped.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 12 & 13: FULL-WIDTH GOLD FAQ & LEGAL FOOTER -->
+  <!-- =========================================================================
+       SECTION 10: OBJECTION-CRUSHING FAQS + POST-FAQ CLOSER CTA #6 + FOOTER
+  ========================================================================= -->
   <section class="faq-band" id="faq">
     <div class="container-narrow">
       <h2 class="faq-h">FAQs</h2>
@@ -2421,46 +2665,66 @@
       <details class="faq-item" open>
         <summary>What ages is this curriculum designed for?</summary>
         <div class="faq-body">
-          Lesson Drawer is designed specifically for <strong>ages 4–5 (Pre-K / Kindergarten readiness)</strong>. It begins gently with Letters A–D, Numbers 0–3, shapes, tracing, and scissor practice, then progresses steadily toward Numbers 0–20, ten frames, early addition/subtraction, 68 sight words, and CVC reading words. It is also easily adaptable for advanced 3-year-olds or rising Kindergarteners wanting extra review.
+          Lesson Drawer is designed specifically for <strong>ages 4&ndash;5 (Pre-K / Kindergarten readiness)</strong>. It begins gently with Letters A&ndash;D, Numbers 0&ndash;3, shapes, tracing, and scissor practice, then progresses steadily toward Numbers 0&ndash;20, ten frames, early addition/subtraction, 68 sight words, and CVC reading words. It is also easily adaptable for advanced 3-year-olds or rising Kindergarteners wanting extra review.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>Can I use this with more than one child?</summary>
         <div class="faq-body">
-          <strong>Yes!</strong> Your one-time payment includes an unlimited household print license for all children in your household. Print as many fresh copies as you need—whether for extra practice, re-doing a favorite page, or using the curriculum again with another child.
+          <strong>Yes!</strong> Your one-time payment includes an unlimited household print license for all children in your household. Print as many fresh copies as you need &mdash; whether for extra practice, re-doing a favorite page, or using the curriculum again with another child.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>How do I get my files after checkout?</summary>
         <div class="faq-body">
-          You can access your curriculum two ways right after checkout: <strong>(1)</strong> directly on your order confirmation page, and <strong>(2)</strong> via the access button in your emailed ThriveCart receipt (check your promotions or spam folder if it doesn’t appear right away). Your quick-start download guide opens the organized <strong>Google Drive folder</strong> containing all <strong>15 printable PDFs</strong> (9 monthly workbooks, 1 summer review packet, 3 skill-sorted practice books, curriculum map, and 20 printable covers) on any computer, tablet, or phone.
+          You can access your curriculum two ways right after checkout: <strong>(1)</strong> directly on your order confirmation page, and <strong>(2)</strong> via the access button in your emailed ThriveCart receipt (check your promotions or spam folder if it doesn&rsquo;t appear right away). Your link opens the organized <strong>Google Drive folder</strong> containing all <strong>15 printable PDFs</strong> on any computer, tablet, or phone.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>Will anything be mailed to me? (And why is it a digital download?)</summary>
         <div class="faq-body">
-          <strong>No physical book is mailed</strong> — Lesson Drawer is a 100% digital PDF download delivered immediately after checkout. Keeping it digital provides two major benefits:<br /><br />
-          <strong>Affordability:</strong> Commercially printing and shipping 1,567 pages would typically cost <strong>$200–$300 per child</strong>. Delivering the files digitally keeps the entire full-year bundle affordable at a one-time payment of $<span class="js-price">37</span>.<br /><br />
-          <strong>Freedom &amp; Flexibility:</strong> Some families print a full month at a time into a binder, while others print one sheet as needed or pick specific skill sections. Digital files let you print only the pages you want, start immediately, and reprint favorites anytime without paying again.
+          <strong>No physical book is mailed</strong> &mdash; Lesson Drawer is a 100% digital PDF download delivered immediately after checkout. Keeping it digital saves you <strong>$200&ndash;$300</strong> in commercial printing/shipping costs and lets you print 1 page at a time or a full month into a binder, and reprint favorites forever.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>How do I print it? Do I need a color printer or special craft supplies?</summary>
         <div class="faq-body">
-          <strong>No color printer or special supplies needed!</strong> Print on standard US Letter paper (8.5 &times; 11&Prime;) using a home printer, a local library, or any office supply store. Every activity worksheet is crisp, ink-saving black-and-white line art, and optional full-color monthly covers are included alongside black-and-white color-your-own covers. All you need are everyday basics: paper, a pencil, crayons (or dot markers), child-safe scissors, and a glue stick for cut-and-paste pages.
+          <strong>No color printer or special supplies needed!</strong> Print on standard US Letter paper (8.5 &times; 11&Prime;) at home, a local library, or any office supply store. Every worksheet is crisp, ink-saving black-and-white line art (with optional full-color and B&amp;W monthly covers). All you need are paper, a pencil, crayons (or dot markers), kid-safe scissors, and a glue stick.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>What if I need help downloading or want a refund?</summary>
         <div class="faq-body">
-          Email us anytime at <strong>pawsofjoy0@gmail.com</strong> and we’ll help within 1 business day. Every purchase is protected by our <strong>30-Day Happiness Guarantee</strong> — if Lesson Drawer isn’t the right fit for your child, contact us within 30 days for a full refund.
+          Email us anytime at <strong>pawsofjoy0@gmail.com</strong> and we&rsquo;ll help within 1 business day. Every purchase is protected by our <strong>30-Day Happiness Guarantee</strong> &mdash; if Lesson Drawer isn&rsquo;t the right fit for your child, contact us within 30 days for a full refund.
         </div>
       </details>
+
+      <!-- Post-FAQ Final Closer CTA #6 (eliminates dead-end scroll!) -->
+      <div class="post-faq-closer">
+        <div class="reviews-badge" style="margin-bottom:12px;">
+          <span class="stars-row" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          </span>
+          Trusted by More Than 500+ Families
+        </div>
+        <h3>Ready for 15 Calm Minutes of Pre-K at Home?</h3>
+        <p class="closer-sub">Download all 15 organized PDFs (1,567 pages), open Week 1, and start printing in 2 minutes &mdash; zero prep and zero subscriptions.</p>
+        <div class="cta-block" style="margin-top:18px;">
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET THE CURRICULUM &mdash; 60% OFF &rarr;</span></a>
+          <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
+          <p class="trust-sub">1,567 Printable Pages &bull; 15 PDFs &bull; One-Time Payment &bull; 30-Day Guarantee</p>
+          <p class="digital-disclaimer">Instant digital PDF download delivered immediately after checkout; no physical product will be shipped.</p>
+        </div>
+      </div>
 
       <footer class="site-footer">
         <div>&copy; 2026 Lesson Drawer. All Rights Reserved.</div>
