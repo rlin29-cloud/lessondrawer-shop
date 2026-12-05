@@ -73,7 +73,7 @@
       line-height: 1.66;
       font-size: 17px;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: 74px;
+      padding-bottom: 92px;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
@@ -408,7 +408,7 @@
     /* Mobile-only compact above-the-fold hero visual showcase (hidden on desktop >= 900px) */
     .hero-mob-visual {
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 8px;
       background: #FFFFFF;
       padding: 8px;
@@ -757,10 +757,16 @@
       .hero-sub { font-size: 14px; line-height: 1.42; }
       .hero-facts { gap: 4px 12px; font-size: 12.2px; margin-top: 8px; }
       .cta-block { margin-top: 11px; }
-      .btn-cta { font-size: 14.8px; padding: 13px 16px; }
+      .btn-cta { font-size: 13.8px; padding: 13px 12px; letter-spacing: 0.015em; }
       .price-line { font-size: 16px; margin: 7px 0 2px; }
       .trust-sub { font-size: 12px; }
       .peek-jump { font-size: 12.5px; padding: 6px 13px; margin-top: 8px; }
+      .wk1-kicker { font-size: 10.2px; padding: 4px 10px; letter-spacing: 0.03em; white-space: nowrap; }
+      .reviews-badge { font-size: 9.8px; letter-spacing: 0.015em; padding: 5px 10px; gap: 5px; white-space: nowrap; }
+      .reviews-badge .stars-row { gap: 1.5px; }
+      .reviews-badge .stars-row svg { width: 11.5px; height: 11.5px; }
+      .tab-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+      .tab-btn { font-size: 13px; padding: 9px 8px; width: 100%; }
       .pay-row { gap: 5px; margin-top: 8px; flex-wrap: nowrap; }
       .pay-icon { width: 50px; height: 26px; padding: 0; gap: 2.5px; border-radius: 5px; }
       .pay-icon svg { width: 38px; height: 16px; }
@@ -1072,6 +1078,7 @@
     .reviews-badge {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
       background: #FFF6DC;
       border: 1.5px solid #EBD083;
@@ -1083,6 +1090,8 @@
       padding: 6px 15px;
       border-radius: 999px;
       margin-bottom: 12px;
+      white-space: nowrap;
+      max-width: 100%;
     }
     .reviews-head h2 {
       font-size: clamp(25px, 3.2vw, 36px);
@@ -1584,8 +1593,8 @@
             <div class="mob-tile">
               <picture>
                 <source type="image/avif" srcset="assets/responsive/photo_kitchen_table-240.avif 240w, assets/responsive/photo_kitchen_table-320.avif 320w, assets/responsive/photo_kitchen_table-480.avif 480w"
-                  sizes="40vw" />
-                <img src="assets/responsive/photo_kitchen_table-480.webp" width="896" height="1200" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Lesson Drawer Count and Spot to 5 worksheet with orange dot marker beside September binder" />
+                  sizes="42vw" />
+                <img src="assets/responsive/photo_kitchen_table-480.webp" width="896" height="1200" fetchpriority="high" decoding="async" style="object-position: center 42%;" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Lesson Drawer Count and Spot to 5 worksheet with orange dot marker beside September binder" />
               </picture>
               <span class="mob-pill">Real Printables</span>
             </div>
@@ -1766,7 +1775,7 @@
         <h2>Lesson Drawer Is Your Easy Button for Calm, Hands-On Preschool Learning—With Every Core Skill Mapped Out.</h2>
         <p class="lead">Just download, print a page on regular US Letter paper, and go. It’s a complete 9-month preschool curriculum + summer review you can start any time of year.</p>
         <div class="cta-block">
-          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE CURRICULUM FOR 60% OFF</span></a>
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET THE CURRICULUM &mdash; 60% OFF &rarr;</span></a>
           <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
           <p class="digital-disclaimer">Please note: this is a digital PDF product for instant download; no physical product will be mailed to you.</p>
         </div>
@@ -1812,7 +1821,7 @@
           <p>Instead of repetitive busywork, each week blends hands-on, ink-saving black-and-white activities: <strong>dot-marker hunts, color-by-number, cut-and-paste patterns, scissor practice, tracing, phonics &amp; draw-and-write prompts</strong> designed to keep young learners engaged while building real skills.</p>
           <p>And whenever a child wants to repeat a favorite activity—or needs extra practice on a specific letter or number—a fresh copy prints in seconds.</p>
           <div class="cta-block left-align">
-            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>YES! I WANT THE PRESCHOOL CURRICULUM</span></a>
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn-cta js-checkout-link"><span>GET THE PRESCHOOL CURRICULUM &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
             <p class="digital-disclaimer">Digital PDF download &bull; Start printing in 2 minutes &bull; No physical binder ships.</p>
           </div>
@@ -1928,11 +1937,11 @@
 
           <article class="wk1-slide">
             <div class="wk1-sheet-frame">
-              <img src="assets/week1/week1_03_dot_letters_aa.webp" srcset="assets/week1/week1_03_dot_letters_aa-560.webp 560w, assets/week1/week1_03_dot_letters_aa.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="695" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_03_dot_letters_aa.webp" alt="Dot Letters Aa hands-on printable worksheet for dot markers or circle stickers" />
+              <img src="assets/week1/week1_03_line_tracing.webp" srcset="assets/week1/week1_03_line_tracing-560.webp 560w, assets/week1/week1_03_line_tracing.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="1164" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_03_line_tracing.webp" alt="Line Tracing fine motor pre-writing worksheet with dashed loops, waves, and zigzags to trace and color" />
             </div>
             <div class="wk1-meta">
-              <strong>3. Dot Letters: Aa (Hands-On Fine Motor)</strong>
-              <span>Grab a dot marker or circle stickers — builds letter recognition with zero messy craft setup.</span>
+              <strong>3. Line Tracing (Pre-Writing Control)</strong>
+              <span>Builds steady pencil grip &amp; hand-eye control with fun waves, loops, and zigzags — zero prep required.</span>
             </div>
           </article>
 
@@ -2064,7 +2073,7 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">&ldquo;Finally a curriculum I actually stick with!&rdquo;</p>
+              <p class="q-lead">Finally a curriculum I actually stick with!</p>
               <p>&ldquo;I used to spend Sunday nights scrolling Pinterest trying to piece together worksheets, and half the time I gave up.</p>
               <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
             </div>
@@ -2084,7 +2093,7 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">&ldquo;So organized and doesn&rsquo;t kill my printer ink!&rdquo;</p>
+              <p class="q-lead">So organized and doesn&rsquo;t kill my printer ink!</p>
               <p>&ldquo;I hesitated because I&rsquo;ve bought giant digital bundles before that were just a chaotic folder of random PDFs.</p>
               <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
             </div>
@@ -2104,7 +2113,7 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">&ldquo;Better than the $250 boxed set we bought last year.&rdquo;</p>
+              <p class="q-lead">Better than the $250 boxed set we bought last year.</p>
               <p>&ldquo;We spent over $200 on a big physical curriculum box and my daughter got bored by week three.</p>
               <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
             </div>
@@ -2124,7 +2133,7 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">&ldquo;My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!&rdquo;</p>
+              <p class="q-lead">My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!</p>
               <p>&ldquo;The variety keeps her hooked—one day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten-frame counting.</p>
               <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
             </div>
@@ -2144,7 +2153,7 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">&ldquo;The skill-sorted books alone are worth the $37.&rdquo;</p>
+              <p class="q-lead">The skill-sorted books alone are worth the $37.</p>
               <p>&ldquo;My son breezed through shapes and colors, so we skipped ahead, while using the extra Alphabet and Numbers books to practice writing the number 8 and letter B a few extra times.</p>
               <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
             </div>
