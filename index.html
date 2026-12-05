@@ -304,6 +304,42 @@
       .hero-grid { grid-template-columns: 1.04fr 0.96fr; gap: 46px; }
     }
     .hero-copy { text-align: center; }
+    .hero-stars-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: #FFFFFF;
+      border: 1.5px solid #EBD49E;
+      border-radius: 999px;
+      padding: 5px 14px;
+      margin: 0 auto 8px;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(42, 32, 16, 0.07);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .hero-stars-pill:hover { transform: translateY(-1px); border-color: #E4B86B; }
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      line-height: 1;
+    }
+    .stars-row svg {
+      width: 15px;
+      height: 15px;
+      fill: #F5B800;
+      stroke: #D49B00;
+      stroke-width: 1;
+      flex-shrink: 0;
+    }
+    .hero-stars-text {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
     .hero-eyebrow {
       color: var(--coral);
       font-family: 'Lesson Drawer Serif', Georgia, serif;
@@ -709,9 +745,14 @@
       padding: 8px;
     }
     @media (max-width: 560px) {
-      .hero { padding: 12px 0 24px; }
-      .hero-eyebrow { font-size: 13.5px; margin-bottom: 5px; }
-      .hero h1 { font-size: 22.5px; line-height: 1.16; margin-bottom: 4px; }
+      .hero { padding: 10px 0 22px; }
+      .hero-stars-pill { padding: 4px 11px; margin-bottom: 5px; gap: 5px; }
+      .hero-stars-pill .stars-row svg { width: 13px; height: 13px; }
+      .hero-stars-text { font-size: 11.8px; }
+      .hero-eyebrow { font-size: 13px; margin-bottom: 4px; }
+      .hero h1 { font-size: 21.5px; line-height: 1.15; margin-bottom: 4px; }
+      .hero-mob-visual { margin: 8px auto 10px; padding: 7px; }
+      .hero-mob-visual img { height: 158px; }
       .brush-divider { margin: 5px auto 8px; height: 10px; }
       .hero-sub { font-size: 14px; line-height: 1.42; }
       .hero-facts { gap: 4px 12px; font-size: 12.2px; margin-top: 8px; }
@@ -1013,6 +1054,112 @@
       padding: 18px;
       box-shadow: 0 8px 24px rgba(36, 28, 18, 0.06);
       text-align: center;
+    }
+
+    /* =========================================================================
+       SECTION 5B: PARENT REVIEWS & 5-STAR SOCIAL PROOF
+    ========================================================================= */
+    .reviews-sec {
+      background: #FFFDF8;
+      border-top: 1px solid var(--border);
+      padding: 54px 0 58px;
+    }
+    .reviews-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 30px;
+    }
+    .reviews-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFF6DC;
+      border: 1.5px solid #EBD083;
+      color: #6B4A00;
+      font-size: 12.8px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 15px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .reviews-head h2 {
+      font-size: clamp(25px, 3.2vw, 36px);
+      margin-bottom: 8px;
+      color: var(--navy-deep);
+    }
+    .reviews-sub {
+      color: var(--ink-muted);
+      font-size: 16.5px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 780px) {
+      .reviews-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 20px;
+      }
+      .review-card { grid-column: span 2; }
+      .review-card.wide { grid-column: span 3; }
+    }
+    .review-card {
+      background: #FFFFFF;
+      border: 1px solid #E7DEC9;
+      border-top: 3.5px solid #F5B800;
+      border-radius: 15px;
+      padding: 24px 22px 22px;
+      box-shadow: 0 10px 26px rgba(36, 28, 18, 0.07);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .review-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .review-stars svg {
+      width: 19px;
+      height: 19px;
+      fill: #F5B800;
+      stroke: #D49B00;
+      stroke-width: 0.9;
+    }
+    .review-quote p {
+      margin: 0 0 10px;
+      font-size: 15.6px;
+      line-height: 1.58;
+      color: var(--ink-body);
+    }
+    .review-quote p:last-child { margin-bottom: 0; }
+    .review-quote .q-lead {
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 17.5px;
+      font-weight: 600;
+      color: var(--navy-deep);
+      line-height: 1.32;
+      margin-bottom: 8px;
+    }
+    .review-author {
+      padding-top: 10px;
+      border-top: 1px solid #F1EAE0;
+      font-size: 14.2px;
+      font-weight: 800;
+      color: var(--navy);
     }
 
     /* =========================================================================
@@ -1372,10 +1519,11 @@
       .story-sec { --section-height: 2600px; }
       .steps-band { --section-height: 1770px; }
       .peek-sec { --section-height: 3210px; }
+      .reviews-sec { --section-height: 1550px; }
       .bundle-sec { --section-height: 1700px; }
       .navy-sec { --section-height: 990px; }
       .faq-band { --section-height: 1150px; }
-      :where(.story-sec, .steps-band, .peek-sec, .bundle-sec, .navy-sec, .faq-band):not(:target) {
+      :where(.story-sec, .steps-band, .peek-sec, .reviews-sec, .bundle-sec, .navy-sec, .faq-band):not(:target) {
         content-visibility: auto;
         contain-intrinsic-block-size: auto var(--section-height);
       }
@@ -1384,6 +1532,7 @@
       .story-sec { --section-height: 1490px; }
       .steps-band { --section-height: 1320px; }
       .peek-sec { --section-height: 3650px; }
+      .reviews-sec { --section-height: 960px; }
       .bundle-sec { --section-height: 1400px; }
       .navy-sec { --section-height: 435px; }
       .faq-band { --section-height: 790px; }
@@ -1404,6 +1553,16 @@
     <div class="container">
       <div class="hero-grid">
         <div class="hero-copy">
+          <a href="#reviews" class="hero-stars-pill" aria-label="Rated 5 out of 5 stars, trusted by more than 500 families — read reviews">
+            <span class="stars-row" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+            </span>
+            <span class="hero-stars-text">Trusted by 500+ Families</span>
+          </a>
           <p class="hero-eyebrow">Ink-saving B&amp;W printables &bull; Zero messy crafts &bull; No prep required</p>
           <h1>35-Week Printable Preschool Curriculum for <span style="white-space:nowrap;">Ages 4–5:</span> Kindergarten-Ready in 15&nbsp;Min a Day</h1>
 
@@ -1874,6 +2033,128 @@
     </div>
   </section>
 
+  <!-- SECTION 5B: PARENT REVIEWS & 5-STAR SOCIAL PROOF -->
+  <section class="reviews-sec" id="reviews">
+    <div class="container">
+      <div class="reviews-head">
+        <div class="reviews-badge">
+          <span class="stars-row" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          </span>
+          Trusted by More Than 500+ Families
+        </div>
+        <h2>What Parents Are Saying About Lesson Drawer</h2>
+        <p class="reviews-sub">Real families using our 15-minute daily printables to make preschool prep calm, screen-free, and fun.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">&ldquo;Finally a curriculum I actually stick with!&rdquo;</p>
+              <p>&ldquo;I used to spend Sunday nights scrolling Pinterest trying to piece together worksheets, and half the time I gave up.</p>
+              <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Sarah M., Mom of 2</div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">&ldquo;So organized and doesn&rsquo;t kill my printer ink!&rdquo;</p>
+              <p>&ldquo;I hesitated because I&rsquo;ve bought giant digital bundles before that were just a chaotic folder of random PDFs.</p>
+              <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Jessica T., Pre-K Homeschool Mom</div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">&ldquo;Better than the $250 boxed set we bought last year.&rdquo;</p>
+              <p>&ldquo;We spent over $200 on a big physical curriculum box and my daughter got bored by week three.</p>
+              <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Amanda R., Mom of a 4- and 2-year-old</div>
+        </article>
+
+        <article class="review-card wide">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">&ldquo;My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!&rdquo;</p>
+              <p>&ldquo;The variety keeps her hooked—one day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten-frame counting.</p>
+              <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Lauren K., Mom of a 4-year-old</div>
+        </article>
+
+        <article class="review-card wide">
+          <div>
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <div class="review-quote">
+              <p class="q-lead">&ldquo;The skill-sorted books alone are worth the $37.&rdquo;</p>
+              <p>&ldquo;My son breezed through shapes and colors, so we skipped ahead, while using the extra Alphabet and Numbers books to practice writing the number 8 and letter B a few extra times.</p>
+              <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
+            </div>
+          </div>
+          <div class="review-author">&ndash; Megan D., Kindergarten Prep Mom</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- SECTION 6: EXACT 15-PDF BUNDLE INVENTORY + BONUS FLAT-LAY + CTA #4 -->
   <section class="bundle-sec">
     <div class="container-narrow">
@@ -2039,6 +2320,16 @@
   <!-- SECTION 11: BLUSH FINAL PRE-FAQ CTA #6 -->
   <section class="blush-band">
     <div class="container-narrow">
+      <div class="reviews-badge" style="margin-bottom:14px;">
+        <span class="stars-row" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+        </span>
+        Trusted by More Than 500+ Families
+      </div>
       <h2>Everything You Need for a Full Year of Preschool Learning—Ready in Minutes</h2>
       <p style="color:var(--ink-muted); font-size:18px; font-weight:600; margin:0 auto;">Download all 15 organized PDFs, open Week 1, and start whenever you’re ready—with zero prep and zero subscriptions.</p>
       <div class="cta-block">
