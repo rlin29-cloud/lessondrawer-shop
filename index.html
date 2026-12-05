@@ -9,6 +9,20 @@
   <meta property="og:description" content="35-week printable preschool curriculum for ages 4–5 (1,567 ink-saving B&amp;W pages, 15 PDFs) — Kindergarten-ready in 15 min a day, zero messy crafts. Instant Google Drive PDF download." />
   <meta property="og:image" content="assets/hero_mom_child.jpg" />
   <meta property="og:type" content="website" />
+  <!-- Pre-warm DNS + TCP + TLS sockets for instant checkout & Stripe payment load (zero HTTP GETs, zero pixel pollution) -->
+  <link rel="preconnect" href="https://lessondrawer.thrivecart.com" crossorigin />
+  <link rel="dns-prefetch" href="https://lessondrawer.thrivecart.com" />
+  <link rel="preconnect" href="https://js.stripe.com" crossorigin />
+  <link rel="dns-prefetch" href="https://js.stripe.com" />
+  <link rel="preconnect" href="https://editor-cdn.thrivecart.com" crossorigin />
+  <link rel="dns-prefetch" href="https://editor-cdn.thrivecart.com" />
+  <link rel="preconnect" href="https://cdn.convertri.com" crossorigin />
+  <link rel="dns-prefetch" href="https://cdn.convertri.com" />
+  <link rel="dns-prefetch" href="https://m.stripe.network" />
+  <link rel="dns-prefetch" href="https://api.stripe.com" />
+  <link rel="dns-prefetch" href="https://www.recaptcha.net" />
+  <link rel="dns-prefetch" href="https://www.gstatic.com" />
+  <link rel="dns-prefetch" href="https://c0.piktochart.com" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214969'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23F9DC8C'%3ELD%3C/text%3E%3C/svg%3E" />
   <link rel="preload" as="image" type="image/avif" fetchpriority="high"
     imagesrcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-480.avif 480w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-616.avif 616w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-768.avif 768w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1024.avif 1024w, assets/responsive/hero_mom_child-1088.avif 1088w, assets/responsive/hero_mom_child-1200.avif 1200w"
@@ -149,6 +163,9 @@
       max-width: 530px;
       text-align: center;
       line-height: 1.25;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      gap: 9px;
     }
     .btn-cta:hover {
       background: var(--coral-hover);
@@ -156,6 +173,21 @@
       box-shadow: 0 12px 26px rgba(171, 63, 51, 0.4), 0 3px 0 #76251C;
     }
     .btn-cta:active { transform: translateY(0); }
+    .btn-cta.is-loading, .sticky-cta.is-loading {
+      background: var(--coral-hover);
+      pointer-events: none;
+      opacity: 0.96;
+    }
+    .cta-spinner {
+      width: 16px;
+      height: 16px;
+      border: 2.5px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #FFFFFF;
+      border-radius: 50%;
+      animation: ctaSpin 0.65s linear infinite;
+      flex-shrink: 0;
+    }
+    @keyframes ctaSpin { to { transform: rotate(360deg); } }
     .price-line {
       margin: 13px 0 3px;
       font-size: 18.5px;
@@ -757,7 +789,7 @@
       .hero-sub { font-size: 14px; line-height: 1.42; }
       .hero-facts { gap: 4px 12px; font-size: 12.2px; margin-top: 8px; }
       .cta-block { margin-top: 11px; }
-      .btn-cta { font-size: 13.8px; padding: 13px 12px; letter-spacing: 0.015em; }
+      .btn-cta { font-size: 13.8px; padding: 14px 12px; min-height: 46px; letter-spacing: 0.015em; }
       .price-line { font-size: 16px; margin: 7px 0 2px; }
       .trust-sub { font-size: 12px; }
       .peek-jump { font-size: 12.5px; padding: 6px 13px; margin-top: 8px; }
@@ -1464,6 +1496,12 @@
       white-space: nowrap;
       text-transform: uppercase;
       letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }
 
     /* Lightbox & Policy Modal */
@@ -2490,22 +2528,87 @@
 
     // Forward Meta Ads UTM query parameters (?utm_source=meta&utm_content=...) into ThriveCart checkout
     const qs = window.location.search;
+    const checkoutUrlWithParams = qs
+      ? CONFIG.CHECKOUT_URL + (CONFIG.CHECKOUT_URL.includes('?') ? '&' : '?') + qs.slice(1)
+      : CONFIG.CHECKOUT_URL;
+
+    // Conservative Speculation Rules prefetch: fires ONLY on pointerdown/touchstart of a checkout button
+    // (0ms head-start before click fires, with ZERO false PageViews/CAPI events for non-clickers!)
+    if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
+      const specScript = document.createElement('script');
+      specScript.type = 'speculationrules';
+      specScript.textContent = JSON.stringify({
+        prefetch: [{
+          source: 'document',
+          where: { selector_matches: '.js-checkout-link' },
+          eagerness: 'conservative'
+        }]
+      });
+      document.head.appendChild(specScript);
+    }
+
+    // Keep checkout TCP/TLS connections freshly warmed if user hovers/touches a button after reading
+    let warmedAt = 0;
+    const warmCheckoutSockets = () => {
+      const now = Date.now();
+      if (now - warmedAt < 15000) return;
+      warmedAt = now;
+      ['https://lessondrawer.thrivecart.com', 'https://js.stripe.com', 'https://editor-cdn.thrivecart.com'].forEach(origin => {
+        const link = document.createElement('link');
+        link.rel = 'preconnect';
+        link.href = origin;
+        link.crossOrigin = 'anonymous';
+        document.head.appendChild(link);
+      });
+    };
+
     let addToCartTracked = false;
-    document.querySelectorAll('.js-checkout-link').forEach(link => {
-      link.href = qs ? CONFIG.CHECKOUT_URL + (CONFIG.CHECKOUT_URL.includes('?') ? '&' : '?') + qs.slice(1) : CONFIG.CHECKOUT_URL;
-      link.setAttribute('rel', 'noopener noreferrer');
-      link.setAttribute('referrerpolicy', 'no-referrer');
-      // This funnel goes straight to checkout, so the buy click is the cart-add step.
-      link.addEventListener('click', () => {
-        if (addToCartTracked || typeof window.fbq !== 'function') return;
-        addToCartTracked = true;
-        window.fbq('trackSingle', CONFIG.META_PIXEL_ID, 'AddToCart', {
-          content_ids: [CONFIG.PRODUCT_ID],
-          content_type: 'product',
-          contents: [{ id: CONFIG.PRODUCT_ID, quantity: 1, item_price: CONFIG.PRICE_USD }],
-          value: CONFIG.PRICE_USD,
-          currency: 'USD'
-        });
+    let navigatingToCheckout = false;
+    const checkoutLinks = Array.from(document.querySelectorAll('.js-checkout-link'));
+
+    checkoutLinks.forEach(link => {
+      link.href = checkoutUrlWithParams;
+      link.removeAttribute('rel');
+      link.removeAttribute('referrerpolicy');
+      link.dataset.origHtml = link.innerHTML;
+
+      link.addEventListener('pointerenter', warmCheckoutSockets, { passive: true });
+      link.addEventListener('touchstart', warmCheckoutSockets, { passive: true });
+      link.addEventListener('focus', warmCheckoutSockets, { passive: true });
+
+      // Instant visual feedback + non-blocking AddToCart pixel + double-tap guard
+      link.addEventListener('click', e => {
+        if (navigatingToCheckout) {
+          e.preventDefault();
+          return;
+        }
+        navigatingToCheckout = true;
+        link.classList.add('is-loading');
+        link.innerHTML = link.classList.contains('sticky-cta')
+          ? '<span class="cta-spinner" aria-hidden="true"></span><span>Opening...</span>'
+          : '<span class="cta-spinner" aria-hidden="true"></span><span>OPENING SECURE CHECKOUT...</span>';
+
+        if (!addToCartTracked && typeof window.fbq === 'function') {
+          addToCartTracked = true;
+          try {
+            window.fbq('trackSingle', CONFIG.META_PIXEL_ID, 'AddToCart', {
+              content_ids: [CONFIG.PRODUCT_ID],
+              content_type: 'product',
+              contents: [{ id: CONFIG.PRODUCT_ID, quantity: 1, item_price: CONFIG.PRICE_USD }],
+              value: CONFIG.PRICE_USD,
+              currency: 'USD'
+            });
+          } catch (_) {}
+        }
+      });
+    });
+
+    // Reset button state cleanly if buyer returns via browser Back button (BFCache)
+    window.addEventListener('pageshow', () => {
+      navigatingToCheckout = false;
+      checkoutLinks.forEach(link => {
+        link.classList.remove('is-loading');
+        if (link.dataset.origHtml) link.innerHTML = link.dataset.origHtml;
       });
     });
 
