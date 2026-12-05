@@ -777,18 +777,18 @@
       padding: 8px;
     }
     @media (max-width: 560px) {
-      .hero { padding: 10px 0 22px; }
-      .hero-stars-pill { padding: 4px 11px; margin-bottom: 5px; gap: 5px; }
-      .hero-stars-pill .stars-row svg { width: 13px; height: 13px; }
-      .hero-stars-text { font-size: 11.8px; }
-      .hero-eyebrow { font-size: 13px; margin-bottom: 4px; }
-      .hero h1 { font-size: 21.5px; line-height: 1.15; margin-bottom: 4px; }
-      .hero-mob-visual { margin: 8px auto 10px; padding: 7px; }
-      .hero-mob-visual img { height: 158px; }
-      .brush-divider { margin: 5px auto 8px; height: 10px; }
-      .hero-sub { font-size: 14px; line-height: 1.42; }
-      .hero-facts { gap: 4px 12px; font-size: 12.2px; margin-top: 8px; }
-      .cta-block { margin-top: 11px; }
+      .hero { padding: 7px 0 14px; }
+      .hero-stars-pill { padding: 3px 10px; margin-bottom: 4px; gap: 5px; }
+      .hero-stars-pill .stars-row svg { width: 12.5px; height: 12.5px; }
+      .hero-stars-text { font-size: 11.4px; }
+      .hero-eyebrow { font-size: 12.4px; margin-bottom: 3px; }
+      .hero h1 { font-size: 20.8px; line-height: 1.14; margin-bottom: 3px; }
+      .hero-mob-visual { margin: 6px auto 8px; padding: 6px; }
+      .hero-mob-visual img { height: 148px; }
+      .brush-divider { margin: 4px auto 6px; height: 8px; }
+      .hero-sub { font-size: 13.4px; line-height: 1.38; }
+      .hero-facts { gap: 3px 12px; font-size: 11.8px; margin-top: 6px; }
+      .cta-block { margin-top: 9px; }
       .btn-cta { font-size: 13.8px; padding: 14px 12px; min-height: 46px; letter-spacing: 0.015em; }
       .price-line { font-size: 16px; margin: 7px 0 2px; }
       .trust-sub { font-size: 12px; }
@@ -922,8 +922,8 @@
     }
     .wk1-track::-webkit-scrollbar { display: none; }
     .wk1-slide {
-      flex: 0 0 92%;
-      scroll-snap-align: center;
+      flex: 0 0 86%;
+      scroll-snap-align: start;
       background: #FFFFFF;
       border: 1px solid #E2D9C7;
       border-radius: 14px;
@@ -934,10 +934,10 @@
       justify-content: space-between;
     }
     @media (min-width: 640px) {
-      .wk1-slide { flex: 0 0 64%; }
+      .wk1-slide { flex: 0 0 64%; scroll-snap-align: center; }
     }
     @media (min-width: 900px) {
-      .wk1-slide { flex: 0 0 46%; }
+      .wk1-slide { flex: 0 0 46%; scroll-snap-align: center; }
     }
     .wk1-sheet-frame {
       background: #FFFFFF;
@@ -1192,9 +1192,69 @@
     .review-author {
       padding-top: 10px;
       border-top: 1px solid #F1EAE0;
-      font-size: 14.2px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.8px;
       font-weight: 800;
       color: var(--navy);
+    }
+    .rev-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #F9DC8C;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0.03em;
+    }
+    .rev-avatar.sage { background: var(--sage); color: #FFFFFF; }
+    .rev-avatar.coral { background: var(--coral); color: #FFFFFF; }
+    .rev-author-meta { line-height: 1.25; }
+    .rev-author-meta small {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .rev-mob-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .rev-mob-hint {
+      text-align: center;
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 6px 0 0;
+    }
+    @media (min-width: 780px) {
+      .rev-mob-controls, .rev-mob-hint { display: none; }
+    }
+    .bundle-receipt-bar {
+      background: var(--navy-deep);
+      color: #F9DC8C;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 9px 14px;
+    }
+    .sticky-stars {
+      color: #F5B800;
+      letter-spacing: 0.5px;
+      font-size: 11px;
+      margin-right: 2px;
     }
 
     /* =========================================================================
@@ -1817,7 +1877,7 @@
       .story-sec { --section-height: 1550px; }
       .steps-band { --section-height: 1200px; }
       .peek-sec { --section-height: 820px; }
-      .reviews-sec { --section-height: 1450px; }
+      .reviews-sec { --section-height: 680px; }
       .bundle-sec { --section-height: 1850px; }
       .trust-close-sec { --section-height: 980px; }
       .faq-band { --section-height: 1250px; }
@@ -1837,8 +1897,34 @@
     }
 
     /* Late mobile overrides (placed after all base section rules so they win cascade) */
+    /* Mobile horizontal swipeable reviews carousel (eliminates 2,557px text wall!) */
+    @media (max-width: 779px) {
+      .reviews-grid {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 4px 2px 10px;
+      }
+      .reviews-grid::-webkit-scrollbar { display: none; }
+      .review-card {
+        flex: 0 0 85%;
+        scroll-snap-align: start;
+        padding: 18px 16px 16px;
+        gap: 10px;
+      }
+      .review-quote .q-lead { font-size: 16.2px; margin-bottom: 6px; }
+      .review-quote p { font-size: 14.3px; line-height: 1.5; margin-bottom: 8px; }
+    }
+
     @media (max-width: 560px) {
-      .proof-strip { padding: 12px 0; }
+      .prog-card { padding: 18px 16px; }
+      .prog-card h3 { font-size: 18.5px; margin-bottom: 5px; }
+      .prog-card p { font-size: 14.2px; margin-bottom: 8px; line-height: 1.48; }
+      .proof-strip { padding: 11px 0; }
       .proof-grid { gap: 7px; }
       .proof-item { padding: 7px 8px; gap: 7px; justify-content: flex-start; }
       .proof-ico { width: 24px; height: 24px; }
@@ -1960,9 +2046,9 @@
           </div>
 
           <div class="cta-block">
-            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; SAVE 60% &rarr;</span></a>
-            <p class="price-line">Regularly <s>$97</s> <span class="sale">Just $<span class="js-price">37</span> Today!</span></p>
-            <p class="trust-sub">Less than $4/month (no subscription) &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
+            <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% ($60 Off Today!)</span></p>
+            <p class="trust-sub">Less than $4/mo &bull; Start any month &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
             <a href="#inside" class="peek-jump">Peek inside real Week 1 pages below &darr;</a>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
               <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
@@ -2175,7 +2261,7 @@
           <button type="button" class="wk1-dot" data-slide="4" aria-label="Slide 5 of 6" aria-selected="false"></button>
           <button type="button" class="wk1-dot" data-slide="5" aria-label="Slide 6 of 6" aria-selected="false"></button>
         </div>
-        <p class="wk1-swipe-hint">Swipe left/right or tap arrows &bull; Tap any page to zoom full-screen &bull; 35 full weeks included!</p>
+        <p class="wk1-swipe-hint">Swipe left/right or tap arrows &bull; Tap any page to zoom &bull; Start any week of the year!</p>
       </div>
 
       <!-- Peak-Desire CTA #2 directly after inspecting Week 1 pages -->
@@ -2208,7 +2294,7 @@
         <p class="reviews-sub">Real families using our 15-minute daily printables to make preschool prep calm, screen-free, and fun.</p>
       </div>
 
-      <div class="reviews-grid">
+      <div class="reviews-grid" id="revTrack" tabindex="0">
         <article class="review-card">
           <div>
             <div class="review-top">
@@ -2226,7 +2312,10 @@
               <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
             </div>
           </div>
-          <div class="review-author">&ndash; Sarah M., Mom of 2</div>
+          <div class="review-author">
+            <span class="rev-avatar" aria-hidden="true">SM</span>
+            <div class="rev-author-meta">Sarah M.<small>Mom of 2</small></div>
+          </div>
         </article>
 
         <article class="review-card">
@@ -2246,7 +2335,10 @@
               <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
             </div>
           </div>
-          <div class="review-author">&ndash; Jessica T., Pre-K Homeschool Mom</div>
+          <div class="review-author">
+            <span class="rev-avatar sage" aria-hidden="true">JT</span>
+            <div class="rev-author-meta">Jessica T.<small>Pre-K Homeschool Mom</small></div>
+          </div>
         </article>
 
         <article class="review-card">
@@ -2266,7 +2358,10 @@
               <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
             </div>
           </div>
-          <div class="review-author">&ndash; Amanda R., Mom of a 4- and 2-year-old</div>
+          <div class="review-author">
+            <span class="rev-avatar coral" aria-hidden="true">AR</span>
+            <div class="rev-author-meta">Amanda R.<small>Mom of a 4- and 2-year-old</small></div>
+          </div>
         </article>
 
         <article class="review-card wide">
@@ -2286,7 +2381,10 @@
               <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
             </div>
           </div>
-          <div class="review-author">&ndash; Lauren K., Mom of a 4-year-old</div>
+          <div class="review-author">
+            <span class="rev-avatar" aria-hidden="true">LK</span>
+            <div class="rev-author-meta">Lauren K.<small>Mom of a 4-year-old</small></div>
+          </div>
         </article>
 
         <article class="review-card wide">
@@ -2306,9 +2404,20 @@
               <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
             </div>
           </div>
-          <div class="review-author">&ndash; Megan D., Kindergarten Prep Mom</div>
+          <div class="review-author">
+            <span class="rev-avatar sage" aria-hidden="true">MD</span>
+            <div class="rev-author-meta">Megan D.<small>Kindergarten Prep Mom</small></div>
+          </div>
         </article>
       </div>
+
+      <!-- Mobile-only swipe controls for Reviews Carousel -->
+      <div class="rev-mob-controls" aria-label="Review carousel navigation">
+        <button type="button" class="wk1-nav-btn" id="revPrev" aria-label="Previous review">&lsaquo;</button>
+        <span class="wk1-counter" id="revCounter" aria-live="polite">1 / 5</span>
+        <button type="button" class="wk1-nav-btn" id="revNext" aria-label="Next review">&rsaquo;</button>
+      </div>
+      <p class="rev-mob-hint">Swipe to read all 5 parent reviews &rarr;</p>
 
       <!-- Peak-Trust CTA #3 directly after social proof -->
       <div class="cta-block" style="margin-top:28px;">
@@ -2437,6 +2546,10 @@
             <div class="prog-pages">438 Monthly/Summer + 426 Skill Book Pages</div>
           </div>
         </div>
+        <div class="cta-block" style="margin-top:22px;">
+          <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>START MONTH 1 TODAY &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
+          <p class="trust-sub" style="color:#E7EEF4; margin-top:7px;">Start any month of the year &bull; Instant Google Drive download &bull; 30-Day Guarantee</p>
+        </div>
       </div>
     </div>
   </section>
@@ -2499,6 +2612,7 @@
       </div>
 
       <div class="bundle-table">
+        <div class="bundle-receipt-bar">Instant Download Bundle &bull; 60% Off Today ($60 Savings)</div>
         <div class="b-row">
           <div>
             <div class="b-title">9 Monthly Preschool Workbooks (Sept&ndash;May &bull; Start Any Time)</div>
@@ -2670,6 +2784,13 @@
       </details>
 
       <details class="faq-item">
+        <summary>Can I start mid-year, or do I have to wait until September?</summary>
+        <div class="faq-body">
+          <strong>Start any day of the year!</strong> You don&rsquo;t need to wait for September. Most families simply start on Month 1, Week 1 the day they download, or use the current month&rsquo;s workbook alongside the 3 skill-sorted books (Alphabet A&ndash;Z, Numbers 0&ndash;20 &amp; Sight Words) to match their child&rsquo;s exact level.
+        </div>
+      </details>
+
+      <details class="faq-item">
         <summary>Can I use this with more than one child?</summary>
         <div class="faq-body">
           <strong>Yes!</strong> Your one-time payment includes an unlimited household print license for all children in your household. Print as many fresh copies as you need &mdash; whether for extra practice, re-doing a favorite page, or using the curriculum again with another child.
@@ -2742,9 +2863,9 @@
   <aside class="mobile-sticky" id="mobileSticky" aria-label="Quick checkout">
     <div class="sticky-meta">
       $<span class="js-price">37</span> <s style="color:#8B909B;font-weight:600;font-size:13px;">$97</s>
-      <small>1,567 Pages &bull; 15 Instant PDFs</small>
+      <small><span class="sticky-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 500+ Families &bull; Save 60%</small>
     </div>
-    <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" rel="noopener noreferrer" referrerpolicy="no-referrer" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
+    <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
   </aside>
 
   <!-- Image Lightbox & Legal Policy Modal -->
@@ -2907,6 +3028,10 @@
 
       if (prevBtn) prevBtn.addEventListener('click', () => goTo(current === 0 ? slides.length - 1 : current - 1));
       if (nextBtn) nextBtn.addEventListener('click', () => goTo(current === slides.length - 1 ? 0 : current + 1));
+      track.addEventListener('keydown', e => {
+        if (e.key === 'ArrowLeft') goTo(current === 0 ? slides.length - 1 : current - 1);
+        if (e.key === 'ArrowRight') goTo(current === slides.length - 1 ? 0 : current + 1);
+      });
       dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
 
       let scrollTimer = null;
@@ -2919,6 +3044,48 @@
           slides.forEach((s, i) => {
             const sCenter = (s.offsetLeft - track.offsetLeft) + s.clientWidth / 2;
             const dist = Math.abs(center - sCenter);
+            if (dist < bestDist) { bestDist = dist; closest = i; }
+          });
+          updateUI(closest);
+        }, 60);
+      }, { passive: true });
+    })();
+
+    // Mobile Swipeable Parent Reviews Carousel
+    (function () {
+      const track = document.getElementById('revTrack');
+      const prevBtn = document.getElementById('revPrev');
+      const nextBtn = document.getElementById('revNext');
+      const counter = document.getElementById('revCounter');
+      if (!track) return;
+      const cards = Array.from(track.querySelectorAll('.review-card'));
+      let current = 0;
+
+      const updateUI = idx => {
+        current = Math.max(0, Math.min(cards.length - 1, idx));
+        if (counter) counter.textContent = (current + 1) + ' / ' + cards.length;
+      };
+
+      const goTo = idx => {
+        const target = Math.max(0, Math.min(cards.length - 1, idx));
+        const card = cards[target];
+        if (!card) return;
+        track.scrollTo({ left: Math.max(0, card.offsetLeft - track.offsetLeft), behavior: 'smooth' });
+        updateUI(target);
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => goTo(current === 0 ? cards.length - 1 : current - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goTo(current === cards.length - 1 ? 0 : current + 1));
+
+      let scrollTimer = null;
+      track.addEventListener('scroll', () => {
+        if (scrollTimer) window.clearTimeout(scrollTimer);
+        scrollTimer = window.setTimeout(() => {
+          const left = track.scrollLeft;
+          let closest = 0;
+          let bestDist = Infinity;
+          cards.forEach((c, i) => {
+            const dist = Math.abs(left - (c.offsetLeft - track.offsetLeft));
             if (dist < bestDist) { bestDist = dist; closest = i; }
           });
           updateUI(closest);
