@@ -369,7 +369,54 @@
       background: #FFFBF7;
     }
 
-    /* Hero 3-photo album frame matching Moments At Home right column */
+    /* Mobile-only compact above-the-fold hero visual showcase (hidden on desktop >= 900px) */
+    .hero-mob-visual {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 8px;
+      background: #FFFFFF;
+      padding: 8px;
+      border-radius: 13px;
+      box-shadow: 0 12px 28px rgba(42, 32, 20, 0.12);
+      border: 1px solid #E7DEC9;
+      margin: 10px auto 12px;
+      max-width: 460px;
+    }
+    .hero-mob-visual .mob-tile {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #ECE4D6;
+      position: relative;
+      background: #FAF5EC;
+    }
+    .hero-mob-visual img {
+      width: 100%;
+      height: 172px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .hero-mob-visual .mob-pill {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(23, 52, 76, 0.88);
+      color: #F9DC8C;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      pointer-events: none;
+    }
+    @media (min-width: 900px) {
+      .hero-mob-visual { display: none; }
+    }
+    @media (max-width: 899px) {
+      .hero-album-wrap { display: none; }
+    }
+
+    /* Hero 3-photo album frame matching Moments At Home right column (Desktop) */
     .hero-album {
       background: #FFFFFF;
       padding: 13px;
@@ -662,25 +709,27 @@
       padding: 8px;
     }
     @media (max-width: 560px) {
-      .hero { padding: 18px 0 34px; }
-      .hero-eyebrow { font-size: 14.5px; margin-bottom: 7px; }
-      .hero h1 { font-size: 25.5px; line-height: 1.18; margin-bottom: 8px; }
-      .brush-divider { margin: 8px auto 12px; }
-      .hero-sub { font-size: 15.2px; line-height: 1.48; }
-      .hero-facts { gap: 5px 14px; font-size: 12.8px; margin-top: 11px; }
-      .cta-block { margin-top: 15px; }
-      .btn-cta { font-size: 15px; padding: 14px 16px; }
-      .price-line { font-size: 16.8px; margin: 9px 0 2px; }
-      .trust-sub { font-size: 12.4px; }
-      .peek-jump { font-size: 12.8px; padding: 7px 14px; margin-top: 10px; }
-      .pay-row { gap: 6px; margin-top: 10px; flex-wrap: nowrap; }
-      .pay-icon { width: 52px; height: 28px; padding: 0; gap: 2.5px; border-radius: 5px; }
-      .pay-icon svg { width: 40px; height: 17px; }
-      .pay-icon .brand-mark { width: auto; height: 12px; }
-      .pay-icon .apple-mark { height: 12.5px; }
-      .pay-icon .pay-word { font-size: 11.2px; }
+      .hero { padding: 12px 0 24px; }
+      .hero-eyebrow { font-size: 13.5px; margin-bottom: 5px; }
+      .hero h1 { font-size: 22.5px; line-height: 1.16; margin-bottom: 4px; }
+      .brush-divider { margin: 5px auto 8px; height: 10px; }
+      .hero-sub { font-size: 14px; line-height: 1.42; }
+      .hero-facts { gap: 4px 12px; font-size: 12.2px; margin-top: 8px; }
+      .cta-block { margin-top: 11px; }
+      .btn-cta { font-size: 14.8px; padding: 13px 16px; }
+      .price-line { font-size: 16px; margin: 7px 0 2px; }
+      .trust-sub { font-size: 12px; }
+      .peek-jump { font-size: 12.5px; padding: 6px 13px; margin-top: 8px; }
+      .pay-row { gap: 5px; margin-top: 8px; flex-wrap: nowrap; }
+      .pay-icon { width: 50px; height: 26px; padding: 0; gap: 2.5px; border-radius: 5px; }
+      .pay-icon svg { width: 38px; height: 16px; }
+      .pay-icon .brand-mark { width: auto; height: 11.5px; }
+      .pay-icon .apple-mark { height: 12px; }
+      .pay-icon .pay-word { font-size: 10.8px; }
+      .pay-lock { font-size: 11px; margin-top: 5px; }
+      .digital-disclaimer { font-size: 11.5px; margin-top: 4px; }
       .b-row { flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 18px; }
-      .top-ribbon { font-size: 11px; padding: 7px 8px; letter-spacing: 0.01em; }
+      .top-ribbon { font-size: 11px; padding: 6px 8px; letter-spacing: 0.01em; }
       .top-ribbon .mob-hide { display: none; }
       .easy-box { padding: 30px 18px; }
       .note-box { padding: 24px 18px; }
@@ -716,6 +765,168 @@
       font-size: 13.8px;
       font-weight: 700;
       color: var(--navy);
+    }
+
+    /* Full-Width Swipeable Week 1 Sample Carousel (Readable on Mobile!) */
+    .wk1-carousel-wrap {
+      background: var(--cream);
+      border: 2px solid #EBD49E;
+      border-radius: 18px;
+      padding: 20px 14px 20px;
+      margin-bottom: 28px;
+      box-shadow: 0 14px 36px rgba(42, 32, 16, 0.1);
+    }
+    @media (min-width: 768px) {
+      .wk1-carousel-wrap { padding: 26px 28px 24px; }
+    }
+    .wk1-carousel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .wk1-kicker {
+      display: inline-block;
+      background: var(--sage);
+      color: #FFFFFF;
+      font-size: 11.8px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+    .wk1-carousel-head h3 {
+      font-size: clamp(19px, 2.4vw, 25px);
+      margin: 0;
+      color: var(--navy-deep);
+    }
+    .wk1-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wk1-counter {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy);
+      background: #FFFFFF;
+      border: 1px solid #DDD3BF;
+      padding: 6px 12px;
+      border-radius: 999px;
+      min-width: 62px;
+      text-align: center;
+    }
+    .wk1-nav-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--navy);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .wk1-nav-btn:hover { background: var(--navy); color: #FFFFFF; }
+    .wk1-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 4px 2px 10px;
+    }
+    .wk1-track::-webkit-scrollbar { display: none; }
+    .wk1-slide {
+      flex: 0 0 92%;
+      scroll-snap-align: center;
+      background: #FFFFFF;
+      border: 1px solid #E2D9C7;
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 8px 22px rgba(34, 26, 16, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    @media (min-width: 640px) {
+      .wk1-slide { flex: 0 0 64%; }
+    }
+    @media (min-width: 900px) {
+      .wk1-slide { flex: 0 0 46%; }
+    }
+    .wk1-sheet-frame {
+      background: #FFFFFF;
+      border: 1px solid #ECE6D9;
+      border-radius: 9px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 8.5 / 11;
+    }
+    .wk1-sheet-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #FFFFFF;
+    }
+    .wk1-meta {
+      padding: 10px 4px 2px;
+      text-align: left;
+    }
+    .wk1-meta strong {
+      display: block;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 16.5px;
+      color: var(--navy-deep);
+      line-height: 1.25;
+    }
+    .wk1-meta span {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+      line-height: 1.4;
+    }
+    .wk1-dots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .wk1-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      border: none;
+      background: #D2C8B6;
+      padding: 0;
+      cursor: pointer;
+      transition: width 0.18s ease, background 0.18s ease;
+    }
+    .wk1-dot.active {
+      width: 26px;
+      background: var(--coral);
+    }
+    .wk1-swipe-hint {
+      text-align: center;
+      font-size: 12.8px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 8px 0 0;
     }
 
     /* Interactive 4-Tab Sample Flipper */
@@ -1201,6 +1412,26 @@
             <path d="M6 8.5C78 4.2 214 3.4 314 7.8C242 10.6 106 11.4 6 8.5Z" fill="#F09892" opacity="0.88"/>
           </svg>
 
+          <!-- Mobile Above-the-Fold Real Printed Worksheets Showcase (Visible immediately on 390x844!) -->
+          <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
+            <div class="mob-tile">
+              <picture>
+                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-480.avif 480w, assets/responsive/hero_mom_child-640.avif 640w"
+                  sizes="54vw" />
+                <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/hero_mom_child.jpg" alt="Mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at the kitchen table" />
+              </picture>
+              <span class="mob-pill">15 Min/Day</span>
+            </div>
+            <div class="mob-tile">
+              <picture>
+                <source type="image/avif" srcset="assets/responsive/photo_kitchen_table-240.avif 240w, assets/responsive/photo_kitchen_table-320.avif 320w, assets/responsive/photo_kitchen_table-480.avif 480w"
+                  sizes="40vw" />
+                <img src="assets/responsive/photo_kitchen_table-480.webp" width="896" height="1200" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Lesson Drawer Count and Spot to 5 worksheet with orange dot marker beside September binder" />
+              </picture>
+              <span class="mob-pill">Real Printables</span>
+            </div>
+          </div>
+
           <p class="hero-sub">All <strong>1,567 ready-to-print pages across 15 organized PDFs</strong>: 9 monthly workbooks (979p), 141-page summer review, 3 skill-sorted quick-pull books (426p), plus year map &amp; 20 covers.</p>
 
           <div class="hero-facts">
@@ -1274,7 +1505,7 @@
           </div>
         </div>
 
-        <div style="text-align:center;">
+        <div class="hero-album-wrap" style="text-align:center;">
           <div class="hero-album">
             <div class="hero-album-main">
               <picture>
@@ -1497,19 +1728,100 @@
     </div>
   </section>
 
-  <!-- SECTION 5: "A PEEK INTO ONE WEEK" + 12 PAGES + INTERACTIVE 4-TAB FLIPPER + SKILLS -->
+  <!-- SECTION 5: "A PEEK INTO WEEK 1" SWIPEABLE CAROUSEL + 12 PAGES + 4-TAB FLIPPER + SKILLS -->
   <section class="peek-sec" id="inside">
     <div class="container">
-      <p class="peek-lead">Take a peek inside before you buy. Here’s what a single week looks like:</p>
+      <p class="peek-lead">Flip through real Month 1, Week 1 pages before you buy:</p>
 
-      <div class="peek-board">
-        <img src="assets/responsive/peek_week_1-1040.webp" srcset="assets/responsive/peek_week_1-560.webp 560w, assets/responsive/peek_week_1-1040.webp 1040w, assets/responsive/peek_week_1-1480.webp 1480w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1840" height="1140" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/peek_week_1.jpg" alt="Peek into one week of Lesson Drawer showing Month 2 Week 1 table alongside 12 of the 30 exact matching worksheets including Monster Haircut scissors" />
-        <div class="peek-board-bar">Tap to zoom &bull; Month 2, Week 1 plan paired with 12 of its 30 matching worksheets (35 weeks included!)</div>
+      <div class="wk1-carousel-wrap" aria-label="Swipeable Month 1 Week 1 sample worksheet pages">
+        <div class="wk1-carousel-head">
+          <div>
+            <span class="wk1-kicker">Real Week 1 Sample &bull; Month 1 (September)</span>
+            <h3>6 Full-Size Printable Pages You Can Actually Read</h3>
+          </div>
+          <div class="wk1-controls">
+            <button type="button" class="wk1-nav-btn" id="wk1Prev" aria-label="Previous Week 1 sample page">&lsaquo;</button>
+            <span class="wk1-counter" id="wk1Counter" aria-live="polite">1 / 6</span>
+            <button type="button" class="wk1-nav-btn" id="wk1Next" aria-label="Next Week 1 sample page">&rsaquo;</button>
+          </div>
+        </div>
+
+        <div class="wk1-track" id="wk1Track" tabindex="0">
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_01_plan.webp" srcset="assets/week1/week1_01_plan-560.webp 560w, assets/week1/week1_01_plan.webp 732w" sizes="(min-width: 900px) 460px, 88vw" width="732" height="948" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_01_plan.webp" alt="Month 1 Week 1 1-page weekly lesson plan: Letter Aa, Sight Words the and of, Number Zero, Color Red, Shape Circle" />
+            </div>
+            <div class="wk1-meta">
+              <strong>1. Month 1, Week 1 Plan (10-Second Glance)</strong>
+              <span>Maps out your exact Letter (Aa), Sight Words (the, of), Math (Zero), Color (Red) &amp; Shape (Circle) for the week.</span>
+            </div>
+          </article>
+
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_02_alphabet_aa.webp" srcset="assets/week1/week1_02_alphabet_aa-560.webp 560w, assets/week1/week1_02_alphabet_aa.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="1164" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_02_alphabet_aa.webp" alt="Alphabet Introduction Aa worksheet teaching both vowel sounds astronaut and acorn with numbered tracing arrows" />
+            </div>
+            <div class="wk1-meta">
+              <strong>2. Alphabet Introduction: Aa (Real Phonics)</strong>
+              <span>Teaches BOTH vowel sounds (&ldquo;astronaut&rdquo; &amp; &ldquo;acorn&rdquo;) with numbered stroke arrows for uppercase &amp; lowercase tracing.</span>
+            </div>
+          </article>
+
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_03_dot_letters_aa.webp" srcset="assets/week1/week1_03_dot_letters_aa-560.webp 560w, assets/week1/week1_03_dot_letters_aa.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="695" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_03_dot_letters_aa.webp" alt="Dot Letters Aa hands-on printable worksheet for dot markers or circle stickers" />
+            </div>
+            <div class="wk1-meta">
+              <strong>3. Dot Letters: Aa (Hands-On Fine Motor)</strong>
+              <span>Grab a dot marker or circle stickers — builds letter recognition with zero messy craft setup.</span>
+            </div>
+          </article>
+
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_04_sight_word_the.webp" srcset="assets/week1/week1_04_sight_word_the-560.webp 560w, assets/week1/week1_04_sight_word_the.webp 732w" sizes="(min-width: 900px) 460px, 88vw" width="732" height="948" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_04_sight_word_the.webp" alt="Sight Words the printable worksheet featuring Read it, Color it, Dot it, and Trace it routine" />
+            </div>
+            <div class="wk1-meta">
+              <strong>4. Sight Words: &ldquo;the&rdquo; (4-Box Routine)</strong>
+              <span>Read it, Color it, Dot it &amp; Trace it — all 68 Kindergarten sight words follow this kid-friendly routine.</span>
+            </div>
+          </article>
+
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_05_ways_to_show_0.webp" srcset="assets/week1/week1_05_ways_to_show_0-560.webp 560w, assets/week1/week1_05_ways_to_show_0.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="1164" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_05_ways_to_show_0.webp" alt="Ways to Show 0 math worksheet with ten frame, finger count, number word zero and numeral tracing" />
+            </div>
+            <div class="wk1-meta">
+              <strong>5. Ways to Show 0 (Multi-Sensory Math)</strong>
+              <span>Builds real number sense from Week 1 using ten frames, fingers, number words &amp; numeral tracing (0–20 included).</span>
+            </div>
+          </article>
+
+          <article class="wk1-slide">
+            <div class="wk1-sheet-frame">
+              <img src="assets/week1/week1_06_all_about_me.webp" srcset="assets/week1/week1_06_all_about_me-560.webp 560w, assets/week1/week1_06_all_about_me.webp 900w" sizes="(min-width: 900px) 460px, 88vw" width="900" height="1164" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_06_all_about_me.webp" alt="September All About Me printable warm-up worksheet for ages 4-5" />
+            </div>
+            <div class="wk1-meta">
+              <strong>6. September: All About Me (Day-1 Warm-Up)</strong>
+              <span>A joyful, confidence-building first page that gets your 4- or 5-year-old excited to sit down with crayons.</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="wk1-dots" id="wk1Dots" role="tablist" aria-label="Select Week 1 sample page">
+          <button type="button" class="wk1-dot active" data-slide="0" aria-label="Slide 1 of 6" aria-selected="true"></button>
+          <button type="button" class="wk1-dot" data-slide="1" aria-label="Slide 2 of 6" aria-selected="false"></button>
+          <button type="button" class="wk1-dot" data-slide="2" aria-label="Slide 3 of 6" aria-selected="false"></button>
+          <button type="button" class="wk1-dot" data-slide="3" aria-label="Slide 4 of 6" aria-selected="false"></button>
+          <button type="button" class="wk1-dot" data-slide="4" aria-label="Slide 5 of 6" aria-selected="false"></button>
+          <button type="button" class="wk1-dot" data-slide="5" aria-label="Slide 6 of 6" aria-selected="false"></button>
+        </div>
+        <p class="wk1-swipe-hint">Swipe left/right or tap arrows &bull; Tap any page to zoom full-screen &bull; 35 full weeks included!</p>
       </div>
 
       <div class="peek-board">
         <img src="assets/responsive/peek_12_pages_year-1040.webp" srcset="assets/responsive/peek_12_pages_year-560.webp 560w, assets/responsive/peek_12_pages_year-1040.webp 1040w, assets/responsive/peek_12_pages_year-1400.webp 1400w" sizes="(min-width: 1120px) 1048px, calc(100vw - 56px)" width="1400" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/peek_12_pages_year.jpg" alt="12 actual Lesson Drawer worksheets sampled across September through May plus Summer" />
-        <div class="peek-board-bar">Tap to zoom &bull; 12 real pages sampled across Months 1–9 &amp; the Summer Review Packet</div>
+        <div class="peek-board-bar">Tap to zoom &bull; Plus 12 more real pages sampled across Months 1–9 &amp; the Summer Review Packet</div>
       </div>
 
       <!-- Interactive 4-Tab Flipper so families can inspect exact skill areas -->
@@ -1871,6 +2183,56 @@
         });
       });
     });
+
+    // Swipeable Month 1 Week 1 Sample Carousel
+    (function () {
+      const track = document.getElementById('wk1Track');
+      const prevBtn = document.getElementById('wk1Prev');
+      const nextBtn = document.getElementById('wk1Next');
+      const counter = document.getElementById('wk1Counter');
+      const dots = Array.from(document.querySelectorAll('#wk1Dots .wk1-dot'));
+      if (!track || !dots.length) return;
+      const slides = Array.from(track.querySelectorAll('.wk1-slide'));
+      let current = 0;
+
+      const updateUI = idx => {
+        current = Math.max(0, Math.min(slides.length - 1, idx));
+        if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+        dots.forEach((d, i) => {
+          d.classList.toggle('active', i === current);
+          d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+        });
+      };
+
+      const goTo = idx => {
+        const target = Math.max(0, Math.min(slides.length - 1, idx));
+        const slide = slides[target];
+        if (!slide) return;
+        const left = slide.offsetLeft - track.offsetLeft - (track.clientWidth - slide.clientWidth) / 2;
+        track.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+        updateUI(target);
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => goTo(current === 0 ? slides.length - 1 : current - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goTo(current === slides.length - 1 ? 0 : current + 1));
+      dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+
+      let scrollTimer = null;
+      track.addEventListener('scroll', () => {
+        if (scrollTimer) window.clearTimeout(scrollTimer);
+        scrollTimer = window.setTimeout(() => {
+          const center = track.scrollLeft + track.clientWidth / 2;
+          let closest = 0;
+          let bestDist = Infinity;
+          slides.forEach((s, i) => {
+            const sCenter = (s.offsetLeft - track.offsetLeft) + s.clientWidth / 2;
+            const dist = Math.abs(center - sCenter);
+            if (dist < bestDist) { bestDist = dist; closest = i; }
+          });
+          updateUI(closest);
+        }, 60);
+      }, { passive: true });
+    })();
 
     // Interactive 4-Tab Sample Flipper
     const tabImg = document.getElementById('tabImage');
