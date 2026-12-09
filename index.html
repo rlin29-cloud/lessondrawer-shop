@@ -675,88 +675,61 @@
       object-fit: cover;
       display: block;
     }
-    .tour-top-pill {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(23, 52, 76, 0.88);
-      color: #F9DC8C;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.03em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      display: inline-flex;
+    .tour-controls-bar {
+      width: 100%;
+      max-width: 288px;
+      display: flex;
       align-items: center;
-      gap: 5px;
-      pointer-events: none;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
     }
-    .tour-live-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #4ADE80;
-      display: inline-block;
+    @media (min-width: 860px) {
+      .tour-controls-bar { max-width: 306px; }
     }
     .tour-sound-btn {
-      position: absolute;
-      right: 10px;
-      bottom: 16px;
+      flex: 1;
       background: #F9DC8C;
       color: var(--navy-deep);
-      border: 2px solid #FFFFFF;
+      border: 1.5px solid #D9B75E;
       border-radius: 999px;
-      padding: 7px 13px;
+      padding: 8px 14px;
       font-family: 'Fredoka', 'Nunito', sans-serif;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      justify-content: center;
+      gap: 6px;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34);
-      z-index: 3;
+      box-shadow: 0 4px 12px rgba(23, 52, 76, 0.14);
       transition: transform 0.14s ease, background 0.14s ease;
     }
-    .tour-sound-btn:hover { transform: scale(1.04); }
+    .tour-sound-btn:hover { transform: scale(1.02); }
     .tour-sound-btn.is-unmuted {
-      background: rgba(23, 52, 76, 0.9);
+      background: var(--navy-deep);
       color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.65);
+      border-color: var(--navy-deep);
     }
     .tour-play-btn {
-      position: absolute;
-      left: 10px;
-      bottom: 16px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: rgba(23, 52, 76, 0.86);
-      color: #FFFFFF;
-      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      height: 38px;
+      min-width: 86px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: var(--navy-deep);
+      border: 1.5px solid #D7CAB4;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 5px;
       cursor: pointer;
-      z-index: 3;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(23, 52, 76, 0.08);
     }
-    .tour-progress-track {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 4px;
-      background: rgba(255, 255, 255, 0.28);
-      z-index: 3;
-    }
-    .tour-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: var(--coral);
-      transition: width 0.15s linear;
-    }
+    .tour-play-btn:hover { background: #F7F1E4; }
     .tour-caption-note {
       font-size: 12.2px;
       font-weight: 700;
@@ -2305,13 +2278,13 @@
           <!-- Mobile Above-the-Fold Real Motion Preview + Live Worksheet Flip-Through -->
           <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
             <div class="mob-tile is-video">
-              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/responsive/hero_mom_child-480.avif" width="520" height="416" aria-label="4-year-old coloring printed Lesson Drawer worksheets at the kitchen table with mom">
+              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live interactive preview of real Lesson Drawer worksheets: Alphabet Aa tracing, Week 1 plan highlighting, Sight Words dot markers, and Teen Numbers ten frames">
                 <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
               </video>
-              <a href="#video-tour" class="mob-pill watch-pill js-jump-tour">&#9654; Watch 22s Tour</a>
+              <a href="#video-tour" class="mob-pill watch-pill js-jump-tour">&#9654; Watch 25s Demo</a>
             </div>
             <div class="mob-tile flip-tile">
-              <img src="assets/video/week1_flip.webp" width="440" height="520" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/week1/week1_02_alphabet_aa.webp" alt="Flip-through of real Lesson Drawer Week 1 printable worksheets: Weekly Plan, Alphabet Aa, Line Tracing, Sight Words, and Math" />
+              <img src="assets/video/week1_flip.webp" width="440" height="520" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/week1/week1_04_sight_word_the.webp" alt="Flip-through of real Lesson Drawer Week 1 printable worksheets: Sight Words the, Math Ways to Show 0, Line Tracing, Weekly Plan, and Alphabet Aa" />
               <span class="mob-pill">Real Printables</span>
             </div>
           </div>
@@ -2341,7 +2314,7 @@
             <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% ($60 Off Today!)</span></p>
             <p class="trust-sub">Just $1.05/week (2.3&cent;/page) &bull; Paid once, never billed again &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
-            <a href="#video-tour" class="peek-jump js-jump-tour">&#9654; Watch 22s Inside Tour &amp; Peek Week 1 &darr;</a>
+            <a href="#video-tour" class="peek-jump js-jump-tour">&#9654; Watch 25s Real Page Demo &amp; Peek Week 1 &darr;</a>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
               <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
                 <svg class="brand-mark apple-mark" viewBox="0 0 14 17" aria-hidden="true">
@@ -2387,14 +2360,14 @@
         <div class="hero-album-wrap" style="text-align:center;">
           <div class="hero-album">
             <div class="hero-album-main">
-              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/responsive/hero_mom_child-768.avif" width="520" height="416" aria-label="Real mom and 4-year-old printing and coloring Lesson Drawer preschool worksheets together">
+              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live page-by-page preview of real Lesson Drawer preschool worksheets: Alphabet Aa tracing, Week 1 highlighter plan, Sight Words dot markers, and Teen Numbers ten frames">
                 <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
               </video>
-              <a href="#video-tour" class="hero-vid-badge js-jump-tour">&#9654; Watch Full 22s Tour w/ Sound</a>
+              <a href="#video-tour" class="hero-vid-badge js-jump-tour">&#9654; Watch 25s Page Demo w/ Sound</a>
             </div>
             <div class="hero-album-row">
               <div class="sub-tile flip-sub">
-                <img src="assets/video/week1_flip.webp" width="440" height="520" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_02_alphabet_aa.webp" alt="Animated flip-through of 6 real Month 1 Week 1 Lesson Drawer printable worksheets" />
+                <img src="assets/video/week1_flip.webp" width="440" height="520" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_04_sight_word_the.webp" alt="Animated flip-through of 6 real Month 1 Week 1 Lesson Drawer printable worksheets starting with Sight Words" />
                 <span class="sub-tile-tag">6 Real Week 1 Pages</span>
               </div>
               <div class="sub-tile">
@@ -2460,22 +2433,22 @@
   </section>
 
   <!-- =========================================================================
-       SECTION 2B: 22-SECOND REAL MOM WALKTHROUGH VIDEO SPOTLIGHT (#video-tour)
+       SECTION 2B: 25-SECOND REAL PAGE WALKTHROUGH VIDEO SPOTLIGHT (#video-tour)
   ========================================================================= -->
-  <section class="video-tour-sec" id="video-tour" aria-label="22-second inside walkthrough video">
+  <section class="video-tour-sec" id="video-tour" aria-label="25-second real page walkthrough video">
     <div class="container">
       <div class="video-tour-card">
         <div class="tour-phone-col">
-          <div class="tour-phone" id="tourPhone" aria-label="22-second captioned Lesson Drawer walkthrough video">
-            <video id="tourVideo" muted loop playsinline preload="none" poster="assets/video/tour_poster.webp" width="540" height="960">
-              <source src="assets/video/lesson_drawer_tour_22s.mp4" type="video/mp4" />
+          <div class="tour-phone" id="tourPhone" aria-label="25-second captioned Lesson Drawer real page demonstration video">
+            <video id="tourVideo" muted loop playsinline preload="metadata" poster="assets/video/tour_poster.webp" width="720" height="1280">
+              <source src="assets/video/lesson_drawer_demo_25s.mp4" type="video/mp4" />
             </video>
-            <span class="tour-top-pill"><span class="tour-live-dot" aria-hidden="true"></span>22s Real Peek Inside</span>
-            <button type="button" class="tour-play-btn" id="tourPlayBtn" aria-label="Play or pause walkthrough video">&#10074;&#10074;</button>
-            <button type="button" class="tour-sound-btn" id="tourSoundBtn" aria-label="Toggle video sound">&#128266; Tap for Sound</button>
-            <div class="tour-progress-track" aria-hidden="true"><div class="tour-progress-fill" id="tourProgress"></div></div>
           </div>
-          <p class="tour-caption-note">Captions included &bull; Tap video to pause or tap <strong>Sound</strong> for full narration</p>
+          <div class="tour-controls-bar">
+            <button type="button" class="tour-play-btn" id="tourPlayBtn" aria-label="Pause walkthrough video">&#10074;&#10074; Pause</button>
+            <button type="button" class="tour-sound-btn" id="tourSoundBtn" aria-label="Toggle video sound">&#128266; Tap for Sound</button>
+          </div>
+          <p class="tour-caption-note">100% real curriculum pages &bull; Captions included &bull; Tap <strong>Sound</strong> for full narration</p>
         </div>
 
         <div class="tour-copy-col">
@@ -3380,7 +3353,7 @@
           soundBtn.innerHTML = isMuted ? '&#128266; Tap for Sound' : '&#128263; Mute';
         }
         if (playBtn) {
-          playBtn.innerHTML = video.paused ? '&#9654;' : '&#10074;&#10074;';
+          playBtn.innerHTML = video.paused ? '&#9654; Play' : '&#10074;&#10074; Pause';
           playBtn.setAttribute('aria-label', video.paused ? 'Play walkthrough video' : 'Pause walkthrough video');
         }
       };
