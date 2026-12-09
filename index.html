@@ -494,18 +494,26 @@
       position: relative;
       background: #FAF5EC;
     }
-    .hero-mob-visual img {
+    .hero-mob-visual .mob-tile.flip-tile {
+      background: #F7F1E6;
+    }
+    .hero-mob-visual img,
+    .hero-mob-visual video {
       width: 100%;
       height: 172px;
       object-fit: cover;
       object-position: center;
       display: block;
     }
+    .hero-mob-visual .mob-tile.flip-tile img {
+      object-fit: contain;
+      padding: 2px;
+    }
     .hero-mob-visual .mob-pill {
       position: absolute;
       left: 6px;
       bottom: 6px;
-      background: rgba(23, 52, 76, 0.88);
+      background: rgba(23, 52, 76, 0.9);
       color: #F9DC8C;
       font-size: 10.5px;
       font-weight: 800;
@@ -513,6 +521,16 @@
       border-radius: 999px;
       letter-spacing: 0.02em;
       pointer-events: none;
+    }
+    .hero-mob-visual .mob-pill.watch-pill {
+      pointer-events: auto;
+      cursor: pointer;
+      border: 1px solid rgba(249, 220, 140, 0.55);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
     }
     @media (min-width: 900px) {
       .hero-mob-visual { display: none; }
@@ -536,11 +554,41 @@
       border-radius: 9px;
       overflow: hidden;
       margin-bottom: 10px;
+      position: relative;
+      background: #FAF5EC;
     }
-    .hero-album-main img {
+    .hero-album-main img,
+    .hero-album-main video {
       width: 100%;
       aspect-ratio: 4 / 3;
       object-fit: cover;
+      display: block;
+    }
+    .hero-vid-badge {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(23, 52, 76, 0.92);
+      color: #F9DC8C;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(249, 220, 140, 0.55);
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(15, 32, 48, 0.32);
+      transition: transform 0.14s ease, background 0.14s ease;
+    }
+    .hero-vid-badge:hover {
+      background: var(--coral);
+      color: #FFFFFF;
+      border-color: #FFFFFF;
+      transform: translateY(-1px);
     }
     .hero-album-row {
       display: grid;
@@ -551,11 +599,217 @@
       border-radius: 8px;
       overflow: hidden;
       border: 1px solid #ECE4D6;
+      position: relative;
+      background: #F7F1E6;
     }
     .hero-album-row img {
       width: 100%;
       aspect-ratio: 4 / 3;
       object-fit: cover;
+    }
+    .hero-album-row .sub-tile.flip-sub img {
+      object-fit: contain;
+      background: #F7F1E6;
+    }
+    .sub-tile-tag {
+      position: absolute;
+      left: 7px;
+      bottom: 7px;
+      background: rgba(23, 52, 76, 0.86);
+      color: #F9DC8C;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    /* =========================================================================
+       SECTION 2B: 22-SECOND REAL MOM WALKTHROUGH VIDEO SPOTLIGHT
+    ========================================================================= */
+    .video-tour-sec {
+      background: #FFFFFF;
+      padding: 38px 0 10px;
+    }
+    .video-tour-card {
+      background: var(--cream);
+      border: 1.5px solid #E5D9C4;
+      border-radius: 20px;
+      padding: 26px 20px;
+      box-shadow: 0 14px 36px rgba(36, 28, 16, 0.08);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .video-tour-card {
+        grid-template-columns: 310px 1fr;
+        gap: 38px;
+        padding: 32px 36px;
+      }
+    }
+    .tour-phone-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .tour-phone {
+      position: relative;
+      width: 100%;
+      max-width: 288px;
+      aspect-ratio: 9 / 16;
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--navy-deep);
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 18px 38px rgba(23, 52, 76, 0.22);
+      cursor: pointer;
+    }
+    @media (min-width: 860px) {
+      .tour-phone { max-width: 306px; }
+    }
+    .tour-phone video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .tour-top-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(23, 52, 76, 0.88);
+      color: #F9DC8C;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      pointer-events: none;
+    }
+    .tour-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ADE80;
+      display: inline-block;
+    }
+    .tour-sound-btn {
+      position: absolute;
+      right: 10px;
+      bottom: 16px;
+      background: #F9DC8C;
+      color: var(--navy-deep);
+      border: 2px solid #FFFFFF;
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34);
+      z-index: 3;
+      transition: transform 0.14s ease, background 0.14s ease;
+    }
+    .tour-sound-btn:hover { transform: scale(1.04); }
+    .tour-sound-btn.is-unmuted {
+      background: rgba(23, 52, 76, 0.9);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+    .tour-play-btn {
+      position: absolute;
+      left: 10px;
+      bottom: 16px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(23, 52, 76, 0.86);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 3;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .tour-progress-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.28);
+      z-index: 3;
+    }
+    .tour-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--coral);
+      transition: width 0.15s linear;
+    }
+    .tour-caption-note {
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin: 9px 0 0;
+      text-align: center;
+    }
+    .tour-copy-col { text-align: left; }
+    .tour-kicker {
+      display: inline-block;
+      background: var(--navy);
+      color: #F9DC8C;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .tour-copy-col h2 {
+      font-size: clamp(22px, 2.8vw, 31px);
+      color: var(--navy-deep);
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+    .tour-copy-col .tour-lead {
+      font-size: 15.8px;
+      color: var(--ink-body);
+      margin: 0 0 14px;
+      line-height: 1.56;
+    }
+    .tour-points {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px;
+      display: grid;
+      gap: 9px;
+    }
+    .tour-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 15px;
+      line-height: 1.46;
+      color: var(--ink-body);
+    }
+    .tour-points svg { flex-shrink: 0; margin-top: 3px; }
+    .tour-copy-col .cta-block { align-items: flex-start; text-align: left; margin-top: 14px; }
+    @media (max-width: 859px) {
+      .tour-copy-col { text-align: center; }
+      .tour-points { text-align: left; }
+      .tour-copy-col .cta-block { align-items: center; text-align: center; }
     }
 
     /* =========================================================================
@@ -821,7 +1075,10 @@
       .hero-eyebrow { font-size: 12.4px; margin-bottom: 3px; }
       .hero h1 { font-size: 20.8px; line-height: 1.14; margin-bottom: 3px; }
       .hero-mob-visual { margin: 6px auto 8px; padding: 6px; }
-      .hero-mob-visual img { height: 148px; }
+      .hero-mob-visual img, .hero-mob-visual video { height: 148px; }
+      .video-tour-sec { padding: 24px 0 8px; }
+      .video-tour-card { padding: 20px 14px; gap: 18px; }
+      .tour-phone { max-width: 256px; }
       .brush-divider { margin: 4px auto 6px; height: 8px; }
       .hero-sub { font-size: 13.4px; line-height: 1.38; }
       .hero-facts { gap: 3px 12px; font-size: 11.8px; margin-top: 6px; }
@@ -2038,34 +2295,28 @@
             </span>
             <span class="hero-stars-text">Trusted by 500+ Families</span>
           </a>
-          <p class="hero-eyebrow">Ink-saving B&amp;W printables &bull; Zero messy crafts &bull; No prep required</p>
-          <h1>35-Week Printable Preschool Curriculum for <span style="white-space:nowrap;">Ages 4–5:</span> Kindergarten-Ready in 15&nbsp;Min a Day</h1>
+          <p class="hero-eyebrow">No Sunday Pinterest prep &bull; Zero messy crafts &bull; Ink-saving B&amp;W</p>
+          <h1>35-Week Printable Preschool Curriculum for <span style="white-space:nowrap;">Ages 4–5:</span> 15 Calm Screen-Free Minutes a Day</h1>
 
           <svg class="brush-divider" viewBox="0 0 320 14" fill="none" aria-hidden="true">
             <path d="M6 8.5C78 4.2 214 3.4 314 7.8C242 10.6 106 11.4 6 8.5Z" fill="#F09892" opacity="0.88"/>
           </svg>
 
-          <!-- Mobile Above-the-Fold Real Printed Worksheets Showcase -->
+          <!-- Mobile Above-the-Fold Real Motion Preview + Live Worksheet Flip-Through -->
           <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
-            <div class="mob-tile">
-              <picture>
-                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-480.avif 480w, assets/responsive/hero_mom_child-640.avif 640w"
-                  sizes="54vw" />
-                <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/hero_mom_child.jpg" alt="Mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at the kitchen table" />
-              </picture>
-              <span class="mob-pill">15 Min/Day</span>
+            <div class="mob-tile is-video">
+              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/responsive/hero_mom_child-480.avif" width="520" height="416" aria-label="4-year-old coloring printed Lesson Drawer worksheets at the kitchen table with mom">
+                <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
+              </video>
+              <a href="#video-tour" class="mob-pill watch-pill js-jump-tour">&#9654; Watch 22s Tour</a>
             </div>
-            <div class="mob-tile">
-              <picture>
-                <source type="image/avif" srcset="assets/responsive/photo_kitchen_table-240.avif 240w, assets/responsive/photo_kitchen_table-320.avif 320w, assets/responsive/photo_kitchen_table-480.avif 480w"
-                  sizes="42vw" />
-                <img src="assets/responsive/photo_kitchen_table-480.webp" width="896" height="1200" fetchpriority="high" decoding="async" style="object-position: center 42%;" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Lesson Drawer Count and Spot to 5 worksheet with orange dot marker beside September binder" />
-              </picture>
+            <div class="mob-tile flip-tile">
+              <img src="assets/video/week1_flip.webp" width="440" height="520" fetchpriority="high" decoding="async" class="zoomable" data-full-image="assets/week1/week1_02_alphabet_aa.webp" alt="Flip-through of real Lesson Drawer Week 1 printable worksheets: Weekly Plan, Alphabet Aa, Line Tracing, Sight Words, and Math" />
               <span class="mob-pill">Real Printables</span>
             </div>
           </div>
 
-          <p class="hero-sub"><strong>1,567 ready-to-print pages across 15 organized PDFs</strong> &mdash; 9 monthly books, summer review &amp; 3 skill-sorted folders.</p>
+          <p class="hero-sub"><strong>Just print 1 sheet a day</strong> &mdash; no prep, no crafts, no screen-time guilt. All 35 weekly plans &amp; 1,567 pages sorted into 15 easy PDFs.</p>
 
           <div class="hero-facts">
             <span>
@@ -2089,8 +2340,8 @@
           <div class="cta-block">
             <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% ($60 Off Today!)</span></p>
-            <p class="trust-sub">Less than $4/mo &bull; Start any month &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
-            <a href="#inside" class="peek-jump">Peek inside real Week 1 pages below &darr;</a>
+            <p class="trust-sub">Just $1.05/week (2.3&cent;/page) &bull; Paid once, never billed again &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
+            <a href="#video-tour" class="peek-jump js-jump-tour">&#9654; Watch 22s Inside Tour &amp; Peek Week 1 &darr;</a>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
               <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
                 <svg class="brand-mark apple-mark" viewBox="0 0 14 17" aria-hidden="true">
@@ -2136,19 +2387,15 @@
         <div class="hero-album-wrap" style="text-align:center;">
           <div class="hero-album">
             <div class="hero-album-main">
-              <picture>
-                <source type="image/avif" srcset="assets/responsive/hero_mom_child-400.avif 400w, assets/responsive/hero_mom_child-480.avif 480w, assets/responsive/hero_mom_child-512.avif 512w, assets/responsive/hero_mom_child-616.avif 616w, assets/responsive/hero_mom_child-640.avif 640w, assets/responsive/hero_mom_child-768.avif 768w, assets/responsive/hero_mom_child-960.avif 960w, assets/responsive/hero_mom_child-1024.avif 1024w, assets/responsive/hero_mom_child-1088.avif 1088w, assets/responsive/hero_mom_child-1200.avif 1200w"
-                  sizes="(min-width: 1120px) 468px, (min-width: 900px) calc(48vw - 69px), calc(100vw - 68px)" />
-                <img src="assets/hero_mom_child.jpg" width="1200" height="893" fetchpriority="high" decoding="async" alt="Smiling mother and 4-year-old coloring a printed Lesson Drawer Alphabet Introduction Aa worksheet together at a sunny oak kitchen table" />
-              </picture>
+              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/responsive/hero_mom_child-768.avif" width="520" height="416" aria-label="Real mom and 4-year-old printing and coloring Lesson Drawer preschool worksheets together">
+                <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
+              </video>
+              <a href="#video-tour" class="hero-vid-badge js-jump-tour">&#9654; Watch Full 22s Tour w/ Sound</a>
             </div>
             <div class="hero-album-row">
-              <div class="sub-tile">
-                <picture>
-                  <source type="image/avif" srcset="assets/responsive/photo_kitchen_table-240.avif 240w, assets/responsive/photo_kitchen_table-320.avif 320w, assets/responsive/photo_kitchen_table-480.avif 480w, assets/responsive/photo_kitchen_table-720.avif 720w"
-                    sizes="auto, (min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" />
-                  <img src="assets/responsive/photo_kitchen_table-480.webp" srcset="assets/responsive/photo_kitchen_table-240.webp 240w, assets/responsive/photo_kitchen_table-480.webp 480w, assets/responsive/photo_kitchen_table-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_kitchen_table.jpg" alt="Printed Count and Spot to 5 worksheet half-completed with orange dot marker beside September binder" />
-                </picture>
+              <div class="sub-tile flip-sub">
+                <img src="assets/video/week1_flip.webp" width="440" height="520" loading="lazy" decoding="async" class="zoomable" data-full-image="assets/week1/week1_02_alphabet_aa.webp" alt="Animated flip-through of 6 real Month 1 Week 1 Lesson Drawer printable worksheets" />
+                <span class="sub-tile-tag">6 Real Week 1 Pages</span>
               </div>
               <div class="sub-tile">
                 <picture>
@@ -2156,9 +2403,10 @@
                     sizes="auto, (min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" />
                   <img src="assets/responsive/photo_open_binder-480.webp" srcset="assets/responsive/photo_open_binder-240.webp 240w, assets/responsive/photo_open_binder-480.webp 480w, assets/responsive/photo_open_binder-720.webp 720w" sizes="(min-width: 1120px) 227px, (min-width: 900px) calc(24vw - 41px), calc(50vw - 41px)" width="896" height="1200" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_open_binder.jpg" alt="Open white 3-ring binder with rainbow divider tabs showing Month 2 Week 1 and matching Number 4 worksheet" />
                 </picture>
+                <span class="sub-tile-tag">35 Weeks Mapped Out</span>
               </div>
             </div>
-            <p class="photo-cap">Actual printable worksheets &bull; Tap any worksheet to zoom in</p>
+            <p class="photo-cap">Real printed worksheets in action &bull; Tap any sheet to zoom in</p>
           </div>
         </div>
       </div>
@@ -2205,6 +2453,44 @@
           <div class="proof-txt">
             <strong>30-Day Guarantee</strong>
             <span>Full refund, zero risk</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 2B: 22-SECOND REAL MOM WALKTHROUGH VIDEO SPOTLIGHT (#video-tour)
+  ========================================================================= -->
+  <section class="video-tour-sec" id="video-tour" aria-label="22-second inside walkthrough video">
+    <div class="container">
+      <div class="video-tour-card">
+        <div class="tour-phone-col">
+          <div class="tour-phone" id="tourPhone" aria-label="22-second captioned Lesson Drawer walkthrough video">
+            <video id="tourVideo" muted loop playsinline preload="none" poster="assets/video/tour_poster.webp" width="540" height="960">
+              <source src="assets/video/lesson_drawer_tour_22s.mp4" type="video/mp4" />
+            </video>
+            <span class="tour-top-pill"><span class="tour-live-dot" aria-hidden="true"></span>22s Real Peek Inside</span>
+            <button type="button" class="tour-play-btn" id="tourPlayBtn" aria-label="Play or pause walkthrough video">&#10074;&#10074;</button>
+            <button type="button" class="tour-sound-btn" id="tourSoundBtn" aria-label="Toggle video sound">&#128266; Tap for Sound</button>
+            <div class="tour-progress-track" aria-hidden="true"><div class="tour-progress-fill" id="tourProgress"></div></div>
+          </div>
+          <p class="tour-caption-note">Captions included &bull; Tap video to pause or tap <strong>Sound</strong> for full narration</p>
+        </div>
+
+        <div class="tour-copy-col">
+          <span class="tour-kicker">See It in Real Life &bull; Zero Fluff</span>
+          <h2>Why 500+ Busy Moms Choose This Over $9 Etsy Packs &amp; $15/mo Apps</h2>
+          <p class="tour-lead">No Sunday-night Pinterest hunting. No iPad guilt. Just glance at the 1-page weekly chart, print 1 sheet over coffee, and enjoy 15 calm minutes while your 4- or 5-year-old builds real Kindergarten skills.</p>
+          <ul class="tour-points">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in exact order (Weeks 1&ndash;35):</strong> Never guess what to teach next &mdash; moves gently from Letters A&ndash;D up to real CVC reading words.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; math (not random Canva filler):</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>), ten frames, 68 sight words &amp; scissor control.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Just 2.3&cent; per page ($1.05/week &mdash; paid once):</strong> One $37 payment replaces $250 boxed sets &amp; monthly learning subscriptions forever.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unlimited household reprints + 30-Day Guarantee:</strong> Print favorites again for extra practice or younger siblings &mdash; full refund in 1 email if not a fit.</span></li>
+          </ul>
+          <div class="cta-block">
+            <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
+            <p class="trust-sub" style="margin-top:8px;">Just $1.05/week &bull; One-time $37 (never billed again) &bull; Instant Google Drive Download</p>
           </div>
         </div>
       </div>
@@ -2711,20 +2997,20 @@
         <h3 style="text-align:center; font-size:clamp(20px,2.5vw,26px); margin-bottom:4px; color:var(--navy-deep);">How Lesson Drawer Compares</h3>
         <div class="cmp-grid" style="margin-top:16px;">
           <div class="cmp-card">
-            <h3>Boxed Curriculums</h3>
-            <div class="cmp-cost">$200 &ndash; $300 / child</div>
-            <p>Single-use physical books &mdash; buy another full set for extra practice or younger siblings.</p>
+            <h3>$9&ndash;$15 Etsy Packs</h3>
+            <div class="cmp-cost">$60 &ndash; $120+ over a year</div>
+            <p>20&ndash;50 disjointed pages with no weekly roadmap &mdash; you keep buying new packs and guessing what comes next.</p>
           </div>
           <div class="cmp-card">
-            <h3>Monthly Apps / Clubs</h3>
-            <div class="cmp-cost">$15 &ndash; $35 / month</div>
-            <p>Recurring charges that add up all year &mdash; access disappears the moment you cancel.</p>
+            <h3>Boxed Kits &amp; Apps</h3>
+            <div class="cmp-cost">$200+ box or $15&ndash;$35/mo</div>
+            <p>Single-use workbooks you rebuy for younger siblings, or recurring apps that lock you out when you cancel.</p>
           </div>
           <div class="cmp-card win">
-            <span class="cmp-win-tag">Best Value &bull; 60% Off</span>
+            <span class="cmp-win-tag">Best Value &bull; 2.3&cent;/Page</span>
             <h3>Lesson Drawer</h3>
-            <div class="cmp-cost">$<span class="js-price">37</span> Once &bull; Keep Forever</div>
-            <p>Pay once, download all <strong>1,567 pages (15 PDFs)</strong> &amp; reprint forever for your whole household.</p>
+            <div class="cmp-cost">$<span class="js-price">37</span> Once &bull; Just $1.05/Week</div>
+            <p>Pay once, download all <strong>1,567 mapped pages (15 PDFs)</strong> &amp; reprint forever for your whole household.</p>
           </div>
         </div>
       </div>
@@ -2825,6 +3111,13 @@
       </details>
 
       <details class="faq-item">
+        <summary>How is this different from $9&ndash;$15 Etsy printable packs?</summary>
+        <div class="faq-body">
+          Most Etsy printable packs include 20&ndash;50 scattered worksheets with no order or teaching plan, leaving you hunting for what comes next every week. <strong>Lesson Drawer maps all 35 weeks in real Kindergarten-readiness sequence</strong> (teaching both vowel sounds, 68 sight words, ten frames, CVC reading &amp; scissor control) across <strong>1,567 ink-saving pages</strong> &mdash; working out to just <strong>2.3&cent; per page ($1.05/week)</strong> with 3 skill-sorted extra practice books and unlimited household reprints.
+        </div>
+      </details>
+
+      <details class="faq-item">
         <summary>Can I start mid-year, or do I have to wait until September?</summary>
         <div class="faq-body">
           <strong>Start any day of the year!</strong> You don&rsquo;t need to wait for September. Most families simply start on Month 1, Week 1 the day they download, or use the current month&rsquo;s workbook alongside the 3 skill-sorted books (Alphabet A&ndash;Z, Numbers 0&ndash;20 &amp; Sight Words) to match their child&rsquo;s exact level.
@@ -2904,7 +3197,7 @@
   <aside class="mobile-sticky" id="mobileSticky" aria-label="Quick checkout">
     <div class="sticky-meta">
       $<span class="js-price">37</span> <s style="color:#8B909B;font-weight:600;font-size:13px;">$97</s>
-      <small><span class="sticky-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 500+ Families &bull; 60% Off</small>
+      <small><span class="sticky-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 500+ Moms &bull; $1.05/wk (Once)</small>
     </div>
     <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
   </aside>
@@ -3021,7 +3314,7 @@
       link.addEventListener('touchstart', warmCheckoutSockets, { passive: true });
       link.addEventListener('focus', warmCheckoutSockets, { passive: true });
 
-      // Instant visual feedback + non-blocking AddToCart pixel + double-tap guard
+      // Instant visual feedback + reliable AddToCart pixel/CAPI flush (160ms grace prevents ERR_ABORTED) + double-tap guard
       link.addEventListener('click', e => {
         // Track AddToCart even when buyer opens checkout in a new tab (Cmd/Ctrl/Shift click)
         if (!addToCartTracked && typeof window.fbq === 'function') {
@@ -3041,8 +3334,8 @@
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
           return;
         }
+        e.preventDefault();
         if (navigatingToCheckout) {
-          e.preventDefault();
           return;
         }
         navigatingToCheckout = true;
@@ -3051,6 +3344,9 @@
           ? '<span class="cta-spinner" aria-hidden="true"></span><span>Opening...</span>'
           : '<span class="cta-spinner" aria-hidden="true"></span><span>OPENING SECURE CHECKOUT...</span>';
 
+        const dest = link.href;
+        window.setTimeout(() => { window.location.href = dest; }, 160);
+
         // Safety fallback in case navigation is cancelled or stalls
         checkoutResetTimer = window.setTimeout(resetCheckoutButtons, 10000);
       });
@@ -3058,6 +3354,109 @@
 
     // Reset button state cleanly if buyer returns via browser Back button (BFCache)
     window.addEventListener('pageshow', resetCheckoutButtons);
+
+    // 22-Second Captioned Tour Video Controller + Hero Jump-to-Tour w/ Sound
+    (function () {
+      const video = document.getElementById('tourVideo');
+      const phone = document.getElementById('tourPhone');
+      const soundBtn = document.getElementById('tourSoundBtn');
+      const playBtn = document.getElementById('tourPlayBtn');
+      const prog = document.getElementById('tourProgress');
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Pause hero preview videos cleanly if user prefers reduced motion
+      if (reducedMotion) {
+        document.querySelectorAll('.js-hero-vid').forEach(v => { try { v.pause(); v.removeAttribute('autoplay'); } catch (_) {} });
+      }
+
+      if (!video) return;
+      let userHasUnmutedOnce = false;
+      let userPausedManually = false;
+
+      const syncButtons = () => {
+        if (soundBtn) {
+          const isMuted = video.muted;
+          soundBtn.classList.toggle('is-unmuted', !isMuted);
+          soundBtn.innerHTML = isMuted ? '&#128266; Tap for Sound' : '&#128263; Mute';
+        }
+        if (playBtn) {
+          playBtn.innerHTML = video.paused ? '&#9654;' : '&#10074;&#10074;';
+          playBtn.setAttribute('aria-label', video.paused ? 'Play walkthrough video' : 'Pause walkthrough video');
+        }
+      };
+
+      const startWithSound = () => {
+        userPausedManually = false;
+        video.muted = false;
+        if (!userHasUnmutedOnce) {
+          userHasUnmutedOnce = true;
+          try { video.currentTime = 0; } catch (_) {}
+        }
+        const p = video.play();
+        if (p && p.catch) p.catch(() => { video.muted = true; video.play().catch(() => {}); syncButtons(); });
+        syncButtons();
+      };
+
+      if (soundBtn) {
+        soundBtn.addEventListener('click', e => {
+          e.stopPropagation();
+          if (video.muted) {
+            startWithSound();
+          } else {
+            video.muted = true;
+            syncButtons();
+          }
+        });
+      }
+
+      const togglePlay = e => {
+        if (e) e.stopPropagation();
+        if (video.paused) {
+          userPausedManually = false;
+          video.play().catch(() => {});
+        } else {
+          userPausedManually = true;
+          video.pause();
+        }
+        syncButtons();
+      };
+
+      if (playBtn) playBtn.addEventListener('click', togglePlay);
+      if (phone) phone.addEventListener('click', togglePlay);
+
+      video.addEventListener('play', syncButtons);
+      video.addEventListener('pause', syncButtons);
+      video.addEventListener('timeupdate', () => {
+        if (prog && video.duration) {
+          prog.style.width = Math.min(100, (video.currentTime / video.duration) * 100) + '%';
+        }
+      });
+
+      // Smoothly autoplay muted when scrolled into view, pause when off-screen
+      if ('IntersectionObserver' in window && !reducedMotion) {
+        const vidObs = new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting && !userPausedManually) {
+            video.play().catch(() => {});
+          } else if (!entry.isIntersecting && !video.paused) {
+            video.pause();
+          }
+          syncButtons();
+        }, { threshold: 0.35 });
+        vidObs.observe(video);
+      }
+
+      // Clicking hero "Watch 22s Tour" scrolls cleanly to #video-tour and enables sound
+      document.querySelectorAll('.js-jump-tour').forEach(el => {
+        el.addEventListener('click', e => {
+          const target = document.getElementById('video-tour');
+          if (!target) return;
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          window.setTimeout(startWithSound, 260);
+        });
+      });
+      syncButtons();
+    })();
 
     // Swipeable Month 1 Week 1 Sample Carousel
     (function () {
