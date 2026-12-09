@@ -468,6 +468,9 @@
       box-shadow: 0 2px 6px rgba(33, 73, 105, 0.07);
       transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
     }
+    .sample-dl { margin-top: 10px; color: var(--coral-deep, #B5432F); border-color: rgba(196, 80, 67, 0.55); background: #FFFBF7; }
+    .sample-dl svg { flex-shrink: 0; }
+    .sample-note { margin: 7px auto 0; max-width: 360px; font-size: 12.6px; line-height: 1.4; font-weight: 700; color: var(--ink-muted); text-align: center; }
     .peek-jump:hover {
       color: var(--coral);
       border-color: var(--coral);
@@ -2241,6 +2244,25 @@
       .faq-band { padding: 36px 0 30px; }
       .btn-cta { font-size: 13.4px; padding: 14px 10px; min-height: 46px; letter-spacing: 0.012em; }
     }
+
+    /* Mobile trim: drop repeated proof so shoppers reach the offer + guarantee faster */
+    @media (max-width: 560px) {
+      .story-row.rev .photo-mat { display: none; }
+      .covers-box { display: none; }
+      .tour-points li:nth-child(n+3) { display: none; }
+      .video-tour-card { padding: 16px 14px; gap: 14px; }
+      .tour-lead { margin-bottom: 8px; }
+      .skills-split .photo-mat img { max-height: 420px; object-fit: contain; }
+      .step-card { padding: 14px 16px; display: grid; grid-template-columns: 38px 1fr; column-gap: 12px; text-align: left; align-items: start; }
+      .step-card .step-circle { grid-row: 1 / span 2; margin: 0; width: 34px; height: 34px; font-size: 17px; }
+      .step-card h3 { font-size: 17px; margin-bottom: 3px; }
+      .step-card p { font-size: 14px; line-height: 1.4; }
+      .b-row { gap: 4px !important; padding: 12px 16px !important; }
+      .b-row .b-desc { font-size: 13.4px; line-height: 1.35; }
+      .b-right { flex-direction: row; gap: 8px; }
+      .cmp-card { padding: 14px 16px; }
+      .cmp-card p { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
@@ -2278,7 +2300,7 @@
           <!-- Mobile Above-the-Fold Real Motion Preview + Live Worksheet Flip-Through -->
           <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
             <div class="mob-tile is-video">
-              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live interactive preview of real Lesson Drawer worksheets: Alphabet Aa tracing, Week 1 plan highlighting, Sight Words dot markers, and Teen Numbers ten frames">
+              <video class="js-hero-vid" muted loop playsinline preload="none" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live interactive preview of real Lesson Drawer worksheets: Alphabet Aa tracing, Week 1 plan highlighting, Sight Words dot markers, and Teen Numbers ten frames">
                 <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
               </video>
               <a href="#video-tour" class="mob-pill watch-pill js-jump-tour">&#9654; Watch 25s Demo</a>
@@ -2314,7 +2336,11 @@
             <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
             <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% ($60 Off Today!)</span></p>
             <p class="trust-sub">Just $1.05/week (2.3&cent;/page) &bull; Paid once, never billed again &bull; <span style="white-space:nowrap;">30-Day Guarantee</span></p>
-            <a href="#video-tour" class="peek-jump js-jump-tour">&#9654; Watch 25s Real Page Demo &amp; Peek Week 1 &darr;</a>
+            <a href="assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" class="peek-jump sample-dl js-sample-dl" download="Lesson-Drawer-Free-Sample-3-Pages.pdf" data-sample-loc="hero">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download 3 Free Sample Pages (PDF)
+            </a>
+            <p class="sample-note">Try them first &mdash; no email needed. Never print all 1,567 pages at once: just print 1 black &amp; white sheet a day (or 1 week at a time).</p>
             <div class="pay-row" aria-label="Accepted payment methods: Apple Pay, Google Pay, Visa, Mastercard, American Express">
               <span class="pay-icon" title="Apple Pay" aria-label="Apple Pay">
                 <svg class="brand-mark apple-mark" viewBox="0 0 14 17" aria-hidden="true">
@@ -2360,7 +2386,7 @@
         <div class="hero-album-wrap" style="text-align:center;">
           <div class="hero-album">
             <div class="hero-album-main">
-              <video class="js-hero-vid" muted loop playsinline autoplay preload="metadata" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live page-by-page preview of real Lesson Drawer preschool worksheets: Alphabet Aa tracing, Week 1 highlighter plan, Sight Words dot markers, and Teen Numbers ten frames">
+              <video class="js-hero-vid" muted loop playsinline preload="none" poster="assets/video/hero_loop_poster.webp" width="520" height="416" aria-label="Live page-by-page preview of real Lesson Drawer preschool worksheets: Alphabet Aa tracing, Week 1 highlighter plan, Sight Words dot markers, and Teen Numbers ten frames">
                 <source src="assets/video/hero_preview_loop.mp4" type="video/mp4" />
               </video>
               <a href="#video-tour" class="hero-vid-badge js-jump-tour">&#9654; Watch 25s Page Demo w/ Sound</a>
@@ -2440,7 +2466,7 @@
       <div class="video-tour-card">
         <div class="tour-phone-col">
           <div class="tour-phone" id="tourPhone" aria-label="25-second captioned Lesson Drawer real page demonstration video">
-            <video id="tourVideo" muted loop playsinline preload="metadata" poster="assets/video/tour_poster.webp" width="720" height="1280">
+            <video id="tourVideo" muted loop playsinline preload="none" poster="assets/video/tour_poster.webp" width="720" height="1280">
               <source src="assets/video/lesson_drawer_demo_25s.mp4" type="video/mp4" />
             </video>
           </div>
@@ -2569,6 +2595,10 @@
         <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>UNLOCK ALL 35 WEEKS &mdash; JUST $<span class="js-price">37</span> &rarr;</span></a>
         <p class="price-line">Regularly <s>$97</s> <span class="sale">Save 60% Today!</span></p>
         <p class="trust-sub">All 1,567 Printable Pages (15 PDFs) &bull; Instant Google Drive Download</p>
+        <a href="assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" class="peek-jump sample-dl js-sample-dl" download="Lesson-Drawer-Free-Sample-3-Pages.pdf" data-sample-loc="peek">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Want to test print quality? Download 3 free pages
+        </a>
       </div>
     </div>
   </section>
@@ -2588,7 +2618,7 @@
               <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
               <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
           </span>
-          Trusted by More Than 500+ Families
+          Trusted by 500+ Families
         </div>
         <h2>What Parents Are Saying About Lesson Drawer</h2>
         <p class="reviews-sub">Real families using our 15-minute daily printables to make preschool prep calm, screen-free, and fun.</p>
@@ -2607,9 +2637,8 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">Finally a curriculum I actually stick with!</p>
-              <p>&ldquo;I used to spend Sunday nights scrolling Pinterest trying to piece together worksheets, and half the time I gave up.</p>
-              <p>With Lesson Drawer, I just look at the 1-page weekly plan, print 2 sheets over coffee, and hand my 4-year-old crayons. No glue explosions, no weird craft supplies—just 15 calm minutes while I make breakfast.&rdquo;</p>
+              <p class="q-lead">A plan I actually stick with</p>
+              <p>&ldquo;I used to spend Sunday nights piecing worksheets together from Pinterest. Now I check the 1-page weekly plan, print a sheet or two, and hand my 4-year-old crayons. No glue, no craft supplies &mdash; about 15 calm minutes while I make breakfast.&rdquo;</p>
             </div>
           </div>
           <div class="review-author">
@@ -2630,9 +2659,8 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">So organized and doesn&rsquo;t kill my printer ink!</p>
-              <p>&ldquo;I hesitated because I&rsquo;ve bought giant digital bundles before that were just a chaotic folder of random PDFs.</p>
-              <p>Having everything sorted into 9 monthly books plus the skill-sorted folders made it effortless. I printed Month 1 in black and white on regular paper, popped it in a 3-ring binder, and my son was begging to do &lsquo;school&rsquo; the same afternoon.&rdquo;</p>
+              <p class="q-lead">Organized, and easy on printer ink</p>
+              <p>&ldquo;I&rsquo;ve bought digital bundles before that were just a messy folder of random PDFs. This one is sorted into monthly books plus skill books. I printed Month 1 in black and white, put it in a 3-ring binder, and my son asked to do &lsquo;school&rsquo; that afternoon.&rdquo;</p>
             </div>
           </div>
           <div class="review-author">
@@ -2653,9 +2681,8 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">Better than the $250 boxed set we bought last year.</p>
-              <p>&ldquo;We spent over $200 on a big physical curriculum box and my daughter got bored by week three.</p>
-              <p>Not only was Lesson Drawer a fraction of the cost, I can reprint any number or letter sheet she struggles with—and I&rsquo;ll be able to reuse the exact same files for her younger brother next year without paying a dime. Don&rsquo;t hesitate!&rdquo;</p>
+              <p class="q-lead">Cheaper than the boxed set we bought</p>
+              <p>&ldquo;We spent over $200 on a boxed curriculum and my daughter lost interest by week three. Here I can reprint any letter or number she&rsquo;s stuck on, and reuse the same files for her younger brother.&rdquo;</p>
             </div>
           </div>
           <div class="review-author">
@@ -2676,9 +2703,8 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">My 4-year-old asks to do &lsquo;worksheets&rsquo; instead of asking for the iPad!</p>
-              <p>&ldquo;The variety keeps her hooked—one day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten-frame counting.</p>
-              <p>We&rsquo;re only in Month 3 and she already recognizes all her letter sounds and sight words without any tears or frustration. Love it!&rdquo;</p>
+              <p class="q-lead">She asks for worksheets instead of the iPad</p>
+              <p>&ldquo;One day it&rsquo;s dot-marker letters, the next it&rsquo;s Monster Haircut scissor practice or ten frames. We&rsquo;re in Month 3 and she&rsquo;s learning her letter sounds and sight words without tears.&rdquo;</p>
             </div>
           </div>
           <div class="review-author">
@@ -2699,9 +2725,8 @@
               </div>
             </div>
             <div class="review-quote">
-              <p class="q-lead">The skill-sorted books alone are worth the $37.</p>
-              <p>&ldquo;My son breezed through shapes and colors, so we skipped ahead, while using the extra Alphabet and Numbers books to practice writing the number 8 and letter B a few extra times.</p>
-              <p>Being able to pull the exact skill he needs in 10 seconds makes it feel customized to him. Everything I could hope for!&rdquo;</p>
+              <p class="q-lead">The skill-sorted books are the part I use most</p>
+              <p>&ldquo;My son moved quickly through shapes and colors, so we skipped ahead and used the extra Alphabet and Numbers books to practice writing 8 and the letter B. Finding the exact page in seconds helps.&rdquo;</p>
             </div>
           </div>
           <div class="review-author">
@@ -2888,7 +2913,7 @@
 
       <div class="guide-strip">
         <div class="photo-mat" style="margin:0;">
-          <img src="assets/responsive/flatlay_skill_guide_plans-800.webp" srcset="assets/responsive/flatlay_skill_guide_plans-480.webp 480w, assets/responsive/flatlay_skill_guide_plans-800.webp 800w, assets/responsive/flatlay_skill_guide_plans-1200.webp 1200w" sizes="(min-width: 1120px) 420px, (min-width: 820px) 38vw, calc(100vw - 72px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_skill_guide_plans.jpg" alt="Mother's hands opening a white 3-ring binder to the Lesson Drawer Included Skills guide and Month 1 Week 1 weekly plan at a sunlit oak kitchen table" />
+          <img src="assets/responsive/flatlay_skill_guide_plans-800.webp" srcset="assets/responsive/flatlay_skill_guide_plans-480.webp 480w, assets/responsive/flatlay_skill_guide_plans-800.webp 800w, assets/responsive/flatlay_skill_guide_plans-1200.webp 1200w" sizes="(min-width: 1120px) 420px, (min-width: 820px) 38vw, calc(100vw - 72px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_skill_guide_plans.jpg" alt="Real pages from the September workbook: the Included Skills &quot;Why are we learning this?&quot; parent guide beside the Month 1 Week 1 weekly plan" />
         </div>
         <div>
           <h3>No Teaching Degree Needed &mdash; Move at Your Child&rsquo;s Pace</h3>
@@ -2904,7 +2929,7 @@
   <section class="bundle-sec" id="offer">
     <div class="container-narrow">
       <h2>Everything Included in Your $<span class="js-price">37</span> Bundle</h2>
-      <p style="text-align:center; color:var(--ink-muted); font-weight:700; margin:0 auto;">Exact verified page counts &amp; itemized value across all 15 printable PDFs (zero add-ons needed):</p>
+      <p style="text-align:center; color:var(--ink-muted); font-weight:700; margin:0 auto;">Exact page counts &amp; itemized value across all 15 printable PDFs &mdash; a complete standalone Pre-K curriculum:</p>
 
       <div class="photo-mat" style="margin-top:22px;">
         <img src="assets/responsive/flatlay_bonus_books-1040.webp" srcset="assets/responsive/flatlay_bonus_books-560.webp 560w, assets/responsive/flatlay_bonus_books-1040.webp 1040w, assets/responsive/flatlay_bonus_books-1480.webp 1480w" sizes="(min-width: 1120px) 800px, calc(100vw - 56px)" width="1520" height="960" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/flatlay_bonus_books.jpg" alt="Four thick printed stacks showing the Summer Review Packet (141p) and 3 skill-sorted Alphabet (182p), Numbers (167p), and Sight Words (77p) practice books on sunlit linen" />
@@ -3060,12 +3085,14 @@
           <img src="assets/responsive/photo_founder_binders-800.webp" srcset="assets/responsive/photo_founder_binders-480.webp 480w, assets/responsive/photo_founder_binders-800.webp 800w, assets/responsive/photo_founder_binders-1200.webp 1200w" sizes="(min-width: 1120px) 380px, (min-width: 820px) 36vw, calc(100vw - 72px)" width="1200" height="893" loading="lazy" decoding="async" fetchpriority="low" class="zoomable" data-full-image="assets/photo_founder_binders.jpg" alt="Sunlit oak kitchen counter with a white 3-ring September Preschool Workbook binder with rainbow divider tabs beside a compact white home printer and morning coffee" />
         </div>
         <div>
-          <h2 style="font-size:clamp(21px,2.5vw,26px); margin-bottom:8px;">Why We Put All 1,567 Pages Into One Simple Bundle</h2>
-          <p style="margin:0 0 10px; font-size:15.5px;">Preparing a preschooler for Kindergarten shouldn&rsquo;t require a $250 box, a monthly subscription, or Sunday nights searching for random activities.</p>
-          <p style="margin:0; font-size:15.5px;">We built Lesson Drawer so your time goes toward actually sitting with your child &mdash; clear weekly plans, progressive skills from A&ndash;Z to CVC reading, and unlimited household reprints.</p>
-          <div class="note-sign">&mdash; The Lesson Drawer Team</div>
+          <h2 style="font-size:clamp(21px,2.5vw,26px); margin-bottom:8px;">Why All 1,567 Pages Live in One Simple Bundle</h2>
+          <p style="margin:0 0 10px; font-size:15.5px;">Preschool at home shouldn&rsquo;t take a $250 box, a monthly subscription, or a Sunday night of hunting for printables. I put the whole year in one place: a one-page plan for each week, and the sheets that go with it.</p>
+          <p style="margin:0 0 10px; font-size:15.5px;">You don&rsquo;t need to print everything. Print one sheet, sit down with your child, and see if it fits. If it doesn&rsquo;t, email me and I&rsquo;ll refund you within 30 days.</p>
+          <div class="note-sign">&mdash; The person behind Lesson Drawer</div>
+          <p style="margin:6px 0 0; font-size:14px;">Questions? <a href="mailto:support@lessondrawer.shop" style="color:var(--navy); font-weight:800;">support@lessondrawer.shop</a> &mdash; I read every message.</p>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
@@ -3076,7 +3103,7 @@
     <div class="container-narrow">
       <h2 class="faq-h">FAQs</h2>
 
-      <details class="faq-item" open>
+      <details class="faq-item">
         <summary>What ages is this curriculum designed for?</summary>
         <div class="faq-body">
           Lesson Drawer is designed specifically for <strong>ages 4&ndash;5 (Pre-K / Kindergarten readiness)</strong>. It begins gently with Letters A&ndash;D, Numbers 0&ndash;3, shapes, tracing, and scissor practice, then progresses steadily toward Numbers 0&ndash;20, ten frames, early addition/subtraction, 68 sight words, and CVC reading words. It is also easily adaptable for advanced 3-year-olds or rising Kindergarteners wanting extra review.
@@ -3142,7 +3169,7 @@
               <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
               <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
           </span>
-          Trusted by More Than 500+ Families
+          Trusted by 500+ Families
         </div>
         <h3>Ready for 15 Calm Minutes of Pre-K at Home?</h3>
         <p class="closer-sub">Download all 15 organized PDFs (1,567 pages), open Week 1, and start printing in 2 minutes &mdash; zero prep and zero subscriptions.</p>
@@ -3337,10 +3364,29 @@
       const prog = document.getElementById('tourProgress');
       const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      // Pause hero preview videos cleanly if user prefers reduced motion
-      if (reducedMotion) {
-        document.querySelectorAll('.js-hero-vid').forEach(v => { try { v.pause(); v.removeAttribute('autoplay'); } catch (_) {} });
-      }
+      // Hero loop: only the video that is actually visible for this viewport downloads/plays
+      // (mobile + desktop tiles both exist in the DOM; the hidden one never fetches its MP4).
+      const heroVids = Array.from(document.querySelectorAll('.js-hero-vid'));
+      const syncHeroVids = () => {
+        heroVids.forEach(v => {
+          const visible = v.offsetParent !== null;
+          if (visible && !reducedMotion) {
+            if (v.paused) { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }
+          } else if (!v.paused) {
+            try { v.pause(); } catch (_) {}
+          }
+        });
+      };
+      syncHeroVids();
+      let heroRaf = 0;
+      window.addEventListener('resize', () => { cancelAnimationFrame(heroRaf); heroRaf = requestAnimationFrame(syncHeroVids); });
+
+      // Free sample PDF: log the download as a custom Pixel event (no popup, no email wall)
+      document.querySelectorAll('.js-sample-dl').forEach(a => {
+        a.addEventListener('click', () => {
+          try { if (window.fbq) fbq('trackCustom', 'FreeSampleDownload', { location: a.dataset.sampleLoc || 'page' }); } catch (_) {}
+        });
+      });
 
       if (!video) return;
       let userHasUnmutedOnce = false;
