@@ -2510,6 +2510,10 @@
       .fit-tab { font-size: 12.8px; padding: 7px 9px; flex: 1 1 100px; }
       .drive-native-row { padding: 9px 12px; font-size: 13.2px; }
     }
+    /* WCAG 2.1 AA Touch Targets (44px min) & Zero 360px Android Truncation */
+    .sample-dl { min-height: 44px !important; padding: 10px 18px !important; }
+    .tab-btn { min-height: 44px !important; display: inline-flex; align-items: center; justify-content: center; }
+    .drive-native-file span:last-child { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; line-height: 1.25; }
   </style>
 </head>
 <body>
@@ -2654,8 +2658,8 @@
 
         <div class="tour-copy-col">
           <span class="tour-kicker">See Real Pages Being Used</span>
-          <h2>Glance at the Plan. Print 1 Sheet. Drink Your Coffee Hot.</h2>
-          <p class="tour-lead">No Sunday Pinterest hunting, no glue or craft supplies, and zero guilt if you skip a day or repeat a favorite letter.</p>
+          <h2>No Stress, No Prep &mdash; Just Watch Them Light Up in 15 Calm Minutes</h2>
+          <p class="tour-lead">No teaching degree needed, no Sunday Pinterest hunting, and no glue or craft supplies. Glance at the 1-page plan, print 1 sheet, and enjoy watching your child or grandchild build real Kindergarten confidence &mdash; skip or repeat any page guilt-free.</p>
           <ul class="tour-points">
             <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in exact order (Weeks 1&ndash;35):</strong> Moves gently from Letters A&ndash;D &amp; Numbers 0&ndash;3 up to ten frames, 68 sight words &amp; CVC reading words.</span></li>
             <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; hands-on variety:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>), dot-marker sheets, Monster Haircut scissors &amp; cut-and-paste patterns.</span></li>
@@ -3577,5 +3581,6 @@
       });
     });
   </script>
+  <script src="/assets/a11y-tools.js" defer></script>
 </body>
 </html>
