@@ -2650,155 +2650,224 @@
     }
 
     /* =========================================================================
-       44-55+ CONVERSION TYPOGRAPHY SYSTEM
-       Body: 18-20px (floor 16px) | CTAs: 16-18px bold | H2/H3: 24-32px (floor 20px)
-       Fine print: 14px (floor 12px) | Line-height: >=1.5x | Ink: #1A1A1A/#222222
+       44-55+ CONVERSION TYPOGRAPHY & GENEROUS MOBILE SPACING SYSTEM
+       Body: 19px mobile / 19-20px desktop (1.6x line-height)
+       CTAs: 18px bold | H2: 26-34px | H3/FAQs: 21-26px | Fine print: 14.5-15px
+       Generous whitespace everywhere — zero compacted cards or walls of text!
     ========================================================================= */
     body {
-      font-size: 18px;
-      line-height: 1.55;
+      font-size: 19px;
+      line-height: 1.6;
       font-weight: 500;
       color: #222222;
     }
     @media (min-width: 768px) {
-      body { font-size: 19px; line-height: 1.55; }
+      body { font-size: 19.5px; line-height: 1.6; }
     }
     h1, h2, h3, h4 { color: #1A1A1A; }
     input, select, textarea, label { font-size: 17px !important; line-height: 1.5; }
 
-    /* Top ribbon & pills (14px floor) */
-    .top-ribbon { font-size: 14px !important; line-height: 1.45; }
-    .hero-start-pill { font-size: 14px !important; line-height: 1.4; padding: 6px 14px; color: #1B3B18; }
-
-    /* Hero hierarchy */
-    .hero h1 { font-size: clamp(27px, 3.6vw, 40px) !important; line-height: 1.18 !important; color: #1A1A1A; }
-    .hero-sub {
-      font-size: 18px !important;
-      line-height: 1.52 !important;
-      font-weight: 500;
-      color: #222222 !important;
-      max-width: 56ch;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    @media (min-width: 768px) {
-      .hero-sub { font-size: 19.5px !important; }
+    /* Top ribbon & pills (14.5-15px floor, roomy padding) */
+    .top-ribbon { font-size: 14.5px !important; line-height: 1.45; padding: 11px 16px !important; }
+    .hero-start-pill {
+      font-size: 15px !important;
+      line-height: 1.45 !important;
+      padding: 8px 16px !important;
+      margin-bottom: 14px !important;
+      color: #1B3B18;
     }
 
-    /* Buttons & CTAs: 16-18px bold, easy-to-tap */
-    .btn-cta {
-      font-size: 16.5px !important;
-      font-weight: 700 !important;
-      line-height: 1.3 !important;
-      padding: 16px 20px !important;
-      min-height: 54px;
-    }
-    @media (min-width: 768px) {
-      .btn-cta { font-size: 18px !important; padding: 17px 26px !important; }
-    }
-    .peek-jump, .sample-dl {
-      font-size: 16px !important;
-      font-weight: 800 !important;
-      line-height: 1.35 !important;
-      padding: 12px 18px !important;
-      min-height: 48px !important;
-    }
-    .sticky-cta { font-size: 16px !important; font-weight: 700 !important; padding: 12px 15px !important; min-height: 46px; flex-shrink: 0; }
-    .sticky-meta { font-size: 16px !important; color: #1A1A1A; min-width: 0; flex: 1; }
-    .sticky-meta small { font-size: 12.5px !important; color: #333333; line-height: 1.28; white-space: normal; }
-    .fit-tab, .tab-btn, .tour-play-btn, .tour-sound-btn {
-      font-size: 16px !important;
-      font-weight: 700 !important;
-      line-height: 1.3 !important;
-      min-height: 46px !important;
-      padding: 10px 14px !important;
-    }
-
-    /* Honest price line, disclaimers & fine print (14px recommended floor, sharp ink) */
-    .honest-price-line { font-size: 16px !important; line-height: 1.45 !important; color: #1A1A1A !important; }
-    .sample-note { font-size: 15px !important; line-height: 1.5 !important; color: #222222 !important; max-width: 52ch; }
-    .hero .pay-lock, .pay-lock { font-size: 14px !important; line-height: 1.45 !important; color: #222222 !important; }
-    .trust-sub, .digital-disclaimer, .photo-cap, .tour-caption-note, .wk1-swipe-hint, .zoom-cue {
-      font-size: 14px !important;
-      line-height: 1.5 !important;
-      color: #333333 !important;
-    }
-    .mob-pill { font-size: 12.5px !important; padding: 4px 10px; }
-    .sub-tile-tag { font-size: 13px !important; padding: 4px 10px; }
-    .hero-vid-badge { font-size: 14px !important; padding: 7px 14px; }
-
-    /* Proof strip (legible on mobile + desktop) */
-    .proof-txt strong { font-size: 15.5px !important; line-height: 1.25; }
-    .proof-txt span { font-size: 14px !important; line-height: 1.35; color: #F5FAF4 !important; }
-    @media (max-width: 420px) {
-      .proof-grid { gap: 8px !important; }
-      .proof-item { padding: 9px 9px !important; gap: 7px !important; }
-      .proof-txt strong { font-size: 14.5px !important; }
-      .proof-txt span { font-size: 14px !important; }
-    }
-
-    /* Section headings H2 / H3 (24-32px recommended, 20px floor) */
-    section h2, .peek-lead, .faq-band h2.faq-h {
-      font-size: clamp(24px, 3.2vw, 34px) !important;
-      line-height: 1.22 !important;
-    }
-    section h3, .wk1-carousel-head h3, .tab-showcase h3, .step-card h3, .cmp-card h3, .prog-card h3, .guide-strip h3, .post-faq-closer h3 {
-      font-size: clamp(20px, 2.2vw, 25px) !important;
-      line-height: 1.26 !important;
+    /* Hero hierarchy — big, open, effortless to scan on mobile & desktop */
+    .hero { padding: 24px 0 34px !important; }
+    @media (min-width: 900px) { .hero { padding: 52px 0 60px !important; } }
+    .hero h1 {
+      font-size: clamp(29px, 3.8vw, 42px) !important;
+      line-height: 1.2 !important;
+      margin-bottom: 16px !important;
       color: #1A1A1A;
     }
-    .navy-panel h3.np-title { font-size: clamp(24px, 3vw, 32px) !important; color: #FFFFFF !important; }
-    .fit-check-card h4 { font-size: 20px !important; line-height: 1.3 !important; color: #1A1A1A; }
-    .b-title { font-size: 18px !important; line-height: 1.35 !important; color: #1A1A1A !important; }
-    .ce-title { font-size: 18px !important; line-height: 1.35 !important; color: #1A1A1A !important; }
-    .wk1-meta strong { font-size: 18px !important; line-height: 1.35 !important; color: #1A1A1A !important; }
+    .hero-mob-visual { margin: 16px auto 18px !important; padding: 10px !important; gap: 10px !important; }
+    .hero-mob-visual img, .hero-mob-visual video { height: 176px !important; }
+    .hero-sub {
+      font-size: 19px !important;
+      line-height: 1.55 !important;
+      font-weight: 700;
+      color: #1A1A1A !important;
+      max-width: 52ch;
+      margin: 0 auto 10px !important;
+    }
+    .hero-sub-2 {
+      font-size: 18.5px !important;
+      line-height: 1.58 !important;
+      font-weight: 500;
+      color: #222222 !important;
+      max-width: 52ch;
+      margin: 0 auto 20px !important;
+    }
+    @media (min-width: 768px) {
+      .hero-sub { font-size: 20px !important; }
+      .hero-sub-2 { font-size: 19.5px !important; }
+    }
 
-    /* Body copy & readable line length (18-19px, 1.55 line-height, 55-62ch max) */
+    /* Buttons & CTAs: bold 18px, generous padding & breathing room */
+    .cta-block { gap: 12px; }
+    .btn-cta {
+      font-size: 18px !important;
+      font-weight: 700 !important;
+      line-height: 1.32 !important;
+      padding: 18px 22px !important;
+      min-height: 58px;
+    }
+    @media (min-width: 768px) {
+      .btn-cta { font-size: 18.5px !important; padding: 18px 28px !important; }
+    }
+    .peek-jump, .sample-dl {
+      font-size: 17px !important;
+      font-weight: 800 !important;
+      line-height: 1.35 !important;
+      padding: 14px 20px !important;
+      margin-top: 14px !important;
+      min-height: 52px !important;
+    }
+    .sticky-cta { font-size: 16.5px !important; font-weight: 700 !important; padding: 13px 16px !important; min-height: 48px; flex-shrink: 0; }
+    .sticky-meta { font-size: 16.5px !important; color: #1A1A1A; min-width: 0; flex: 1; }
+    .sticky-meta small { font-size: 13px !important; color: #333333; line-height: 1.3; white-space: normal; }
+    .fit-tab, .tab-btn, .tour-play-btn, .tour-sound-btn {
+      font-size: 16.5px !important;
+      font-weight: 700 !important;
+      line-height: 1.32 !important;
+      min-height: 48px !important;
+      padding: 12px 16px !important;
+    }
+
+    /* Price reassurance, disclaimers & fine print (15px crisp charcoal, spacious gaps) */
+    .honest-price-line { font-size: 16.5px !important; line-height: 1.5 !important; margin-top: 14px !important; color: #1A1A1A !important; }
+    .hero .sample-note, .sample-note { font-size: 16px !important; line-height: 1.55 !important; margin-top: 14px !important; color: #222222 !important; max-width: 48ch; }
+    .hero .pay-lock, .pay-lock { font-size: 15px !important; line-height: 1.5 !important; margin-top: 12px !important; color: #222222 !important; }
+    .trust-sub, .digital-disclaimer, .photo-cap, .tour-caption-note, .wk1-swipe-hint, .zoom-cue {
+      font-size: 15px !important;
+      line-height: 1.55 !important;
+      margin-top: 12px !important;
+      color: #333333 !important;
+    }
+    .mob-pill { font-size: 13px !important; padding: 5px 11px; }
+    .sub-tile-tag { font-size: 13.5px !important; padding: 5px 11px; }
+    .hero-vid-badge { font-size: 14.5px !important; padding: 8px 15px; }
+
+    /* Proof strip: spacious full-width 1-col rows on phones so NOTHING cramps into narrow 3-line boxes! */
+    .proof-strip { padding: 24px 0 !important; }
+    .proof-txt strong { font-size: 17px !important; line-height: 1.3; }
+    .proof-txt span { font-size: 15.5px !important; line-height: 1.4; color: #F5FAF4 !important; }
+    @media (max-width: 580px) {
+      .proof-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
+      .proof-item { padding: 14px 16px !important; gap: 12px !important; }
+    }
+
+    /* Generous section breathing room on mobile (undoes old cramped 24px mobile trim!) */
+    @media (max-width: 767px) {
+      .video-tour-sec, .peek-sec, .compare-band, .skills-sec, .steps-band, .bundle-sec, .trust-close-sec, .faq-band {
+        padding-top: 44px !important;
+        padding-bottom: 46px !important;
+      }
+      .video-tour-card, .wk1-carousel-wrap, .fit-check-card, .tab-showcase, .guarantee-card, .post-faq-closer {
+        padding: 24px 18px !important;
+      }
+      .video-tour-card { gap: 24px !important; }
+      .cmp-grid, .steps-grid { gap: 18px !important; margin-top: 22px !important; }
+      .cmp-card { padding: 22px 18px !important; }
+      .step-card { padding: 20px 18px !important; column-gap: 14px !important; row-gap: 6px !important; }
+      .step-card .step-circle { width: 36px !important; height: 36px !important; font-size: 17px !important; }
+      .b-row { padding: 18px 18px !important; gap: 10px !important; }
+      .drive-native-row { padding: 14px 16px !important; gap: 12px !important; }
+      .note-box.has-founder { padding: 26px 20px !important; margin-top: 26px !important; gap: 22px !important; }
+      .star-list { margin-top: 18px !important; }
+      .star-list li { margin-bottom: 18px !important; gap: 12px !important; }
+      .tour-points { margin-top: 20px !important; gap: 18px !important; }
+      .tour-points li { gap: 12px !important; }
+      .checkout-expect-box { padding: 20px 18px !important; margin-top: 22px !important; }
+      .checkout-expect-list { gap: 14px !important; }
+      .faq-item { margin-bottom: 16px !important; }
+      .faq-body { padding: 4px 18px 22px !important; }
+      /* Left-align multi-line copy on mobile for effortless eye tracking (no centered walls!) */
+      .tour-copy-col, .guarantee-card { text-align: left !important; }
+      .guarantee-card .seal-badge { margin-left: 0 !important; }
+      .guarantee-card p { margin-left: 0 !important; margin-right: 0 !important; }
+    }
+
+    /* Section headings H2 / H3 (26-34px H2, 21-26px H3/FAQs) */
+    section h2, .peek-lead, .faq-band h2.faq-h {
+      font-size: clamp(26px, 3.4vw, 35px) !important;
+      line-height: 1.24 !important;
+      margin-bottom: 14px !important;
+    }
+    section h3, .wk1-carousel-head h3, .tab-showcase h3, .step-card h3, .cmp-card h3, .prog-card h3, .guide-strip h3, .post-faq-closer h3 {
+      font-size: clamp(21px, 2.3vw, 26px) !important;
+      line-height: 1.28 !important;
+      margin-bottom: 10px !important;
+      color: #1A1A1A;
+    }
+    .navy-panel h3.np-title { font-size: clamp(25px, 3vw, 32px) !important; color: #FFFFFF !important; }
+    .fit-check-card h4 { font-size: 21px !important; line-height: 1.32 !important; margin-bottom: 10px !important; color: #1A1A1A; }
+    .b-title { font-size: 19px !important; line-height: 1.35 !important; color: #1A1A1A !important; }
+    .ce-title { font-size: 19px !important; line-height: 1.35 !important; margin-bottom: 12px !important; color: #1A1A1A !important; }
+    .wk1-meta strong { font-size: 19px !important; line-height: 1.35 !important; margin-bottom: 6px; display: block; color: #1A1A1A !important; }
+
+    /* Body copy & airy paragraph rhythm (19px mobile / 19.5px desktop, 1.6x line-height, 16px gaps) */
     .tour-lead, .tour-points li, .cmp-sub, .cmp-card p, .star-list li,
     .step-card p, .guide-strip p, .guarantee-card p, .founder-copy-col p,
     .faq-body, .faq-body p, .closer-sub, .prog-card p,
     .skills-split > div > p, .steps-band > .container > p, .bundle-sec > .container-narrow > p,
     .tab-showcase > p {
-      font-size: 18px !important;
-      line-height: 1.55 !important;
+      font-size: 19px !important;
+      line-height: 1.6 !important;
       font-weight: 500;
       color: #222222 !important;
     }
     @media (min-width: 768px) {
       .tour-lead, .tour-points li, .star-list li, .guarantee-card p, .founder-copy-col p, .faq-body, .faq-body p, .closer-sub, .guide-strip p {
-        font-size: 19px !important;
-        line-height: 1.55 !important;
+        font-size: 19.5px !important;
+        line-height: 1.6 !important;
       }
     }
     .tour-lead, .guarantee-card p, .founder-copy-col p, .faq-body p, .closer-sub, .guide-strip p,
     .cmp-sub, .steps-band > .container > p, .bundle-sec > .container-narrow > p {
-      max-width: 60ch;
+      max-width: 58ch;
     }
-    .guarantee-card p, .closer-sub, .cmp-sub, .steps-band > .container > p, .bundle-sec > .container-narrow > p {
+    .tour-lead + .tour-lead, .guarantee-card p + p, .founder-copy-col p + p, .faq-body p + p, .fit-result p + p {
+      margin-top: 16px !important;
+    }
+    .founder-copy-col p { margin-bottom: 16px !important; }
+    .faq-body p { margin: 0 0 14px !important; }
+    .faq-body p:last-child, .fit-result p:last-child { margin-bottom: 0 !important; }
+    .fit-result p { margin: 0; }
+    .closer-sub, .cmp-sub, .steps-band > .container > p, .bundle-sec > .container-narrow > p {
       margin-left: auto;
       margin-right: auto;
+      margin-bottom: 16px !important;
     }
 
-    /* Compact structured body copy (16-18px floor, sharp ink, 1.5 line-height) */
+    /* Compact structured cards (17.5-18px floor, airy 1.55 line-height) */
+    .founder-mini { padding: 16px 16px !important; gap: 14px !important; margin-top: 22px !important; }
     .founder-mini p, .fit-check-sub, .fit-result, .wk1-meta span, .b-desc,
     .drive-native-row, .checkout-expect-list li, .founder-contact {
-      font-size: 16.5px !important;
-      line-height: 1.5 !important;
+      font-size: 17.5px !important;
+      line-height: 1.55 !important;
       font-weight: 500;
       color: #222222 !important;
     }
+    .fit-result { padding: 16px 18px !important; margin-top: 14px !important; }
     @media (min-width: 768px) {
       .founder-mini p, .fit-result, .wk1-meta span, .b-desc, .drive-native-row, .checkout-expect-list li, .founder-contact {
         font-size: 18px !important;
       }
     }
-    .cmp-cost { font-size: 17px !important; color: #333333 !important; }
-    .cmp-card.win .cmp-cost { color: var(--coral-deep) !important; font-size: 18px !important; }
-    .drive-native-head { font-size: 16.5px !important; }
+    .cmp-cost { font-size: 18px !important; margin: 8px 0 12px !important; color: #333333 !important; }
+    .cmp-card.win .cmp-cost { color: var(--coral-deep) !important; font-size: 19px !important; }
+    .drive-native-head { font-size: 17.5px !important; padding: 14px 18px !important; }
     .drive-native-pill, .drive-pg-pill, .b-count, .bundle-receipt-bar, .cmp-win-tag,
     .tour-sound-eyebrow, .tour-kicker, .wk1-kicker, .founder-kicker, .prog-tag, .navy-kicker {
-      font-size: 14px !important;
-      line-height: 1.35 !important;
+      font-size: 14.5px !important;
+      line-height: 1.4 !important;
       white-space: normal !important;
       max-width: 100%;
     }
@@ -2809,20 +2878,20 @@
     .founder-contact a, .guarantee-card a, .checkout-expect-list strong, .faq-body a {
       overflow-wrap: anywhere;
     }
-    .prog-pages { font-size: 14.5px !important; }
-    .founder-frame figcaption { font-size: 14.5px !important; color: #333333 !important; }
-    .note-sign { font-size: 21px !important; color: #1A1A1A !important; }
+    .prog-pages { font-size: 15px !important; }
+    .founder-frame figcaption { font-size: 15px !important; margin-top: 11px; color: #333333 !important; }
+    .note-sign { font-size: 22px !important; margin-top: 18px !important; color: #1A1A1A !important; }
 
-    /* FAQ summaries (20px floor) & Footer (14.5px sharp ink) */
+    /* FAQ summaries (21px, generous padding) & Footer (15px crisp ink) */
     .faq-item summary {
-      font-size: 20px !important;
-      line-height: 1.35 !important;
-      padding: 18px 18px !important;
+      font-size: 21px !important;
+      line-height: 1.38 !important;
+      padding: 20px 18px !important;
       color: #1A1A1A !important;
     }
     .site-footer, .footer-biz, .site-footer .footer-links a {
-      font-size: 14.5px !important;
-      line-height: 1.55 !important;
+      font-size: 15px !important;
+      line-height: 1.6 !important;
       color: #222222 !important;
     }
 
@@ -2866,7 +2935,8 @@
             </div>
           </div>
 
-          <p class="hero-sub"><strong>Open the 1-page weekly plan, print 1 ink-saving sheet, and go.</strong> Includes <span class="hl-warm">all 9 months, summer review, and 3 skill books</span> (1,567 pages) for moms, grandmas, and caregivers.</p>
+          <p class="hero-sub">Open the 1-page weekly plan, print 1 ink-saving sheet, and go.</p>
+          <p class="hero-sub-2">Includes <span class="hl-warm">all 9 months, summer review, and 3 skill books</span> (1,567 pages) for moms, grandmas, and caregivers.</p>
 
           <div class="cta-block">
             <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 35 WEEKS (15 PDFS) &bull; $<span class="js-price">37</span> ONCE &rarr;</span></a>
@@ -2977,15 +3047,17 @@
         <div class="tour-copy-col">
           <span class="tour-kicker">See Real Pages Being Used</span>
           <h2>No Stress, No Prep. Just Watch Them Light Up in 15 Calm Minutes.</h2>
-          <p class="tour-lead"><strong>No teaching degree needed.</strong> No Sunday Pinterest hunting, and no glue or craft store runs.</p>
-          <p class="tour-lead">Glance at the 1-page plan, print 1 sheet, and enjoy watching your child or grandchild build <span class="hl-warm">real Kindergarten confidence</span>. Skip or repeat any page guilt-free!</p>
+          <p class="tour-lead"><strong>No teaching degree needed.</strong> No Sunday Pinterest hunting, and no craft store runs.</p>
+          <p class="tour-lead">Just check the 1-page plan, print 1 sheet, and watch your child build <span class="hl-warm">real Kindergarten confidence</span>.</p>
+          <p class="tour-lead">Skip or repeat any page guilt-free!</p>
           <ul class="tour-points">
-            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in exact order (Weeks 1&ndash;35):</strong> Moves gently from Letters A&ndash;D and Numbers 0&ndash;3 up to ten frames, <strong>68 sight words</strong>, and early CVC reading words.</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; hands-on fun:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>), dot-marker pages, Monster Haircut scissors, and cut-and-paste patterns.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in order (Weeks 1&ndash;35):</strong> Moves from Letters A&ndash;D &amp; Numbers 0&ndash;3 to ten frames and CVC reading.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; 68 sight words:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>) plus Read-Color-Dot-Trace sheets.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Hands-on fun built in:</strong> Dot-marker pages, Monster Haircut scissors, and cut-and-paste patterns.</span></li>
           </ul>
           <div class="founder-mini">
             <img src="assets/img/founder_sarah_avatar.webp" alt="Sarah smiling with her preschooler" width="48" height="48" loading="lazy" />
-            <p><strong>Hey there, I&rsquo;m Sarah!</strong> I put these 35 weekly plans together so you always know what to print next. <a href="#meet-sarah">Read my note &darr;</a></p>
+            <p><strong>Hey there, I&rsquo;m Sarah!</strong> I made these 35 weekly plans for you. <a href="#meet-sarah">Read my note &darr;</a></p>
           </div>
         </div>
       </div>
@@ -3102,7 +3174,8 @@
             <button type="button" class="fit-tab" data-fit="ready" role="tab" aria-selected="false">Ready to Read</button>
           </div>
           <div class="fit-result" id="fitResult" aria-live="polite">
-            <strong>Start at Month 1, Week 1:</strong> Gentle line tracing, colors, shapes, scissor practice, Letters A&ndash;D, and Numbers 0&ndash;3. <strong>Reprint any page anytime</strong> with zero pressure to keep up.
+            <p><strong>Start at Month 1, Week 1:</strong> Gentle tracing, colors, shapes, scissors, Letters A&ndash;D, and Numbers 0&ndash;3.</p>
+            <p><strong>Reprint any page anytime</strong> with zero pressure to keep up.</p>
           </div>
         </div>
       </div>
@@ -3230,17 +3303,17 @@
         <div class="step-card">
           <div class="step-circle">1</div>
           <h3>Instant Digital Access</h3>
-          <p>Right after checkout, open your confirmation page (or email receipt) for immediate lifetime access to the organized Google Drive folder.</p>
+          <p>Open your confirmation page or email receipt for instant lifetime access to the Google Drive folder.</p>
         </div>
         <div class="step-card">
           <div class="step-circle">2</div>
           <h3>Glance at the Weekly Plan</h3>
-          <p>Each week starts with a 1-page chart listing the exact letter, sight words, number, shape &amp; review pages to print.</p>
+          <p>Each week starts with a 1-page chart showing the exact letter, sight words, number, and shape to print.</p>
         </div>
         <div class="step-card">
           <div class="step-circle">3</div>
           <h3>Print 1 Page &amp; Go</h3>
-          <p>Print on regular US Letter paper (8.5 &times; 11&Prime;) at home or your library. Grab crayons and enjoy <strong>15 calm minutes together</strong>.</p>
+          <p>Print on standard US Letter paper at home or the library. Grab crayons for <strong>15 calm minutes together</strong>.</p>
         </div>
       </div>
 
@@ -3365,8 +3438,9 @@
           </svg>
         </div>
         <h2>Backed by Our 30-Day Happiness Guarantee</h2>
-        <p><strong>Try it with your child completely risk-free.</strong> Download all 15 PDFs, look through the 35 weekly plans, and print a few sheets at home.</p>
-        <p>If Lesson Drawer isn&rsquo;t a great fit for your family, email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days for a <strong>full, friendly refund</strong>. Zero risk.</p>
+        <p><strong>Try it with your child completely risk-free.</strong></p>
+        <p>Download all 15 PDFs, peek through the 35 plans, and print a few sheets at home.</p>
+        <p>Not a fit? Email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days for a <strong>full, friendly refund</strong>.</p>
       </div>
 
       <div class="note-box has-founder" id="meet-sarah">
@@ -3380,12 +3454,14 @@
         <div class="founder-copy-col">
           <span class="founder-kicker">Meet the Real Person Behind Lesson Drawer</span>
           <h2>Hey there! I&rsquo;m Sarah</h2>
-          <p><strong>Preschool at home shouldn&rsquo;t feel like another job.</strong> You shouldn&rsquo;t need a $250 box, a teaching degree, or a Sunday night hunting for random printables.</p>
-          <p>I put the entire 35-week year into one calm, simple place: <span class="hl-warm">a 1-page plan for each week</span>, plus the exact ink-saving sheets that go with it.</p>
-          <p><strong>You never need to print everything at once.</strong> Just print 1 black-and-white sheet, sit down for 15 calm minutes, and go at your own pace. Skip, repeat, or start any week of the year!</p>
+          <p><strong>Preschool at home shouldn&rsquo;t feel like another job.</strong></p>
+          <p>You shouldn&rsquo;t need a $250 box, a teaching degree, or a Sunday night hunting for random printables.</p>
+          <p>I put all 35 weeks into one simple place: <span class="hl-warm">a 1-page plan for each week</span>, plus the matching ink-saving sheets.</p>
+          <p><strong>You never need to print it all at once.</strong> Print 1 black-and-white sheet and enjoy 15 calm minutes together.</p>
+          <p>Move at your own pace. Skip, repeat, or start any week of the year!</p>
           <p>And if it isn&rsquo;t a fit for your family, email me within 30 days and <strong>I&rsquo;ll happily refund every penny.</strong></p>
           <div class="note-sign">Warmly, Sarah (Lesson Drawer)</div>
-          <p class="founder-contact">Questions before buying? Email me at <a href="mailto:support@lessondrawer.shop">support@lessondrawer.shop</a>. Real reply within 1 business day.</p>
+          <p class="founder-contact">Questions? Email <a href="mailto:support@lessondrawer.shop">support@lessondrawer.shop</a>.<br />Real reply within 1 business day.</p>
         </div>
       </div>
     </div>
@@ -3402,8 +3478,8 @@
         <summary>What ages is this for? What if my child is younger or older?</summary>
         <div class="faq-body">
           <p><strong>Designed for preschool-aged children (generally ages 3&ndash;5)</strong> building Kindergarten readiness at their own pace.</p>
-          <p>Because it starts gently with coloring, dot markers, shapes, line tracing, and scissors, <strong>eager 2-year-olds</strong> can enjoy starting with the hands-on pages in Months 1&ndash;2.</p>
-          <p>It also works great for <strong>older children who want extra reading or math confidence</strong>, as well as <strong>children learning English as a second language</strong>, who can jump right into the phonics, 68 sight words, CVC reading words, and <strong>3 Skill Books</strong> anytime!</p>
+          <p><strong>Eager 2-year-olds</strong> can start gently with coloring, dot markers, shapes, tracing, and scissors in Months 1&ndash;2.</p>
+          <p><strong>Older kids needing confidence</strong> and <strong>ESL learners</strong> can jump right into phonics, 68 sight words, CVC words, and the 3 Skill Books!</p>
         </div>
       </details>
 
@@ -3411,15 +3487,16 @@
         <summary>Can I start mid-year (December, January, etc.), or wait until September?</summary>
         <div class="faq-body">
           <p><strong>Start any day of the year!</strong> Most families begin on Month 1, Week 1 the day they download.</p>
-          <p>You can also pair the current month&rsquo;s workbook with the 3 skill books (Alphabet A&ndash;Z, Numbers 0&ndash;20, and Sight Words) to match your child&rsquo;s exact level.</p>
+          <p>Or pair any monthly workbook with the 3 Skill Books (Alphabet, Numbers 0&ndash;20, Sight Words) to match your child&rsquo;s exact pace.</p>
         </div>
       </details>
 
       <details class="faq-item">
         <summary>Do I have to print all 1,567 pages or need a color printer?</summary>
         <div class="faq-body">
-          <p><strong>Never print everything at once, and no color ink needed!</strong> Most parents print just 1 sheet a day (or 1 week on Sunday) on standard US Letter paper (8.5 &times; 11&Prime;) at home or the library.</p>
-          <p>Every worksheet is crisp black-and-white line art. All you need are paper, crayons, a pencil, kid-safe scissors, and a glue stick.</p>
+          <p><strong>Never print everything at once, and no color ink needed!</strong></p>
+          <p>Most parents print 1 sheet a day (or 1 week on Sunday) on standard US Letter paper at home or the library.</p>
+          <p>Every worksheet is crisp black-and-white line art. Just grab crayons, a pencil, kid-safe scissors, and a glue stick.</p>
         </div>
       </details>
 
@@ -3427,21 +3504,24 @@
         <summary>How do I get my files after checkout? (Will anything be mailed?)</summary>
         <div class="faq-body">
           <p><strong>This is a 100% instant digital PDF download.</strong> No physical binder is mailed.</p>
-          <p>Right after checkout, your organized <strong>Google Drive folder</strong> (all 15 labeled PDFs) opens on your confirmation screen <em>and</em> arrives in your email receipt. Opens on any phone, iPad, Mac, or PC with no apps required.</p>
+          <p>Right after checkout, your organized <strong>Google Drive folder</strong> (15 labeled PDFs) opens on screen <em>and</em> arrives in your email receipt.</p>
+          <p>Works on any phone, iPad, Mac, or PC with zero apps required.</p>
         </div>
       </details>
 
       <details class="faq-item">
         <summary>Can I use this for multiple kids or grandkids?</summary>
         <div class="faq-body">
-          <p><strong>Yes!</strong> Your one-time $37 payment includes <strong>unlimited family reprints</strong> for all children or grandchildren in your care. Great for home, homeschool, or keeping a binder at Grandma&rsquo;s house.</p>
+          <p><strong>Yes!</strong> Your one-time $37 payment includes <strong>unlimited family reprints</strong> for all children or grandchildren in your care.</p>
+          <p>Great for home, homeschool, or keeping a binder at Grandma&rsquo;s house.</p>
         </div>
       </details>
 
       <details class="faq-item">
         <summary>What if my child doesn&rsquo;t like it or I need help? How do refunds work?</summary>
         <div class="faq-body">
-          <p><strong>Full 30-day refund with zero hoops.</strong> Email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> anytime within 30 days using your checkout email.</p>
+          <p><strong>Full 30-day refund with zero hoops.</strong></p>
+          <p>Email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days using your checkout email.</p>
           <p>I reply within 1 business day and refund your card directly through Stripe.</p>
         </div>
       </details>
@@ -3449,7 +3529,7 @@
       <!-- Post-FAQ Final Closer CTA #4 -->
       <div class="post-faq-closer">
         <h3>Ready to Stop Guessing What to Print Next?</h3>
-        <p class="closer-sub">Download all <strong>15 organized PDFs (1,567 pages)</strong>, open Week 1, and print your first sheet in 2 minutes. Start any week of the year!</p>
+        <p class="closer-sub">Download all <strong>15 organized PDFs (1,567 pages)</strong> and print your first sheet in 2 minutes. Start any week of the year!</p>
         <div class="cta-block" style="margin-top:18px;">
           <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET ALL 15 PDFS ($<span class="js-price">37</span> ONCE) &rarr;</span></a>
           <p class="honest-price-line"><span>$37 once</span> &bull; Less than $1.06/week &bull; 30-Day Full Refund</p>
@@ -3836,9 +3916,9 @@
       const tabs = Array.from(document.querySelectorAll('.fit-tab'));
       if (!box || !tabs.length) return;
       const COPY = {
-        starter: '<strong>Start at Month 1, Week 1:</strong> Gentle line tracing, colors, shapes, Monster Haircut scissors, Letters A&ndash;D, and Numbers 0&ndash;3. <strong>Reprint any page anytime</strong> with zero pressure to keep up.',
-        middle: '<strong>Jump into Months 2&ndash;5 + Skill Books:</strong> Teach both vowel sounds (<em>astronaut &amp; acorn</em>), <strong>68 Kindergarten Sight Words</strong> (Read, Color, Dot &amp; Trace), and Ten Frames. Skip any easy pages guilt-free!',
-        ready: '<strong>Start at Months 6&ndash;9 + Summer Review:</strong> Teen Numbers (11&ndash;20), early addition, rhyming, short vowels, and real <strong>CVC reading words</strong> (<em>dog, hat, pin, jam</em>) for total Kindergarten confidence.'
+        starter: '<p><strong>Start at Month 1, Week 1:</strong> Gentle tracing, colors, shapes, Monster Haircut scissors, Letters A&ndash;D, and Numbers 0&ndash;3.</p><p><strong>Reprint any page anytime</strong> with zero pressure to keep up.</p>',
+        middle: '<p><strong>Jump into Months 2&ndash;5 + Skill Books:</strong> Both vowel sounds (<em>astronaut &amp; acorn</em>), <strong>68 Sight Words</strong>, and Ten Frames.</p><p>Skip any easy pages guilt-free!</p>',
+        ready: '<p><strong>Start at Months 6&ndash;9 + Summer Review:</strong> Teen Numbers (11&ndash;20), early addition, rhyming, and real <strong>CVC reading words</strong> (<em>dog, hat, pin, jam</em>).</p><p>Builds confident readers ready for Kindergarten.</p>'
       };
       tabs.forEach(tab => {
         tab.addEventListener('click', () => {
