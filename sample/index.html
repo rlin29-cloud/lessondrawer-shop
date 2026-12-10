@@ -28,7 +28,7 @@
       background: var(--sage); color: #FFF; text-decoration: none; font-weight: 800;
       font-size: 13.5px; padding: 8px 13px; border-radius: 999px; white-space: nowrap;
     }
-    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 82px; }
     .intro { text-align: center; margin-bottom: 22px; }
     .pill {
       display: inline-block; background: #EBF4E7; border: 1px solid #C6DEC0; color: #264B22;
@@ -66,6 +66,16 @@
       padding: 24px 20px; text-align: center; margin-top: 26px;
       box-shadow: 0 14px 32px rgba(23, 52, 76, 0.12);
     }
+    .sarah-note {
+      display: flex; align-items: center; gap: 12px; text-align: left;
+      background: var(--cream); border: 1px solid var(--border); border-radius: 13px;
+      padding: 11px 14px; margin: 0 auto 16px; max-width: 560px;
+    }
+    .sarah-note img {
+      width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+      border: 2px solid #FFF; box-shadow: 0 3px 10px rgba(33, 73, 105, 0.16);
+    }
+    .sarah-note p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--ink-body); }
     .buy-box h2 { color: var(--ink); font-size: 23px; margin: 0 0 8px; line-height: 1.25; }
     .buy-box p { margin: 0 0 16px; font-size: 15.5px; color: var(--ink-body); }
     .btn-buy {
@@ -125,6 +135,10 @@
     </article>
 
     <section class="buy-box">
+      <div class="sarah-note">
+        <img src="/assets/img/founder_sarah_avatar.webp" alt="Sarah, creator of Lesson Drawer" width="52" height="52" loading="lazy" />
+        <p><strong>Hey there, I&rsquo;m Sarah!</strong> Print these 3 pages first to see the quality on your own printer &mdash; and if you love how easy the 1-page plan makes your mornings, all 35 weeks are waiting below.</p>
+      </div>
       <h2>Like the Print Quality? Unlock All 35 Weeks</h2>
       <p>Get all <strong>1,567 ink-saving pages</strong> across <strong>15 organized PDFs</strong> (9 monthly books + Summer Review + 3 Skill Books) for your kids or grandkids &mdash; start any week, reprint forever.</p>
       <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-buy js-checkout-link">GET ALL 15 PDFS &mdash; $37 ONE-TIME &rarr;</a>
@@ -149,6 +163,6 @@
       });
     }
   </script>
-  <script src="/assets/a11y-tools.js?v=2" defer></script>
+  <script src="/assets/a11y-tools.js?v=3" defer></script>
 </body>
 </html>

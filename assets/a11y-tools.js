@@ -412,7 +412,7 @@
   const docEl = document.documentElement;
 
   // True element-level text scaler so explicit px sizes (h1, buttons, cards, FAQs) ACTUALLY scale on every browser!
-  const SCALABLE_SEL = 'h1, h2, h3, h4, p, li, a, button, summary, strong, small, .hero-start-pill, .b-title, .b-desc, .b-count, .cmp-cost, .drive-native-row, .drive-native-head, .fit-result, .ce-title, .top-ribbon, .proof-txt, .tour-sound-eyebrow, .bundle-receipt-bar, .page-label, .sticky-meta';
+  const SCALABLE_SEL = 'h1, h2, h3, h4, p, li, a, button, summary, strong, small, figcaption, .founder-kicker, .note-sign, .hero-start-pill, .b-title, .b-desc, .b-count, .cmp-cost, .drive-native-row, .drive-native-head, .fit-result, .ce-title, .top-ribbon, .proof-txt, .tour-sound-eyebrow, .bundle-receipt-bar, .page-label, .sticky-meta';
   let cachedNodes = null;
 
   function applyTextScale(scalePct) {

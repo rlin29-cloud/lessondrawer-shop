@@ -2514,6 +2514,123 @@
     .sample-dl { min-height: 44px !important; padding: 10px 18px !important; }
     .tab-btn { min-height: 44px !important; display: inline-flex; align-items: center; justify-content: center; }
     .drive-native-file span:last-child { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; line-height: 1.25; }
+
+    /* Founder Human Familiarity — Sarah (Screen 2 Mini-Note + Section 8 Full Maker Note) */
+    .founder-mini {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-top: 14px;
+      padding: 10px 13px;
+      background: #FAF5EC;
+      border: 1px solid #E5DAC6;
+      border-radius: 12px;
+      text-align: left;
+    }
+    .founder-mini img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(33, 73, 105, 0.16);
+      flex-shrink: 0;
+    }
+    .founder-mini p {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.42;
+      color: var(--ink-body);
+    }
+    .founder-mini a {
+      color: var(--navy);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      white-space: nowrap;
+    }
+
+    .note-box.has-founder {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+      max-width: 880px;
+      margin: 26px auto 0;
+      padding: 26px 22px;
+      scroll-margin-top: 24px;
+    }
+    @media (min-width: 820px) {
+      .note-box.has-founder {
+        grid-template-columns: 0.88fr 1.12fr;
+        gap: 34px;
+        padding: 34px 36px;
+      }
+    }
+    .founder-frame {
+      margin: 0 auto;
+      width: 100%;
+      max-width: 360px;
+      background: #FFFFFF;
+      border: 1px solid #E2D9C8;
+      border-radius: 14px;
+      padding: 8px 8px 11px;
+      box-shadow: 0 12px 28px rgba(33, 73, 105, 0.11);
+      text-align: center;
+    }
+    .founder-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .founder-frame figcaption {
+      margin-top: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+    .founder-kicker {
+      display: inline-block;
+      background: #EBF4E7;
+      border: 1px solid #C6DEC0;
+      color: #264B22;
+      font-size: 12.2px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .founder-copy-col h2 {
+      font-size: clamp(22px, 2.7vw, 28px);
+      line-height: 1.2;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .founder-copy-col p {
+      margin: 0 0 11px;
+      font-size: 15.5px;
+      line-height: 1.56;
+      color: var(--ink-body);
+    }
+    .founder-copy-col .founder-contact {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .founder-copy-col .founder-contact a {
+      color: var(--navy);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    @media (max-width: 560px) {
+      .note-box.has-founder { padding: 20px 16px; margin-top: 16px; gap: 16px; }
+      .founder-frame { max-width: 300px; padding: 6px 6px 9px; }
+      .founder-copy-col p { font-size: 14.8px; }
+    }
   </style>
 </head>
 <body>
@@ -2664,6 +2781,10 @@
             <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in exact order (Weeks 1&ndash;35):</strong> Moves gently from Letters A&ndash;D &amp; Numbers 0&ndash;3 up to ten frames, 68 sight words &amp; CVC reading words.</span></li>
             <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#628B4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; hands-on variety:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>), dot-marker sheets, Monster Haircut scissors &amp; cut-and-paste patterns.</span></li>
           </ul>
+          <div class="founder-mini">
+            <img src="assets/img/founder_sarah_avatar.webp" alt="Sarah smiling with her preschooler" width="48" height="48" loading="lazy" />
+            <p><strong>Hey there, I&rsquo;m Sarah!</strong> I put these 35 weekly plans together so you always know what to print next. <a href="#meet-sarah">Read my note &darr;</a></p>
+          </div>
         </div>
       </div>
     </div>
@@ -3044,12 +3165,22 @@
         <p>Download all 15 PDFs, look through the 35 weekly plans, and print a few pages to try with your child. If Lesson Drawer isn&rsquo;t the right fit for your family, simply email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days for a full, friendly refund. Zero risk.</p>
       </div>
 
-      <div class="note-box is-single">
-        <h2 style="font-size:clamp(21px,2.5vw,26px); margin-bottom:8px;">Why All 1,567 Pages Live in One Simple Bundle</h2>
-        <p style="margin:0 0 10px; font-size:15.5px;">Preschool at home shouldn&rsquo;t take a $250 box, a monthly subscription, or a Sunday night of hunting for random printables. We put the entire 35-week year in one clean place: a one-page plan for each week, and the exact ink-saving sheets that go with it.</p>
-        <p style="margin:0 0 10px; font-size:15.5px;">You never need to print everything at once. Print one black-and-white sheet, sit down with your child, and move at your own pace &mdash; skip, repeat, or start any week of the year. If it isn&rsquo;t a fit, email us within 30 days for a full refund.</p>
-        <div class="note-sign">&mdash; Lesson Drawer</div>
-        <p style="margin:6px 0 0; font-size:14px;">Questions before buying? <a href="mailto:support@lessondrawer.shop" style="color:var(--navy); font-weight:800;">support@lessondrawer.shop</a> &mdash; real human reply within 1 business day.</p>
+      <div class="note-box has-founder" id="meet-sarah">
+        <figure class="founder-frame">
+          <picture>
+            <source srcset="assets/img/founder_sarah.webp" type="image/webp" />
+            <img src="assets/img/founder_sarah.jpg" alt="Sarah, creator of Lesson Drawer, smiling outdoors with her preschooler" width="800" height="626" loading="lazy" />
+          </picture>
+          <figcaption>Sarah &mdash; Creator of Lesson Drawer</figcaption>
+        </figure>
+        <div class="founder-copy-col">
+          <span class="founder-kicker">Meet the Real Person Behind Lesson Drawer</span>
+          <h2>Hey there! I&rsquo;m Sarah</h2>
+          <p>Preschool at home shouldn&rsquo;t take a $250 subscription box, a teaching degree, or a Sunday night of hunting for random printables. I put the entire 35-week year into one calm, organized place: a one-page plan for each week, and the exact ink-saving sheets that go with it.</p>
+          <p>You never need to print everything at once. Just print one black-and-white sheet, sit down with your child or grandchild for 15 calm minutes, and move at your own pace &mdash; skip, repeat, or start any week of the year. And if it isn&rsquo;t a fit for your family, email me within 30 days and I&rsquo;ll happily refund every penny.</p>
+          <div class="note-sign">&mdash; Sarah, Lesson Drawer</div>
+          <p class="founder-contact">Questions before buying? Email me at <a href="mailto:support@lessondrawer.shop">support@lessondrawer.shop</a> &mdash; real human reply within 1 business day.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -3581,6 +3712,6 @@
       });
     });
   </script>
-  <script src="/assets/a11y-tools.js?v=2" defer></script>
+  <script src="/assets/a11y-tools.js?v=3" defer></script>
 </body>
 </html>
