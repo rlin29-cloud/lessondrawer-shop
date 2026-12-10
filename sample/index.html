@@ -11,56 +11,57 @@
     :root {
       --cream: #FAF5F0; --navy: #233E54; --navy-deep: #1D3447;
       --coral: #C85545; --coral-hover: #AE4234; --sage: #3F6A4E;
-      --ink: #2B2833; --ink-body: #3E3B47; --ink-muted: #5F5B68; --border: #E5DCD2;
+      --ink: #1A1A1A; --ink-body: #222222; --ink-muted: #333333; --border: #E5DCD2;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: var(--cream); color: var(--ink-body); line-height: 1.55; font-size: 16px;
+      background: var(--cream); color: var(--ink-body); line-height: 1.55; font-size: 18px; font-weight: 400;
     }
+    @media (min-width: 768px) { body { font-size: 19px; } }
     .topbar {
       background: var(--navy-deep); color: #FFF; padding: 12px 16px;
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       position: sticky; top: 0; z-index: 40; box-shadow: 0 4px 14px rgba(15, 30, 44, 0.18);
     }
-    .topbar a.back { color: #F9DC8C; text-decoration: none; font-weight: 800; font-size: 14.5px; }
+    .topbar a.back { color: #F9DC8C; text-decoration: none; font-weight: 800; font-size: 16px; }
     .topbar a.top-dl {
       background: var(--sage); color: #FFF; text-decoration: none; font-weight: 800;
-      font-size: 13.5px; padding: 8px 13px; border-radius: 999px; white-space: nowrap;
+      font-size: 15px; padding: 9px 14px; border-radius: 999px; white-space: nowrap;
     }
-    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 82px; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 86px; }
     .intro { text-align: center; margin-bottom: 22px; }
     .pill {
-      display: inline-block; background: #EBF4E7; border: 1px solid #C6DEC0; color: #264B22;
-      font-size: 13px; font-weight: 800; padding: 5px 12px; border-radius: 999px; margin-bottom: 10px;
+      display: inline-block; background: #EBF4E7; border: 1px solid #C6DEC0; color: #1B3B18;
+      font-size: 14px; font-weight: 800; padding: 6px 14px; border-radius: 999px; margin-bottom: 10px;
     }
-    h1 { color: var(--ink); font-size: clamp(23px, 4.5vw, 31px); line-height: 1.2; margin: 0 0 8px; }
-    .intro p { margin: 0 auto 16px; max-width: 560px; color: var(--ink-muted); font-size: 15.5px; }
+    h1 { color: var(--ink); font-size: clamp(26px, 4.5vw, 34px); line-height: 1.2; margin: 0 0 10px; }
+    .intro p { margin: 0 auto 16px; max-width: 58ch; color: var(--ink-body); font-size: 18px; line-height: 1.55; }
     .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
     .btn-pdf {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       background: var(--navy); color: #FFF; text-decoration: none; font-weight: 800;
-      font-size: 15.5px; padding: 13px 22px; border-radius: 12px;
+      font-size: 17px; padding: 14px 22px; border-radius: 12px; min-height: 50px;
       box-shadow: 0 8px 18px rgba(23, 52, 76, 0.22);
     }
     .btn-pdf:hover { background: var(--navy-deep); }
     .page-card {
       background: #FFF; border: 1.5px solid var(--border); border-radius: 16px;
-      padding: 14px; margin-bottom: 18px; box-shadow: 0 10px 26px rgba(33, 73, 105, 0.07);
+      padding: 16px; margin-bottom: 18px; box-shadow: 0 10px 26px rgba(33, 73, 105, 0.07);
     }
     .page-label {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      margin-bottom: 10px; font-size: 14.5px; font-weight: 800; color: var(--navy-deep);
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 10px; font-size: 20px; font-weight: 800; color: var(--ink); line-height: 1.3;
     }
     .page-tag {
-      background: #F4EFE4; color: var(--ink-muted); font-size: 12px;
-      padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+      background: #F4EFE4; color: var(--ink-muted); font-size: 14px;
+      padding: 4px 11px; border-radius: 999px; white-space: nowrap;
     }
     .page-card img {
       width: 100%; height: auto; display: block; border-radius: 8px;
       border: 1px solid #EAE2D3;
     }
-    .page-cap { margin: 10px 2px 2px; font-size: 14px; color: var(--ink-muted); }
+    .page-cap { margin: 12px 2px 2px; font-size: 18px; line-height: 1.55; color: var(--ink-body); max-width: 60ch; }
     .buy-box {
       background: #FFF; border: 2px solid var(--navy); border-radius: 18px;
       padding: 24px 20px; text-align: center; margin-top: 26px;
@@ -69,23 +70,23 @@
     .sarah-note {
       display: flex; align-items: center; gap: 12px; text-align: left;
       background: var(--cream); border: 1px solid var(--border); border-radius: 13px;
-      padding: 11px 14px; margin: 0 auto 16px; max-width: 560px;
+      padding: 13px 15px; margin: 0 auto 18px; max-width: 580px;
     }
     .sarah-note img {
-      width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+      width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
       border: 2px solid #FFF; box-shadow: 0 3px 10px rgba(33, 73, 105, 0.16);
     }
-    .sarah-note p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--ink-body); }
-    .buy-box h2 { color: var(--ink); font-size: 23px; margin: 0 0 8px; line-height: 1.25; }
-    .buy-box p { margin: 0 0 16px; font-size: 15.5px; color: var(--ink-body); }
+    .sarah-note p { margin: 0; font-size: 17px; line-height: 1.5; color: var(--ink-body); }
+    .buy-box h2 { color: var(--ink); font-size: clamp(24px, 3.6vw, 28px); margin: 0 0 10px; line-height: 1.25; }
+    .buy-box > p { margin: 0 auto 16px; max-width: 58ch; font-size: 18px; line-height: 1.55; color: var(--ink-body); }
     .btn-buy {
       display: inline-block; width: 100%; max-width: 440px; background: var(--coral); color: #FFF;
-      text-decoration: none; font-weight: 800; font-size: 16.5px; padding: 15px 20px;
+      text-decoration: none; font-weight: 800; font-size: 17.5px; padding: 16px 20px; min-height: 54px;
       border-radius: 12px; box-shadow: 0 10px 22px rgba(196, 80, 67, 0.30);
     }
     .btn-buy:hover { background: var(--coral-hover); }
-    .fine { margin-top: 10px; font-size: 13.8px; color: var(--ink-muted); }
-    footer { text-align: center; margin-top: 28px; font-size: 13.5px; color: var(--ink-muted); }
+    .fine { margin-top: 12px; font-size: 14.5px; line-height: 1.5; color: var(--ink-muted); }
+    footer { text-align: center; margin-top: 28px; font-size: 14.5px; line-height: 1.6; color: var(--ink-muted); }
     footer a { color: var(--navy); font-weight: 700; text-decoration: none; margin: 0 8px; }
   </style>
 </head>
@@ -143,7 +144,7 @@
       <p>Get all <strong>1,567 ink-saving pages</strong> across <strong>15 organized PDFs</strong> (9 monthly books, Summer Review, and 3 Skill Books). Start any week and reprint forever for your kids or grandkids.</p>
       <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-buy js-checkout-link">GET ALL 15 PDFS ($37 ONCE) &rarr;</a>
       <p class="fine"><strong>$37 once</strong> (less than $1.06/week &bull; no subscription) &bull; Instant Google Drive download &bull; 30-Day Full Refund</p>
-      <p style="margin-top:12px;"><a href="/" style="color:var(--navy); font-weight:800; font-size:14.5px;">&larr; See full curriculum breakdown &amp; 38-second walkthrough video</a></p>
+      <p style="margin-top:14px;"><a href="/" style="color:var(--navy); font-weight:800; font-size:16px;">&larr; See full curriculum breakdown &amp; 38-second walkthrough video</a></p>
     </section>
 
     <footer>
