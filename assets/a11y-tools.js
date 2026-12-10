@@ -216,6 +216,7 @@
     html.ld-a11y-high-contrast body > :not(#ld-a11y-widget) h4,
     html.ld-a11y-high-contrast body > :not(#ld-a11y-widget) a,
     html.ld-a11y-high-contrast body > :not(#ld-a11y-widget) a *,
+    html.ld-a11y-high-contrast body > :not(#ld-a11y-widget) .hl-warm,
     html.ld-a11y-high-contrast body > :not(#ld-a11y-widget) summary {
       color: #FFE600 !important;
     }
@@ -271,6 +272,7 @@
     html.ld-a11y-neg-contrast body > :not(#ld-a11y-widget) a,
     html.ld-a11y-neg-contrast body > :not(#ld-a11y-widget) a *,
     html.ld-a11y-neg-contrast body > :not(#ld-a11y-widget) button,
+    html.ld-a11y-neg-contrast body > :not(#ld-a11y-widget) .hl-warm,
     html.ld-a11y-neg-contrast body > :not(#ld-a11y-widget) summary {
       color: #00FFFF !important;
     }
@@ -345,6 +347,9 @@
     html.ld-a11y-light-bg body > :not(#ld-a11y-widget) .tab-btn.active * {
       background-color: transparent !important;
       color: #FFFFFF !important;
+    }
+    html.ld-a11y-light-bg body > :not(#ld-a11y-widget) .hl-warm {
+      color: #111111 !important;
     }
     html.ld-a11y-light-bg body > :not(#ld-a11y-widget) .seal-badge svg {
       stroke: #111111 !important;
