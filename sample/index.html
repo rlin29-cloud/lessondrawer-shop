@@ -1,178 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Preview 3 Real Preschool Pages | Lesson Drawer</title>
-  <meta name="description" content="Inspect and print 3 real sample pages from the 35-week Lesson Drawer Preschool Curriculum: Month 1 Week 1 Plan, Alphabet Aa, and Sight Words 'the'." />
-  <link rel="canonical" href="https://lessondrawer.shop/sample" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214969'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23F9DC8C'%3ELD%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --cream: #FAF5F0; --navy: #233E54; --navy-deep: #1D3447;
-      --coral: #C85545; --coral-hover: #AE4234; --sage: #3F6A4E;
-      --ink: #1A1A1A; --ink-body: #222222; --ink-muted: #333333; --border: #E5DCD2;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: var(--cream); color: var(--ink-body); line-height: 1.6; font-size: 19px; font-weight: 400;
-    }
-    @media (min-width: 768px) { body { font-size: 19.5px; } }
-    .topbar {
-      background: var(--navy-deep); color: #FFF; padding: 12px 16px;
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      position: sticky; top: 0; z-index: 40; box-shadow: 0 4px 14px rgba(15, 30, 44, 0.18);
-    }
-    .topbar a.back { color: #F9DC8C; text-decoration: none; font-weight: 800; font-size: 16px; }
-    .topbar a.top-dl {
-      background: var(--sage); color: #FFF; text-decoration: none; font-weight: 800;
-      font-size: 15px; padding: 9px 14px; border-radius: 999px; white-space: nowrap;
-    }
-    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 86px; }
-    .intro { text-align: center; margin-bottom: 22px; }
-    .pill {
-      display: inline-block; background: #EBF4E7; border: 1px solid #C6DEC0; color: #1B3B18;
-      font-size: 14px; font-weight: 800; padding: 6px 14px; border-radius: 999px; margin-bottom: 10px;
-    }
-    h1 { color: var(--ink); font-size: clamp(26px, 4.5vw, 34px); line-height: 1.2; margin: 0 0 10px; }
-    .intro p { margin: 0 auto 18px; max-width: 56ch; color: var(--ink-body); font-size: 19px; line-height: 1.6; }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-    .btn-pdf {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      background: var(--navy); color: #FFF; text-decoration: none; font-weight: 800;
-      font-size: 18px; padding: 15px 22px; border-radius: 12px; min-height: 54px;
-      box-shadow: 0 8px 18px rgba(23, 52, 76, 0.22);
-    }
-    .btn-pdf:hover { background: var(--navy-deep); }
-    .page-card {
-      background: #FFF; border: 1.5px solid var(--border); border-radius: 16px;
-      padding: 20px 18px; margin-bottom: 24px; box-shadow: 0 10px 26px rgba(33, 73, 105, 0.07);
-    }
-    .page-label {
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-      margin-bottom: 14px; font-size: 21px; font-weight: 800; color: var(--ink); line-height: 1.3;
-    }
-    .page-tag {
-      background: #F4EFE4; color: var(--ink-muted); font-size: 14.5px;
-      padding: 5px 12px; border-radius: 999px; white-space: nowrap;
-    }
-    .page-card img {
-      width: 100%; height: auto; display: block; border-radius: 8px;
-      border: 1px solid #EAE2D3;
-    }
-    .page-cap { margin: 14px 2px 4px; font-size: 19px; line-height: 1.6; color: var(--ink-body); max-width: 58ch; }
-    .buy-box {
-      background: #FFF; border: 2px solid var(--navy); border-radius: 18px;
-      padding: 28px 20px; text-align: center; margin-top: 32px;
-      box-shadow: 0 14px 32px rgba(23, 52, 76, 0.12);
-    }
-    .sarah-note {
-      display: flex; align-items: center; gap: 14px; text-align: left;
-      background: var(--cream); border: 1px solid var(--border); border-radius: 13px;
-      padding: 16px 16px; margin: 0 auto 22px; max-width: 580px;
-    }
-    .sarah-note img {
-      width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
-      border: 2px solid #FFF; box-shadow: 0 3px 10px rgba(33, 73, 105, 0.16);
-    }
-    .sarah-note p { margin: 0; font-size: 18px; line-height: 1.55; color: var(--ink-body); }
-    .sarah-note p + p { margin-top: 10px; }
-    @media (max-width: 520px) { .sarah-note { flex-direction: column; align-items: flex-start; gap: 12px; } }
-    .buy-box h2 { color: var(--ink); font-size: clamp(26px, 3.8vw, 30px); margin: 0 0 14px; line-height: 1.25; }
-    .buy-box > p { margin: 0 auto 18px; max-width: 56ch; font-size: 19px; line-height: 1.6; color: var(--ink-body); }
-    .btn-buy {
-      display: inline-block; width: 100%; max-width: 440px; background: var(--coral); color: #FFF;
-      text-decoration: none; font-weight: 800; font-size: 18px; padding: 17px 20px; min-height: 56px;
-      border-radius: 12px; box-shadow: 0 10px 22px rgba(196, 80, 67, 0.30);
-    }
-    .btn-buy:hover { background: var(--coral-hover); }
-    .fine { margin-top: 16px; font-size: 15px; line-height: 1.55; color: var(--ink-muted); }
-    footer { text-align: center; margin-top: 32px; font-size: 15px; line-height: 1.7; color: var(--ink-muted); }
-    footer a { color: var(--navy); font-weight: 700; text-decoration: none; margin: 0 8px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Week 1 preschool printables for ages 3–5 | Lesson Drawer</title>
+<meta name="description" content="Print a free weekly preschool plan, an Aa activity and a sight word worksheet on US Letter paper. No email needed.">
+<link rel="canonical" href="https://lessondrawer.shop/sample/">
+<meta name="theme-color" content="#fffaf0">
+<meta property="og:site_name" content="Lesson Drawer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Week 1 preschool printables for ages 3–5 | Lesson Drawer">
+<meta property="og:url" content="https://lessondrawer.shop/sample/">
+<meta property="og:description" content="Print a free weekly preschool plan, an Aa activity and a sight word worksheet on US Letter paper. No email needed.">
+<meta property="og:image" content="https://lessondrawer.shop/assets/flatlay_bonus_books.jpg">
+<meta property="og:image:width" content="1520">
+<meta property="og:image:height" content="960">
+<meta property="og:image:alt" content="Summer packet and printable letter, number and sight word activities">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Week 1 preschool printables for ages 3–5 | Lesson Drawer">
+<meta name="twitter:description" content="Print a free weekly preschool plan, an Aa activity and a sight word worksheet on US Letter paper. No email needed.">
+<meta name="twitter:image" content="https://lessondrawer.shop/assets/flatlay_bonus_books.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214969'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23F9DC8C'%3ELD%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://lessondrawer.thrivecart.com">
+<link rel="preload" href="/assets/fonts/nunito-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/storefront-5fb030a658.css">
+<script defer src="/assets/storefront-0c2f1b3ab4.js"></script>
+<script defer src="/assets/a11y-tools.js?v=5"></script>
 </head>
-<body>
-  <div class="topbar">
-    <a href="/" class="back">&larr; Back to Lesson Drawer</a>
-    <a href="/assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" class="top-dl" target="_blank" rel="noopener" download="Lesson-Drawer-Free-Sample-3-Pages.pdf">&#8595; Open Printable PDF</a>
-  </div>
-
-  <main>
-    <div class="intro">
-      <div class="pill">Instant 3-Page Quality Preview &bull; No Email Needed</div>
-      <h1>Preview 3 Real Printable Pages from Month 1, Week 1</h1>
-      <p><strong>Inspect the crisp, ink-saving line quality right here.</strong> Tap below to open and test-print the 3-page PDF on standard US Letter paper.</p>
-      <div class="btn-row">
-        <a href="/assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" class="btn-pdf" target="_blank" rel="noopener" download="Lesson-Drawer-Free-Sample-3-Pages.pdf">
-          &#8595; Open &amp; Test-Print 3-Page PDF (125 KB)
-        </a>
-      </div>
-    </div>
-
-    <article class="page-card">
-      <div class="page-label">
-        <span>Page 1: Month 1, Week 1 Plan</span>
-        <span class="page-tag">10-Second Parent/Grandma Glance</span>
-      </div>
-      <img src="/assets/week1/week1_01_plan.webp" width="732" height="948" alt="Month 1 Week 1 1-page plan: Letter Aa, Sight Words the and of, Number Zero, Color Red, Shape Circle" />
-      <p class="page-cap"><strong>Every week starts with a 1-page chart like this.</strong> You always know what to print next.</p>
-    </article>
-
-    <article class="page-card">
-      <div class="page-label">
-        <span>Page 2: Alphabet Introduction (Aa)</span>
-        <span class="page-tag">Real Dual-Vowel Phonics</span>
-      </div>
-      <img src="/assets/week1/week1_02_alphabet_aa.webp" width="900" height="1164" loading="lazy" alt="Alphabet Introduction Aa worksheet teaching both vowel sounds astronaut and acorn with numbered stroke arrows" />
-      <p class="page-cap">Teaches <strong>both vowel sounds</strong> (<em>astronaut</em> and <em>acorn</em>) with numbered stroke arrows and coloring pictures.</p>
-    </article>
-
-    <article class="page-card">
-      <div class="page-label">
-        <span>Page 3: Sight Words (&ldquo;the&rdquo;)</span>
-        <span class="page-tag">4-Box Multi-Sensory Routine</span>
-      </div>
-      <img src="/assets/week1/week1_04_sight_word_the.webp" width="732" height="948" loading="lazy" alt="Sight Words the worksheet with Read it, Color it, Dot it, and Trace it routine" />
-      <p class="page-cap">All <strong>68 Kindergarten sight words</strong> use this simple Read, Color, Dot, and Trace routine.</p>
-    </article>
-
-    <section class="buy-box">
-      <div class="sarah-note">
-        <img src="/assets/img/founder_sarah_avatar.webp" alt="Sarah, creator of Lesson Drawer" width="52" height="52" loading="lazy" />
-        <div>
-          <p><strong>Hey there, I&rsquo;m Sarah!</strong> Print these 3 pages first to test the quality on your own printer.</p>
-          <p>Love how easy the 1-page plan makes your mornings? All 35 weeks are ready below!</p>
-        </div>
-      </div>
-      <h2>Love the Print Quality? Unlock All 35 Weeks</h2>
-      <p>Get all <strong>1,567 ink-saving B&amp;W pages</strong> across <strong>15 organized PDFs</strong> (9 monthly books, Summer Review, and 3 Skill Books).</p>
-      <p>Because nothing ships in a heavy box, you get all 35 weeks with unlimited family reprints for one low price.</p>
-      <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-buy js-checkout-link">GET ALL 15 PDFS ($27 ONCE) &rarr;</a>
-      <p class="fine"><strong>$27 once</strong> (about $0.77/week &bull; no subscription) &bull; Instant Google Drive download &bull; 30-Day Full Refund</p>
-      <p style="margin-top:14px;"><a href="/" style="color:var(--navy); font-weight:800; font-size:16px;">&larr; See full curriculum breakdown &amp; 38-second walkthrough video</a></p>
-    </section>
-
-    <footer>
-      <a href="/">Home</a>
-      <a href="/privacy">Privacy</a>
-      <a href="/terms">Terms</a>
-      <a href="/refunds">30-Day Refund</a>
-      <a href="mailto:support@lessondrawer.shop">support@lessondrawer.shop</a>
-    </footer>
-  </main>
-
-  <script>
-    const qs = window.location.search;
-    if (qs) {
-      document.querySelectorAll('.js-checkout-link').forEach(a => {
-        a.href = a.href + (a.href.includes('?') ? '&' : '?') + qs.slice(1);
-      });
-      document.querySelectorAll('a[href="/"], a[href="/privacy"], a[href="/terms"], a[href="/refunds"]').forEach(a => {
-        a.href = a.getAttribute('href') + qs;
-      });
-    }
-  </script>
-  <script src="/assets/a11y-tools.js?v=5" defer></script>
+<body data-page="sample" class="sample-reader">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap head">
+<a class="brand" data-internal href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#f7b851" d="M6 5h26a3 3 0 0 1 3 3v12H4V8a3 3 0 0 1 2-3"/><rect x="8" y="2" width="21" height="17" rx="2" fill="#fff" stroke="#064c3f" stroke-width="2"/><path stroke="#d88a40" stroke-width="2" d="M12 7h13M12 11h9"/><path d="M3 14h33v19a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z" fill="#076251"/><path d="M14 21q5.5 7 11 0" stroke="#fff6d7" fill="none" stroke-width="2.5" stroke-linecap="round"/></svg>Lesson Drawer</a>
+<nav><a data-internal href="/">All 35 weeks</a></nav>
+</header>
+<main id="main">
+<section class="intro wrap">
+<p class="tag">Free preschool sample &nbsp; • &nbsp; Ages 3–5</p>
+<h1>Try three pages <em>from Week 1.</em></h1>
+<p class="sub">Check the weekly plan, then pick a letter or a word to practice together. Print on US Letter paper in black and white.</p>
+<a class="download" href="/assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" data-sample="sample-top" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg> Open the free PDF</a>
+<p class="small">3 pages &nbsp;•&nbsp; No email needed</p>
+</section>
+<div class="sampler wrap">
+<article>
+<p class="ref">Sample 1 of 3 &nbsp; / &nbsp; September workbook p. 8</p>
+<h2>Check the plan</h2>
+<p class="instruction">Week 1 covers Aa, the words “the” and “of,” the number zero, the color red and the shape of a circle.</p>
+<img src="/assets/week1/week1_01_plan.webp" width="732" height="948" alt="Week 1 chart for letters, sight words, math, colors and shapes">
+</article>
+<article>
+<p class="ref">Sample 2 of 3 &nbsp; / &nbsp; September workbook p. 10</p>
+<h2>Try the letter Aa</h2>
+<p class="instruction">Say “astronaut” and “acorn” together. Listen to how A sounds in each word, then trace the letters and color the pictures.</p>
+<img src="/assets/week1/week1_02_alphabet_aa.webp" width="900" height="1164" alt="Uppercase and lowercase A beside an astronaut and an acorn">
+</article>
+<article>
+<p class="ref">Sample 3 of 3 &nbsp; / &nbsp; September workbook p. 30</p>
+<h2>Practice “the”</h2>
+<p class="instruction">Read the word aloud. Let your child color it, fill in the dots and trace it. Print another copy for a sibling in your household.</p>
+<img src="/assets/week1/week1_04_sight_word_the.webp" width="732" height="948" alt="Read, color, dot and trace the word the">
+</article>
+<div class="center"><a class="sample" href="/assets/Lesson-Drawer-Free-Sample-3-Pages.pdf" data-sample="sample-bottom" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg> Open all 3 pages (PDF)</a></div>
+</div>
+<section class="section closeout center"><div class="wrap">
+<p class="tag">Lesson Drawer &nbsp; • &nbsp; Ages 3–5</p>
+<h2>Keep going with all 35 weeks.</h2>
+<p>Get 15 printable PDFs with weekly plans, activities and household reprints.</p>
+<a class="buy" data-buy href="https://lessondrawer.thrivecart.com/preschool-curriculum/">Get all 35 weeks <span>$27 once</span></a>
+<p class="small">Digital download &nbsp;•&nbsp; No subscription &nbsp;•&nbsp; 30-day refund</p>
+<a class="sample" href="/" data-internal>See what’s in the full plan</a>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 Lesson Drawer</span><a data-internal href="/terms/">Terms</a><a data-internal href="/privacy/">Privacy</a><a data-internal href="/refunds/">Refunds</a><a href="mailto:support@lessondrawer.shop">Support</a></footer>
 </body>
 </html>
