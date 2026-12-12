@@ -28,8 +28,8 @@
       line-height: 1.4 !important;
       letter-spacing: normal !important;
       font-size: 14px !important;
-      left: 10px;
-      bottom: 14px;
+      right: 10px;
+      bottom: 10px;
       transition: bottom 0.2s ease;
       filter: none !important;
     }
@@ -37,6 +37,7 @@
     @media (min-width: 1220px) {
       #ld-a11y-widget, #ld-a11y-widget.above-sticky {
         left: 0;
+        right: auto;
         top: 108px;
         bottom: auto;
       }
@@ -73,7 +74,7 @@
 
     #ld-a11y-panel {
       position: absolute;
-      left: 0;
+      right: 0;
       bottom: 52px;
       width: 228px;
       max-width: calc(100vw - 20px);
@@ -96,6 +97,7 @@
         top: 0;
         bottom: auto;
         left: 52px;
+        right: auto;
         max-height: calc(100vh - 128px);
       }
     }
