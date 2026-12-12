@@ -35,7 +35,7 @@
     <h2>1. Information We Collect</h2>
     <p>Checkout is securely processed by ThriveCart and Stripe. Lesson Drawer never sees or stores your credit card number.</p>
     <p>Only basic contact and billing details are collected to process payment and send your instant PDF download and receipt.</p>
-    <p>If you request a free sample or email support, we use your email only to send your files or reply to you.</p>
+    <p>If you email customer support, we use your email address only to reply and assist with your order.</p>
 
     <h2>2. How We Use Information</h2>
     <ul>
@@ -60,6 +60,14 @@
       <a href="/refunds">30-Day Refund Policy</a>
     </nav>
   </footer>
+  <script>
+    const qs = window.location.search;
+    if (qs) {
+      document.querySelectorAll('a[href="/"], a[href="/privacy"], a[href="/terms"], a[href="/refunds"]').forEach(a => {
+        a.href = a.getAttribute('href') + qs;
+      });
+    }
+  </script>
   <script src="/assets/a11y-tools.js?v=4" defer></script>
 </body>
 </html>

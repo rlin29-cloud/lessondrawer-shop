@@ -163,7 +163,7 @@
       margin: 14px auto 20px;
     }
 
-    /* High-contrast coral CTA button — consistent across ALL 6 placements */
+    /* High-contrast coral CTA button - consistent across ALL placements */
     .cta-block {
       display: flex;
       flex-direction: column;
@@ -348,7 +348,7 @@
     .zoomable:hover { transform: scale(1.012); }
 
     /* =========================================================================
-       SECTION 1: HERO (Warm Cream 50/50 — Exact Moments At Home Rhythm)
+       SECTION 1: HERO (Warm Cream 50/50 - Exact Moments At Home Rhythm)
     ========================================================================= */
     .hero {
       background: var(--cream);
@@ -2517,7 +2517,7 @@
     .tab-btn { min-height: 44px !important; display: inline-flex; align-items: center; justify-content: center; }
     .drive-native-file span:last-child { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; line-height: 1.25; }
 
-    /* Founder Human Familiarity — Sarah (Screen 2 Mini-Note + Section 8 Full Maker Note) */
+    /* Founder Human Familiarity - Sarah (Screen 2 Mini-Note + Section 8 Full Maker Note) */
     .founder-mini {
       display: flex;
       align-items: center;
@@ -2653,7 +2653,7 @@
        44-55+ CONVERSION TYPOGRAPHY & GENEROUS MOBILE SPACING SYSTEM
        Body: 19px mobile / 19-20px desktop (1.6x line-height)
        CTAs: 18px bold | H2: 26-34px | H3/FAQs: 21-26px | Fine print: 14.5-15px
-       Generous whitespace everywhere — zero compacted cards or walls of text!
+       Generous whitespace everywhere - zero compacted cards or walls of text!
     ========================================================================= */
     body {
       font-size: 19px;
@@ -2677,7 +2677,7 @@
       color: #1B3B18;
     }
 
-    /* Hero hierarchy — big, open, effortless to scan on mobile & desktop */
+    /* Hero hierarchy - big, open, effortless to scan on mobile & desktop */
     .hero { padding: 24px 0 34px !important; }
     @media (min-width: 900px) { .hero { padding: 52px 0 60px !important; } }
     .hero h1 {
@@ -2895,6 +2895,21 @@
       color: #222222 !important;
     }
 
+    .bargain-why {
+      max-width: 62ch;
+      margin: 22px auto 0 !important;
+      padding: 16px 20px;
+      background: #FAF5F0;
+      border: 1.5px solid #E5DCD2;
+      border-radius: 12px;
+      font-size: 18px !important;
+      line-height: 1.55 !important;
+      color: #222222 !important;
+      text-align: left;
+    }
+    @media (min-width: 768px) {
+      .bargain-why { font-size: 18.5px !important; text-align: center; }
+    }
     /* Preserve exact crisp colors on dark surfaces & active pills */
     .navy-panel .prog-card h3 { color: #1A1A1A !important; }
     .navy-panel .prog-card p { color: #222222 !important; }
@@ -2918,8 +2933,8 @@
     <div class="container">
       <div class="hero-grid">
         <div class="hero-copy">
-          <div class="hero-start-pill">For moms of 3-5 year olds. Start any week, today works</div>
-          <h1>Know What to Print Next: Your Complete 35-Week Preschool Plan</h1>
+          <div class="hero-start-pill" id="heroPill">For moms of 3&ndash;5 year olds &bull; Start any week (today works!)</div>
+          <h1 id="heroH1">Stop Guessing What to Print Next: Your Complete 35-Week Preschool Plan</h1>
 
           <!-- Mobile Above-the-Fold Real Motion Preview + Live Worksheet Flip-Through -->
           <div class="hero-mob-visual" aria-label="Real printed Lesson Drawer preschool worksheets in use">
@@ -2935,12 +2950,78 @@
             </div>
           </div>
 
-          <p class="hero-sub">15 calm minutes a day of real Kindergarten prep. Open the 1-page weekly plan, print 1 ink-saving sheet, and go. No screens, no glitter, no Sunday-night Pinterest hunting.</p>
-          <p class="hero-sub-2">Includes <span class="hl-warm">all 9 months, summer review, and 3 skill books</span> (1,567 pages) for moms, grandmas, and caregivers.</p>
+          <p class="hero-sub" id="heroSub">Open the 1-page weekly plan, print 1 ink-saving sheet, and enjoy 15 calm minutes of real Kindergarten prep.</p>
+          <p class="hero-sub-2">No screens or messy crafts. Includes <span class="hl-warm">9 monthly books, summer review, and 3 skill books</span> (15 PDFs, 1,567 pages).</p>
+          <script>
+            (function () {
+              try {
+                var c = (new URLSearchParams(window.location.search).get('utm_content') || '').toLowerCase();
+                if (!c) return;
+                var M = {
+                  '02_': [
+                    'For moms of 3\u20135 year olds \u2022 Screen-free & zero messy crafts',
+                    'Skip $35/Mo Apps & Screen Battles: Your Calm 35-Week Preschool Plan',
+                    'Open the 1-page weekly plan, clip 1 crisp B&W sheet to a clipboard, and enjoy 15 calm minutes together.'
+                  ],
+                  '03_': [
+                    'For moms of 3\u20135 year olds \u2022 Unlimited family reprints',
+                    'Skip the $250 Single-Use Box: Print All 35 Weeks at Home',
+                    'Open the 1-page weekly plan, print 1 crisp B&W sheet a day, and reprint every PDF for younger siblings forever.'
+                  ],
+                  '04_': [
+                    'For moms of 3\u20135 year olds \u2022 Start any week (today works!)',
+                    'Turn 15 Calm Minutes a Day Into Real Kindergarten Confidence',
+                    'Open the 1-page weekly plan, hand over crayons or dot markers, and build real phonics and math step by step.'
+                  ],
+                  '05_': [
+                    'For moms of 3\u20135 year olds \u2022 Way beyond basic store tracing pads',
+                    'Ditch Boring Tracing Books: Your Complete 35-Week Kindergarten-Prep Plan',
+                    'Teaches both vowel sounds (\u201castronaut\u201d & \u201cacorn\u201d), 68 sight words, ten-frame math, and CVC reading in 15 calm minutes.'
+                  ],
+                  '06_': [
+                    'For moms of 3\u20135 year olds \u2022 Home or library printer friendly',
+                    'Skip $65 Color Ink Cartridges: Press Print on 1 Crisp B&W Sheet a Day',
+                    'Never print all 1,567 pages at once. Glance at the 1-page weekly plan, print today\u2019s B&W sheet in seconds, and go.'
+                  ],
+                  '07_': [
+                    'For moms of 3\u20135 year olds \u2022 Buy once, print forever',
+                    'Skip $250 Boxes & Monthly Apps: One Complete 35-Week Printable Plan',
+                    'Open the 1-page weekly plan, print 1 ink-saving B&W sheet a day, and keep all 15 organized PDFs for your whole family.'
+                  ],
+                  '08_': [
+                    'For moms of 3\u20135 year olds \u2022 Step-by-step Kindergarten readiness',
+                    'Help Them Walk Into Kindergarten Confident, Not Playing Catch-Up',
+                    'All 35 weeks mapped in order: from first letters and scissor skills to 68 sight words, ten frames, and CVC reading.'
+                  ],
+                  '09_': [
+                    'For moms of 3\u20135 year olds \u2022 15 cleanly labeled Google Drive PDFs',
+                    'No More Scrambling for Worksheets: All 35 Weeks Mapped & Ready to Print',
+                    'Open your organized 15-PDF folder, check the 1-page weekly plan, and print today\u2019s crisp B&W sheet in 10 seconds.'
+                  ],
+                  '10_': [
+                    'For moms of 3\u20135 year olds \u2022 Crayons, dot markers & scissors',
+                    'Hands-On Preschool Fun That Actually Teaches Real Kindergarten Skills',
+                    'Grab dot markers, circle stickers, or crayons! Print 1 crisp B&W sheet a day for 15 calm, screen-free minutes.'
+                  ]
+                };
+                for (var k in M) {
+                  if (c.indexOf(k) === 0) {
+                    var p = document.getElementById('heroPill');
+                    var h = document.getElementById('heroH1');
+                    var s = document.getElementById('heroSub');
+                    if (p) p.textContent = M[k][0];
+                    if (h) h.textContent = M[k][1];
+                    if (s) s.textContent = M[k][2];
+                    break;
+                  }
+                }
+              } catch (_) {}
+            })();
+          </script>
 
           <div class="cta-block">
             <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>GET THE 35-WEEK PLAN (15 PDFS) &rarr;</span></a>
-            <p class="honest-price-line"><span>$27 once</span> &bull; Just $0.77/week (1.7&cent;/page) &bull; 30-Day Full Refund</p>
+            <p class="honest-price-line"><span>$27 once</span> &bull; About $0.77/week (1.7&cent;/page) &bull; 30-Day Full Refund</p>
             <a href="/sample" class="peek-jump sample-dl js-sample-dl" data-sample-loc="hero">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
               Preview 3 real pages first
@@ -2990,7 +3071,7 @@
           </span>
           <div class="proof-txt">
             <strong>Ink-Saving B&amp;W</strong>
-            <span>Home or library printer</span>
+            <span>Skip $65 color ink</span>
           </div>
         </div>
         <div class="proof-item">
@@ -3065,7 +3146,7 @@
   </section>
 
   <!-- =========================================================================
-       SECTION 3: IMMEDIATE REAL PROOF — SWIPEABLE WEEK 1 CAROUSEL + CTA #2
+       SECTION 3: IMMEDIATE REAL PROOF - SWIPEABLE WEEK 1 CAROUSEL + CTA #2
        (Moved from #8 to #3 so cold mobile visitors inspect real pages immediately!)
   ========================================================================= -->
   <section class="peek-sec" id="inside">
@@ -3183,31 +3264,31 @@
   </section>
 
   <!-- =========================================================================
-       SECTION 4: HONEST COST COMPARISON MOVED HIGH UP + CTA #2
-       (Replaces unverified reviews & AI lifestyle bloat so cold buyers see $37 value fast!)
+       SECTION 4: HONEST COST COMPARISON + MECHANIZATION OF THE $27 BARGAIN
   ========================================================================= -->
   <section class="compare-band" id="compare">
     <div class="container">
       <h2>How Lesson Drawer Compares</h2>
-      <p class="cmp-sub">See why <strong>one $27 bundle</strong> beats piecing together random Etsy packs or paying monthly apps:</p>
+      <p class="cmp-sub">See why <strong>one $27 bundle</strong> beats flimsy store tracing pads, random packs, or monthly apps:</p>
       <div class="cmp-grid">
         <div class="cmp-card">
-          <h3>$9&ndash;$15 Etsy Packs</h3>
-          <div class="cmp-cost">$60 &ndash; $120+ over a year</div>
-          <p>Small 20&ndash;50 page packs with <strong>no weekly roadmap</strong>. You keep buying more packs and guessing what comes next.</p>
+          <h3>Store Pads &amp; Etsy Packs</h3>
+          <div class="cmp-cost">$10 pads or $60&ndash;$120+/yr</div>
+          <p>Basic tracing busywork or small 20-page packs with <strong>no weekly roadmap</strong>. You still guess what to teach next.</p>
         </div>
         <div class="cmp-card">
           <h3>Boxed Kits &amp; Apps</h3>
-          <div class="cmp-cost">$200+ box or $15&ndash;$35/mo</div>
-          <p>Single-use books you rebuy for younger kids, or <strong>monthly apps that lock you out</strong> when you cancel.</p>
+          <div class="cmp-cost">$250+ box or $15&ndash;$35/mo</div>
+          <p>Single-use workbooks you rebuy for younger kids, or <strong>monthly apps that spark screen battles</strong> and lock you out.</p>
         </div>
         <div class="cmp-card win">
           <span class="cmp-win-tag">One-Time &bull; 1.7&cent;/Page</span>
           <h3>Lesson Drawer</h3>
           <div class="cmp-cost">$<span class="js-price">27</span> Once &bull; ~$0.77/Week</div>
-          <p><strong>Pay once and keep it forever.</strong> Download all <strong>1,567 mapped pages (15 PDFs)</strong> and reprint for your whole family.</p>
+          <p><strong>Pay once and keep it forever.</strong> Download all <strong>1,567 mapped B&amp;W pages (15 PDFs)</strong> and reprint for your whole family.</p>
         </div>
       </div>
+      <p class="bargain-why"><strong>Why are all 35 weeks (1,567 pages) only $<span class="js-price">27</span>?</strong> Because nothing ships in a heavy box and every sheet is crisp ink-saving B&amp;W you print 1 page at a time, you skip $200+ in warehouse, binding, and shipping markup.</p>
       <div class="cta-block" style="margin-top:22px;">
         <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="btn-cta js-checkout-link"><span>UNLOCK ALL 35 WEEKS ($<span class="js-price">27</span> ONCE) &rarr;</span></a>
         <p class="trust-sub" style="margin-top:8px;">All 1,567 Printable Pages (15 PDFs) &bull; Instant Google Drive Download &bull; 30-Day Full Refund</p>
@@ -3216,7 +3297,7 @@
   </section>
 
   <!-- =========================================================================
-       SECTION 6: CURRICULUM DEPTH — 4-TAB FLIPPER + SKILLS + MAP + PROGRESSION
+       SECTION 6: CURRICULUM DEPTH - 4-TAB FLIPPER + SKILLS + MAP + PROGRESSION
   ========================================================================= -->
   <section class="skills-sec">
     <div class="container">
@@ -3313,7 +3394,7 @@
         <div class="step-card">
           <div class="step-circle">3</div>
           <h3>Print 1 Page &amp; Go</h3>
-          <p>Print on standard US Letter paper at home or the library. Grab crayons for <strong>15 calm minutes together</strong>.</p>
+          <p>Print on standard US Letter paper at home or the library. Grab crayons or dot markers for <strong>15 calm minutes together</strong>.</p>
         </div>
       </div>
 
@@ -3348,7 +3429,7 @@
   </section>
 
   <!-- =========================================================================
-       SECTION 7: HONEST $37 BUNDLE BREAKDOWN + CTA #3 (No Fake $97 Anchor)
+       SECTION 7: HONEST $27 BUNDLE BREAKDOWN + CTA #3
   ========================================================================= -->
   <section class="bundle-sec" id="offer">
     <div class="container-narrow">
@@ -3437,10 +3518,10 @@
             <path d="M9 12l2 2 4-4"/>
           </svg>
         </div>
-        <h2>Backed by Our 30-Day Happiness Guarantee</h2>
-        <p><strong>Try it with your child completely risk-free.</strong></p>
-        <p>Download all 15 PDFs, peek through the 35 plans, and print a few sheets at home.</p>
-        <p>Not a fit? Email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days for a <strong>full, friendly refund</strong>.</p>
+        <h2>30-Day Kitchen-Table Happiness Guarantee</h2>
+        <p><strong>Print a few pages and test them with your child first.</strong></p>
+        <p>Download all 15 PDFs today, peek through the 35 weekly plans, and try 3 or 4 sheets at your kitchen table with crayons or dot markers.</p>
+        <p>If your child doesn&rsquo;t light up, or if it isn&rsquo;t the easiest preschool plan you&rsquo;ve ever used, email <a href="mailto:support@lessondrawer.shop" style="color:inherit;text-decoration:underline;text-underline-offset:2px;"><strong>support@lessondrawer.shop</strong></a> within 30 days for a <strong>full, friendly Stripe refund</strong>.</p>
       </div>
 
       <div class="note-box has-founder" id="meet-sarah">
@@ -3494,9 +3575,9 @@
       <details class="faq-item">
         <summary>Do I have to print all 1,567 pages or need a color printer?</summary>
         <div class="faq-body">
-          <p><strong>Never print everything at once, and no color ink needed!</strong></p>
+          <p><strong>Never print everything at once, and skip $65 color ink cartridges!</strong></p>
           <p>Most parents print 1 sheet a day (or 1 week on Sunday) on standard US Letter paper at home or the library.</p>
-          <p>Every worksheet is crisp black-and-white line art. Just grab crayons, a pencil, kid-safe scissors, and a glue stick.</p>
+          <p>Every worksheet is crisp black-and-white line art. Just grab crayons, dot markers or circle stickers, a pencil, kid-safe scissors, and a glue stick.</p>
         </div>
       </details>
 
@@ -3627,7 +3708,9 @@
       ? CONFIG.CHECKOUT_URL + (CONFIG.CHECKOUT_URL.includes('?') ? '&' : '?') + qs.slice(1)
       : CONFIG.CHECKOUT_URL;
     if (qs) {
-      document.querySelectorAll('a[href="/sample"]').forEach(a => { a.href = '/sample' + qs; });
+      document.querySelectorAll('a[href="/sample"], a[href="/privacy"], a[href="/terms"], a[href="/refunds"]').forEach(a => {
+        a.href = a.getAttribute('href') + qs;
+      });
     }
 
     // Conservative Speculation Rules prefetch: fires ONLY on pointerdown/touchstart of a checkout button

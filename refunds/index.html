@@ -53,6 +53,14 @@
       <a href="/refunds">30-Day Refund Policy</a>
     </nav>
   </footer>
+  <script>
+    const qs = window.location.search;
+    if (qs) {
+      document.querySelectorAll('a[href="/"], a[href="/privacy"], a[href="/terms"], a[href="/refunds"]').forEach(a => {
+        a.href = a.getAttribute('href') + qs;
+      });
+    }
+  </script>
   <script src="/assets/a11y-tools.js?v=4" defer></script>
 </body>
 </html>
