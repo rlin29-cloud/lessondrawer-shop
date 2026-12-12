@@ -28,12 +28,12 @@
       line-height: 1.4 !important;
       letter-spacing: normal !important;
       font-size: 14px !important;
-      right: 10px;
-      bottom: 10px;
+      right: 0;
+      bottom: 14px;
       transition: bottom 0.2s ease;
       filter: none !important;
     }
-    #ld-a11y-widget.above-sticky { bottom: 84px; }
+    #ld-a11y-widget.above-sticky { bottom: 88px; }
     @media (min-width: 1220px) {
       #ld-a11y-widget, #ld-a11y-widget.above-sticky {
         left: 0;
@@ -44,17 +44,18 @@
     }
 
     #ld-a11y-toggle {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
+      width: 34px;
+      height: 42px;
+      border-radius: 10px 0 0 10px;
       border: 2px solid #FFFFFF !important;
-      background: #2F4B9A !important;
+      border-right: 0 !important;
+      background: rgba(47, 75, 154, 0.93) !important;
       color: #FFFFFF !important;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(18, 36, 78, 0.34);
+      box-shadow: -3px 5px 14px rgba(18, 36, 78, 0.26);
       padding: 0;
       transition: transform 0.15s ease, background 0.15s ease;
     }
@@ -63,7 +64,9 @@
         width: 48px;
         height: 48px;
         border-radius: 0 10px 10px 0;
+        border-right: 2px solid #FFFFFF !important;
         border-left: 0 !important;
+        background: #2F4B9A !important;
       }
     }
     #ld-a11y-toggle:hover, #ld-a11y-toggle:focus-visible {
@@ -74,8 +77,8 @@
 
     #ld-a11y-panel {
       position: absolute;
-      right: 0;
-      bottom: 52px;
+      right: 8px;
+      bottom: 50px;
       width: 228px;
       max-width: calc(100vw - 20px);
       max-height: calc(100vh - 96px);
