@@ -1,0 +1,80 @@
+// Measure the parent-facing sales page only. No tags on the sample, PDFs or checkout.
+(() => {
+  if (document.body.dataset.page !== 'home' ||
+      !['lessondrawer.shop', 'www.lessondrawer.shop'].includes(location.hostname) ||
+      !['/', '/index.html'].includes(location.pathname)) return;
+
+  const params = new URLSearchParams(location.search);
+  const choice = 'ld_clarity';
+  const control = document.getElementById('clarity-choice');
+  if (!control || window.clarity) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') {
+    control.textContent = 'Clarity is off in this browser.';
+    control.disabled = true;
+    control.hidden = false;
+    return;
+  }
+
+  // Keep prior opt-outs in force unless a visitor changes this specific preference.
+  function optedOut() {
+    const saved = localStorage.getItem(choice);
+    if (saved === 'off' || saved === 'on') return saved === 'off';
+    return localStorage.getItem('lesson-drawer:optional-analytics') === 'declined' ||
+      localStorage.getItem('lesson-site-analytics-v1') === 'no';
+  }
+  let off;
+  try {
+    off = optedOut();
+    if (params.get('qa') === '1' || localStorage.getItem('ld_qa') === '1') return;
+  } catch { return; }
+
+  control.textContent = off ? 'Turn on Clarity' : 'Turn off Clarity';
+  control.hidden = false;
+  control.addEventListener('click', () => {
+    try {
+      localStorage.setItem(choice, off ? 'on' : 'off');
+    } catch {
+      control.textContent = 'Could not save. Please check browser storage.';
+      return;
+    }
+    location.reload();
+  });
+  function checkPreference() {
+    try { if (off !== optedOut()) location.reload(); } catch { /* Storage unavailable. */ }
+  }
+  window.addEventListener('storage', checkPreference);
+  window.addEventListener('pageshow', checkPreference);
+  if (off) return;
+
+  // Skip unexpected URL fields. Only fixed labels go into custom tags and events.
+  const campaign = /^(?:utm_[a-z0-9_]+|qa|audience|fbclid|gclid|msclkid|ttclid|wbraid|gbraid|sck|ref|affiliate|subid|ad_id|adset_id|campaign_id|placement|source|site_source_name|drawer_ad|wacid|wasid|waid)$/i;
+  for (const [key, value] of params) {
+    if (!campaign.test(key) || /email|phone|token|password/i.test(key) || /@|%40/i.test(value)) return;
+  }
+  if (/[=@?]|%40/i.test(location.hash)) return;
+
+  window.clarity = function () {
+    (window.clarity.q = window.clarity.q || []).push(arguments);
+  };
+  window.clarity('consentv2', {ad_Storage: 'denied', analytics_Storage: 'denied'});
+  window.clarity('set', 'page_type', 'product');
+  const hero = params.get('utm_content');
+  window.clarity('set', 'lesson_hero', ['ld_bw_sheet', 'ld_family_reprints'].includes(hero) ? hero : 'weekly_plan');
+  if (params.has('fbclid')) window.clarity('set', 'landing_source', 'meta');
+  if (params.get('utm_source') === 'qa') window.clarity('set', 'traffic_type', 'qa');
+  window.clarity('event', 'lesson_product_landing');
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.fetchPriority = 'low';
+  script.src = 'https://www.clarity.ms/tag/zkzy7s5que';
+  document.head.appendChild(script);
+
+  document.addEventListener('click', e => {
+    const link = e.target.closest?.('a[data-buy], a[data-show], a[data-sample]');
+    if (!link) return;
+    if (link.hasAttribute('data-buy')) window.clarity('event', 'lesson_checkout_click');
+    else if (link.hasAttribute('data-show')) window.clarity('event', 'lesson_worksheet_preview');
+    else window.clarity('event', link.dataset.sample === 'preview' ? 'lesson_sample_online' : 'lesson_sample_pdf');
+  }, true);
+})();
