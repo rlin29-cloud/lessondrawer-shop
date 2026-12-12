@@ -2397,8 +2397,6 @@
         padding-top: 24px !important;
         padding-bottom: 24px !important;
       }
-      .covers-box, .navy-panel, .guide-strip { display: none !important; }
-      .tour-points li:nth-child(n+3) { display: none; }
       .video-tour-card { padding: 14px 12px; gap: 12px; }
       .tour-lead { margin-bottom: 6px; font-size: 14.2px; }
       .wk1-sheet-frame img { max-height: 360px; object-fit: contain; }
@@ -2807,7 +2805,15 @@
       margin-bottom: 10px !important;
       color: #1A1A1A;
     }
-    .navy-panel h3.np-title { font-size: clamp(25px, 3vw, 32px) !important; color: #FFFFFF !important; }
+    .navy-panel h3.np-title { font-size: clamp(24px, 3vw, 32px) !important; color: #FFFFFF !important; margin-bottom: 10px !important; }
+    .navy-panel .np-sub {
+      font-size: 18.5px !important;
+      line-height: 1.55 !important;
+      color: #F2F5F8 !important;
+      max-width: 56ch;
+      margin: 0 auto 22px !important;
+      font-weight: 600;
+    }
     .fit-check-card h4 { font-size: 21px !important; line-height: 1.32 !important; margin-bottom: 10px !important; color: #1A1A1A; }
     .b-title { font-size: 19px !important; line-height: 1.35 !important; color: #1A1A1A !important; }
     .ce-title { font-size: 19px !important; line-height: 1.35 !important; margin-bottom: 12px !important; color: #1A1A1A !important; }
@@ -2922,9 +2928,9 @@
 <body>
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1140002712161412&amp;ev=PageView&amp;noscript=1" /></noscript>
 
-  <!-- Distraction-Free Top Ribbon (0 Nav Links) -->
+  <!-- Distraction-Free Top Ribbon (0 Nav Links - Stage 3-4 Avatar + Mechanism First) -->
   <div class="top-ribbon">
-    LESSON DRAWER &nbsp;&bull;&nbsp; <strong>1,567 Printable Preschool Pages (15 PDFs)</strong><span class="mob-hide"> &nbsp;&bull;&nbsp; Instant Digital Download</span>
+    FOR AGES 3&ndash;5 &nbsp;&bull;&nbsp; <strong>35-Week Kindergarten-Prep Plan (1 Sheet/Day &bull; 15 PDFs)</strong><span class="mob-hide"> &nbsp;&bull;&nbsp; Instant Digital Download</span>
   </div>
 
   <!-- =========================================================================
@@ -2951,68 +2957,68 @@
             </div>
           </div>
 
-          <p class="hero-sub" id="heroSub">Open the 1-page weekly plan, print 1 ink-saving sheet, and enjoy 15 calm minutes of real Kindergarten prep.</p>
-          <p class="hero-sub-2">No screens or messy crafts. Includes <span class="hl-warm">9 monthly books, summer review, and 3 skill books</span> (15 PDFs, 1,567 pages).</p>
+          <p class="hero-sub" id="heroSub">Open the 1-page weekly plan, print 1 ink-saving B&amp;W sheet, and enjoy 15 calm minutes of real Kindergarten prep.</p>
+          <p class="hero-sub-2">Skip $35/mo screen apps and messy crafts. Includes <span class="hl-warm">9 monthly books, summer review, and 3 skill books</span> (15 organized PDFs).</p>
           <script>
             (function () {
               try {
                 var c = (new URLSearchParams(window.location.search).get('utm_content') || '').toLowerCase();
                 if (!c) return;
-                var M = {
-                  '02_': [
+                var RULES = [
+                  [/^(?:02_|ad[_-]?0?2\b)|tablet|clipboard|screen/, [
                     'For moms of 3\u20135 year olds \u2022 Screen-free & zero messy crafts',
                     'Skip $35/Mo Apps & Screen Battles: Your Calm 35-Week Preschool Plan',
                     'Open the 1-page weekly plan, clip 1 crisp B&W sheet to a clipboard, and enjoy 15 calm minutes together.'
-                  ],
-                  '03_': [
+                  ]],
+                  [/^(?:03_|ad[_-]?0?3\b)|250|sticky/, [
                     'For moms of 3\u20135 year olds \u2022 Unlimited family reprints',
                     'Skip the $250 Single-Use Box: Print All 35 Weeks at Home',
                     'Open the 1-page weekly plan, print 1 crisp B&W sheet a day, and reprint every PDF for younger siblings forever.'
-                  ],
-                  '04_': [
+                  ]],
+                  [/^(?:04_|ad[_-]?0?4\b)|coloring|kid_hands|confidence$/, [
                     'For moms of 3\u20135 year olds \u2022 Start any week (today works!)',
                     'Turn 15 Calm Minutes a Day Into Real Kindergarten Confidence',
                     'Open the 1-page weekly plan, hand over crayons or dot markers, and build real phonics and math step by step.'
-                  ],
-                  '05_': [
+                  ]],
+                  [/^(?:05_|ad[_-]?0?5\b)|tracing|depth/, [
                     'For moms of 3\u20135 year olds \u2022 Way beyond basic store tracing pads',
                     'Ditch Boring Tracing Books: Your Complete 35-Week Kindergarten-Prep Plan',
                     'Teaches both vowel sounds (\u201castronaut\u201d & \u201cacorn\u201d), 68 sight words, ten-frame math, and CVC reading in 15 calm minutes.'
-                  ],
-                  '06_': [
+                  ]],
+                  [/^(?:06_|ad[_-]?0?6\b)|printer|ink/, [
                     'For moms of 3\u20135 year olds \u2022 Home or library printer friendly',
                     'Skip $65 Color Ink Cartridges: Press Print on 1 Crisp B&W Sheet a Day',
                     'Never print all 1,567 pages at once. Glance at the 1-page weekly plan, print today\u2019s B&W sheet in seconds, and go.'
-                  ],
-                  '07_': [
+                  ]],
+                  [/^(?:07_|ad[_-]?0?7\b)|scorecard|us_vs_them/, [
                     'For moms of 3\u20135 year olds \u2022 Buy once, print forever',
                     'Skip $250 Boxes & Monthly Apps: One Complete 35-Week Printable Plan',
                     'Open the 1-page weekly plan, print 1 ink-saving B&W sheet a day, and keep all 15 organized PDFs for your whole family.'
-                  ],
-                  '08_': [
+                  ]],
+                  [/^(?:08_|ad[_-]?0?8\b)|backpack|confident/, [
                     'For moms of 3\u20135 year olds \u2022 Step-by-step Kindergarten readiness',
                     'Help Them Walk Into Kindergarten Confident, Not Playing Catch-Up',
                     'All 35 weeks mapped in order: from first letters and scissor skills to 68 sight words, ten frames, and CVC reading.'
-                  ],
-                  '09_': [
+                  ]],
+                  [/^(?:09_|ad[_-]?0?9\b)|accordion|folder|scrambl/, [
                     'For moms of 3\u20135 year olds \u2022 15 cleanly labeled Google Drive PDFs',
                     'No More Scrambling for Worksheets: All 35 Weeks Mapped & Ready to Print',
                     'Open your organized 15-PDF folder, check the 1-page weekly plan, and print today\u2019s crisp B&W sheet in 10 seconds.'
-                  ],
-                  '10_': [
+                  ]],
+                  [/^(?:10_|ad[_-]?10\b)|dot_marker|pop_art/, [
                     'For moms of 3\u20135 year olds \u2022 Crayons, dot markers & scissors',
                     'Hands-On Preschool Fun That Actually Teaches Real Kindergarten Skills',
                     'Grab dot markers, circle stickers, or crayons! Print 1 crisp B&W sheet a day for 15 calm, screen-free minutes.'
-                  ]
-                };
-                for (var k in M) {
-                  if (c.indexOf(k) === 0) {
+                  ]]
+                ];
+                for (var i = 0; i < RULES.length; i++) {
+                  if (RULES[i][0].test(c)) {
                     var p = document.getElementById('heroPill');
                     var h = document.getElementById('heroH1');
                     var s = document.getElementById('heroSub');
-                    if (p) p.textContent = M[k][0];
-                    if (h) h.textContent = M[k][1];
-                    if (s) s.textContent = M[k][2];
+                    if (p) p.textContent = RULES[i][1][0];
+                    if (h) h.textContent = RULES[i][1][1];
+                    if (s) s.textContent = RULES[i][1][2];
                     break;
                   }
                 }
@@ -3081,7 +3087,7 @@
           </span>
           <div class="proof-txt">
             <strong>Start Any Week</strong>
-            <span>Dec, Jan, or anytime</span>
+            <span>Begin today, zero catch-up</span>
           </div>
         </div>
         <div class="proof-item">
@@ -3089,8 +3095,8 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </span>
           <div class="proof-txt">
-            <strong>Instant Drive PDFs</strong>
-            <span>15 cleanly labeled files</span>
+            <strong>15 Organized PDFs</strong>
+            <span>Instant Google Drive folder</span>
           </div>
         </div>
         <div class="proof-item">
@@ -3099,7 +3105,7 @@
           </span>
           <div class="proof-txt">
             <strong>30-Day Guarantee</strong>
-            <span>Full refund, zero risk</span>
+            <span>Test a few sheets first</span>
           </div>
         </div>
       </div>
@@ -3127,15 +3133,15 @@
         </div>
 
         <div class="tour-copy-col">
-          <span class="tour-kicker">See Real Pages Being Used</span>
-          <h2>No Stress, No Prep. Just Watch Them Light Up in 15 Calm Minutes.</h2>
-          <p class="tour-lead"><strong>No teaching degree needed.</strong> No Sunday Pinterest hunting, and no craft store runs.</p>
-          <p class="tour-lead">Just check the 1-page plan, print 1 sheet, and watch your child build <span class="hl-warm">real Kindergarten confidence</span>.</p>
-          <p class="tour-lead">Skip or repeat any page guilt-free!</p>
+          <span class="tour-kicker">See the 15-Minute Routine in Action</span>
+          <h2>No Sunday Scrambling or Screen Battles. Just Open, Print 1 Sheet, and Go.</h2>
+          <p class="tour-lead">Random worksheet packs leave you guessing what to teach next, and plain tracing books bore 3&ndash;5 year olds in two minutes.</p>
+          <p class="tour-lead">Lesson Drawer pairs a <strong>10-second weekly plan</strong> with hands-on B&amp;W sheets so your child builds <span class="hl-warm">real Kindergarten confidence</span> at the kitchen table.</p>
+          <p class="tour-lead"><strong>No teaching degree needed.</strong> Skip or repeat any page guilt-free!</p>
           <ul class="tour-points">
-            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in order (Weeks 1&ndash;35):</strong> Moves from Letters A&ndash;D &amp; Numbers 0&ndash;3 to ten frames and CVC reading.</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Real phonics &amp; 68 sight words:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>) plus Read-Color-Dot-Trace sheets.</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Hands-on fun built in:</strong> Dot-marker pages, Monster Haircut scissors, and cut-and-paste patterns.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mapped in exact order (Weeks 1&ndash;35):</strong> Moves from Letters A&ndash;D &amp; Numbers 0&ndash;3 to ten frames and CVC reading.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Way beyond basic tracing:</strong> Teaches both vowel sounds (<em>astronaut &amp; acorn</em>), <strong>68 sight words</strong> (<em>Read, Color, Dot, Trace</em>), and math 0&ndash;20.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="#3F6A4E"><circle cx="10" cy="10" r="10"/><path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Hands-on fun kids ask for:</strong> Rotates <strong>Dot Letters</strong>, <strong>Spot the Number</strong>, circle stickers, Monster Haircut scissors, and patterns.</span></li>
           </ul>
           <div class="founder-mini">
             <img src="assets/img/founder_sarah_avatar.webp" alt="Sarah smiling with her preschooler" width="48" height="48" loading="lazy" />
@@ -3152,7 +3158,7 @@
   ========================================================================= -->
   <section class="peek-sec" id="inside">
     <div class="container">
-      <p class="peek-lead">Flip through real Month 1, Week 1 pages before you buy:</p>
+      <p class="peek-lead">Inspect 6 Real Month 1, Week 1 Pages Right Here:</p>
 
       <div class="wk1-carousel-wrap" aria-label="Swipeable Month 1 Week 1 sample worksheet pages">
         <div class="wk1-carousel-head">
@@ -3350,6 +3356,7 @@
       <div class="navy-panel">
         <span class="navy-kicker">Step-by-Step Kindergarten Readiness</span>
         <h3 class="np-title">How Your Child Progresses From Month 1 to Kindergarten-Ready</h3>
+        <p class="np-sub">Help your child walk into Kindergarten confident and proud, not playing catch-up.</p>
         <div class="prog-grid">
           <div class="prog-card">
             <span class="prog-tag">Months 1&ndash;3 &bull; Sept&ndash;Nov</span>
@@ -3465,7 +3472,7 @@
         <div class="b-row">
           <div>
             <div class="b-title">3 Skill-Sorted Extra Practice Books</div>
-            <div class="b-desc">Alphabet A&ndash;Z (182p), Numbers 0&ndash;20 (167p), and Sight Words (77p). Pull any skill in 10 seconds!</div>
+            <div class="b-desc">Alphabet A&ndash;Z (182p), Numbers 0&ndash;20 (167p), and Sight Words (77p). Core sheets sorted by topic so you pull any skill in 10 seconds!</div>
           </div>
           <div class="b-right">
             <span class="b-count">426 Pages</span>
@@ -3634,13 +3641,13 @@
     </div>
   </section>
 
-  <!-- Clean Mobile Sticky CTA Bar -->
+  <!-- Clean Mobile Sticky CTA Bar (Mechanism + Bargain Congruent) -->
   <aside class="mobile-sticky" id="mobileSticky" aria-label="Quick checkout">
     <div class="sticky-meta">
-      $<span class="js-price">27</span> <span style="font-size:12.5px;font-weight:700;color:var(--sage);">One-Time</span>
-      <small>1,567 Pages &bull; ~$0.77/wk &bull; 30-Day Refund</small>
+      <strong>35-Week Plan</strong> <span style="font-size:13.5px;font-weight:800;color:var(--sage);">&bull; $<span class="js-price">27</span> Once</span>
+      <small>15 PDFs &bull; ~$0.77/wk &bull; 30-Day Refund</small>
     </div>
-    <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="sticky-cta js-checkout-link">Get Bundle &rarr;</a>
+    <a href="https://lessondrawer.thrivecart.com/preschool-curriculum/" class="sticky-cta js-checkout-link">Get All 35 Wks &rarr;</a>
   </aside>
 
   <!-- Image Lightbox -->
