@@ -54,11 +54,18 @@
     </nav>
   </footer>
   <script>
-    const qs = window.location.search;
-    if (qs) {
-      document.querySelectorAll('a[href="/"], a[href="/privacy"], a[href="/terms"], a[href="/refunds"]').forEach(a => {
-        a.href = a.getAttribute('href') + qs;
-      });
+    // Keep ad attribution and QA mode on local returns, including the analytics anchor.
+    const tags = new URLSearchParams();
+    for (const [key, value] of new URLSearchParams(location.search)) {
+      if (!tags.has(key) && /^(?:utm_[a-z0-9_]+|qa|audience|fbclid|gclid|msclkid|ttclid|sck|ref|affiliate|subid|ad_id|adset_id|campaign_id|placement|source|site_source_name)$/i.test(key)) {
+        tags.set(key, value);
+      }
+    }
+    for (const a of document.querySelectorAll('a[href]')) {
+      const url = new URL(a.href);
+      if (url.origin !== location.origin) continue;
+      for (const [key, value] of tags) url.searchParams.set(key, value);
+      a.href = url.href;
     }
   </script>
   <script src="/assets/a11y-tools.js?v=5" defer></script>
